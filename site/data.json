@@ -1,11 +1,11 @@
 {
  "counts": {
-  "browse": 100,
+  "browse": 101,
   "must_read": 103,
   "recommended": 333,
-  "total": 536
+  "total": 537
  },
- "generated": "2026-11-28T03:44:53+00:00",
+ "generated": "2026-11-29T02:45:36+00:00",
  "items": [
   {
    "abstract": "",
@@ -1519,6 +1519,42 @@
      "kind": "keyword",
      "points": 1.0,
      "term": "recognition",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "In recent years, radical realism has emerged as a distinctive approach in political philosophy, but critics ask what difference it makes in practice. This research note answers by demonstration. We first offer an explicit definition of radical realism, distinguishing it from liberal realism, from moralist ideology critique and from non-ideal theory. We then run a question of wide scholarly concern – political corruption – through the approach’s three central tools. Genealogy reconceptualises corruption from illicit exchange to the capture of public power. Epistemic ideology critique explains the persistence of the narrow concept and yields a testable hypothesis about perception-based measurement. Problem-solving, disciplined by conditions of power and motivation, redirects remedies from integrity management to counter-power institutions. The result is a jointly normative and empirical research agenda.",
+   "authors": [
+    "Ugur Aytac",
+    "Carlo Burelli",
+    "Ben Cross",
+    "Koshka Duff",
+    "Janosch Prinz",
+    "Paul Raekstad",
+    "Enzo Rossi",
+    "Manon Westphal"
+   ],
+   "band": "browse",
+   "doi": "10.1177/00323217261506848",
+   "first_seen": "2026-11-29",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Political Studies",
+   "page": "",
+   "published": "2026-11-28",
+   "score": 2.0,
+   "stage": "online-first",
+   "tier": "T2",
+   "title": "What difference does radical realism make? Political corruption as a test case",
+   "url": "https://doi.org/10.1177/00323217261506848",
+   "volume": "",
+   "why": [
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 1.0,
+     "term": "ideology",
      "where": "abstract"
     }
    ]
@@ -15965,5 +16001,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-11-28"
+ "last_run": "2026-11-29"
 }

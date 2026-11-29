@@ -1,12 +1,12 @@
 # 分数分布
 
 ```
-n = 1394   min -1.0   max 15.5
+n = 1395   min -1.0   max 15.5
 percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.5  p99=13.0
      -1.0 | # 24
      -0.2 | ######## 164
       0.6 | ######################################## 733
-      1.5 | # 34
+      1.5 | # 35
       2.3 | ########### 202
       3.1 |  15
       4.0 | # 23
@@ -35,7 +35,7 @@ percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.5  p99=13.0
 | Perspectives on Politics | 244 | 1.0 | 6.0 |
 | Thesis Eleven | 85 | 1.0 | 10.2 |
 | American Political Science Review | 66 | 1.0 | 4.0 |
-| Political Studies | 62 | 1.0 | 5.0 |
+| Political Studies | 63 | 1.0 | 5.0 |
 | Ethics | 60 | 1.0 | 5.0 |
 | Journal of the History of Philosophy | 58 | 0.0 | 4.0 |
 | Constellations | 55 | 3.0 | 15.2 |
