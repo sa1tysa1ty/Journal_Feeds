@@ -1,11 +1,11 @@
 {
  "counts": {
   "browse": 103,
-  "must_read": 103,
+  "must_read": 104,
   "recommended": 334,
-  "total": 540
+  "total": 541
  },
- "generated": "2026-12-01T10:21:00+00:00",
+ "generated": "2026-12-02T17:10:43+00:00",
  "items": [
   {
    "abstract": "",
@@ -33,13 +33,6 @@
      "points": 5.0,
      "term": "Castoriadis",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -76,13 +69,6 @@
      "points": 1.3,
      "term": "Habermas",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -120,13 +106,43 @@
      "points": 1.3,
      "term": "deconstruction",
      "where": "title"
+    }
+   ]
+  },
+  {
+   "abstract": "This editorial introduction reconsiders Georg Lukács’ The Destruction of Reason against influential dismissals of the book as a crude Stalinist tract. We reconstruct its long intellectual genesis in Lukács’ seldom addressed and commented upon writings on fascism from the early 1930s. They clarify his concept of irrationalism through its hostility to objective knowledge, aristocratic epistemology, abandonment of dialectics, and indirect apologetics of capitalism. The essay also considers the contemporary relevance of this work, suggesting that it implies a distinct theory of the engaged intellectual and that its concepts aid in the struggle to combat fascist ideology today. The authors contest Enzo Traverso’s interpretation and defend Lukács’ work as a vital resource for understanding contemporary authoritarian nationalism and the new right.",
+   "authors": [
+    "Daniel Tutt",
+    "Matthew Sharpe"
+   ],
+   "band": "must_read",
+   "doi": "10.1163/1569206x-bja10142",
+   "first_seen": "2026-12-02",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-44",
+   "published": "2026-12-01",
+   "score": 8.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Editorial Introduction: Reconsidering Lukács’ Destruction of Reason Today",
+   "url": "https://doi.org/10.1163/1569206x-bja10142",
+   "volume": "",
+   "why": [
+    {
+     "group": "卢卡奇与法兰克福学派",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Lukács",
+     "where": "title"
     },
     {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 1.0,
+     "term": "ideology",
+     "where": "abstract"
     }
    ]
   },
@@ -156,13 +172,6 @@
      "points": 4.0,
      "term": "dialectic",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -192,13 +201,6 @@
      "points": 4.0,
      "term": "Habermas",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -228,13 +230,6 @@
      "points": 4.0,
      "term": "governmentality",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -264,13 +259,6 @@
      "points": 4.0,
      "term": "Hegel",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -300,13 +288,6 @@
      "points": 4.0,
      "term": "Benjamin",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -336,13 +317,6 @@
      "points": 4.0,
      "term": "constituent power",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -372,13 +346,6 @@
      "points": 4.0,
      "term": "Marx",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -415,13 +382,6 @@
      "points": 1.0,
      "term": "populism",
      "where": "abstract"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -451,13 +411,6 @@
      "points": 2.0,
      "term": "hegemony",
      "where": "abstract"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -487,13 +440,6 @@
      "points": 2.0,
      "term": "governmentality",
      "where": "abstract"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -523,13 +469,6 @@
      "points": 2.0,
      "term": "dialectic",
      "where": "abstract"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -559,13 +498,6 @@
      "points": 2.0,
      "term": "alienation",
      "where": "abstract"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -595,13 +527,6 @@
      "points": 3.0,
      "term": "overdetermination",
      "where": "abstract"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -630,15 +555,7 @@
    "title": "Legitimacy and the practice of judgment",
    "url": "https://doi.org/10.1057/s41296-026-00813-z",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -663,15 +580,7 @@
    "title": "Theatre, Spectatorship, Politics",
    "url": "https://doi.org/10.1057/s41296-026-00814-y",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -692,15 +601,7 @@
    "title": "Empire of AI: Dreams and Nightmares in Sam Altman’s OpenAI: Karen Hao, Penguin Press, New York, 2024, 567 pp., ISBN: 9780593239950",
    "url": "https://doi.org/10.1057/s41296-026-00815-x",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "Intersectional theory has been criticised for neglecting religion and for being unable to account for religion’s social complexities. This contribution interrogates this critique by disaggregating different relationships of Muslim women to secular and religious varieties of patriarchy. We argue that what demarcates the challenges of intersectional analysis are the political contestations not around religion, but around women’s pro-patriarchal agency. We do so by discussing intersectional theory’s analytical usefulness and limitations in conceptualising the experiences of Muslim women. We focus on two interrelated dimensions: Muslim women in relation to secular patriarchy, and Muslim women in relation to religious patriarchy. We show that when analysed separately, the first dimension, the subjectivities of Muslim women in secular patriarchal spaces, do not pose a challenge to intersectional theory. We argue that intersectional theory’s limitations regarding the second dimension, Muslim women in relation to religious patriarchy, do not lie in its relation to Islam, but in its programmatic focus on problematising power inequalities. Lastly, in situating Muslim women at the intersectio",
@@ -722,15 +623,7 @@
    "title": "Is religion a problem for intersectional theory? Muslim women, feminism, and varieties of patriarchy",
    "url": "https://doi.org/10.1057/s41296-026-00817-9",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -755,15 +648,7 @@
    "title": "Storytelling and political theory",
    "url": "https://doi.org/10.1057/s41296-026-00819-7",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -787,15 +672,7 @@
    "title": "Settler colonialism and political theory",
    "url": "https://doi.org/10.1057/s41296-026-00820-0",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -816,15 +693,7 @@
    "title": "Camus on justice: a metaphysics of revolt: Craig DeLancey, University of Notre Dame Press, 2026, x+250pp., ISBN 9780268210793",
    "url": "https://doi.org/10.1057/s41296-026-00821-z",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -845,15 +714,7 @@
    "title": "Science and politics: Ian Boyd, Cambridge: Polity, 2024, £25.00, Hardback, 304 pp, ISBN: 9781509561582",
    "url": "https://doi.org/10.1057/s41296-026-00823-x",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -874,15 +735,7 @@
    "title": "How to weather together: Feminist practice for climate change: Astrida Neimanis and Jennifer Mae Hamilton, with Illustrations by Tessa Zettel, Bloomsbury, London, 2026, x+285pp., ISBN 978-1-350-46749-1",
    "url": "https://doi.org/10.1057/s41296-026-00825-9",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -903,15 +756,7 @@
    "title": "Postnational constitutionalism: Europe and the time of law: Paul Linden-Retek, Oxford University Press, Oxford, 2023, 352 pp., ISBN: 9780192899187",
    "url": "https://doi.org/10.1057/s41296-026-00826-8",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -932,15 +777,7 @@
    "title": "The joy of consent: A philosophy of good sex: Manon Garcia, Cambridge, Belknap Press, 2023. X+272pp., ISBN: 978- 0674279131",
    "url": "https://doi.org/10.1057/s41296-026-00827-7",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -961,15 +798,7 @@
    "title": "Love troubles: A philosophy of eros: Federica Gregoratto, Columbia University Press, New York, 2025, 280 pp., £30/$35.00 (pbk) ISBN 9780231217637",
    "url": "https://doi.org/10.1057/s41296-026-00828-6",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -990,15 +819,7 @@
    "title": "Anger, fear, domination: dark passions and the power of political speech: William A. Galston, Yale University Press, New Haven and London, 2025, 176 pp., ISBN 978-0-300-28229-0",
    "url": "https://doi.org/10.1057/s41296-026-00829-5",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1019,15 +840,7 @@
    "title": "Being cosmopolitan: a political approach: Luke Ulaş, Oxford, Oxford University Press, Oxford 2025, 224pp., ISBN: 9780198915263",
    "url": "https://doi.org/10.1057/s41296-026-00830-y",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1048,15 +861,7 @@
    "title": "Sodomy’s solicitations: A right to queerness: Joseph J. Fischel, Philadelphia, Temple University Press, 318 pp., ISBN 978-1439915844",
    "url": "https://doi.org/10.1057/s41296-026-00831-x",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1077,15 +882,7 @@
    "title": "Animals and the right to politics: Sue Donaldson and Will Kymlicka, Oxford, Oxford University Press, 2025, X + 337pp., ISBN: 9780198988236",
    "url": "https://doi.org/10.1057/s41296-026-00833-9",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1106,15 +903,7 @@
    "title": "Correction: Postnational constitutionalism: Europe and the time of law: Paul Linden-Retek, Oxford University Press, Oxford, 2023, 352 pp., ISBN: 9780192899187",
    "url": "https://doi.org/10.1057/s41296-026-00834-8",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1135,15 +924,7 @@
    "title": "Property disobedience as protest: rethinking political nonviolence: William E. Scheuerman, Philadelphia, University of Pennsylvania Press, 2026. 232pp",
    "url": "https://doi.org/10.1057/s41296-026-00835-7",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1164,15 +945,7 @@
    "title": "Moral autopsy: truths, secrets, and the judicial afterlives of communist secret service archives: Saygun Gökarıksel Cambridge: Cambridge University Press 2025, ISBN: 978-1009653794, xxx+320 pp",
    "url": "https://doi.org/10.1057/s41296-026-00837-5",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1193,15 +966,7 @@
    "title": "AI and the future of selfhood: Søren Kierkegaard on faith and love",
    "url": "https://doi.org/10.1057/s41296-026-00838-4",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1224,15 +989,7 @@
    "title": "Representation and silencing: the mapuche case in the chilean constituent process",
    "url": "https://doi.org/10.1057/s41296-026-00839-3",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1253,15 +1010,7 @@
    "title": "Happiness in action: a philosopher’s guide to the good life: Adam Adatto Sandel, Harvard University Press, Cambridge MA, 2022, 292 pp., ISBN: 978-0674268647",
    "url": "https://doi.org/10.1057/s41296-026-00841-9",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1286,15 +1035,7 @@
    "title": "What is political theory today?",
    "url": "https://doi.org/10.1057/s41296-026-00842-8",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1321,15 +1062,7 @@
    "title": "Toward a wellbeing state? reimagining welfare politics for the 21st century",
    "url": "https://doi.org/10.1057/s41296-026-00843-7",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1350,15 +1083,7 @@
    "title": "Power and powerlessness: the liberalism of fear in the twenty-first century: Edward Hall, Oxford, Oxford University Press, 2025, 256pp., ISBN: 978-0192870032",
    "url": "https://doi.org/10.1057/s41296-026-00847-3",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1379,15 +1104,7 @@
    "title": "Erich Fromm: a political theory of fascism: Takamichi Sakurai, Routledge, London, 2026, 126 pp., ISBN 9781032389325",
    "url": "https://doi.org/10.1057/s41296-026-00848-2",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1408,15 +1125,7 @@
    "title": "The first right: self-determination and the transformation of international order, 1941–2000: Bradley R. Simpson, Oxford University Press, 2025, 384pp., ISBN: 9780199944408",
    "url": "https://doi.org/10.1057/s41296-026-00849-1",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1437,15 +1146,7 @@
    "title": "Modern aesthetics and democratic life: the struggle for aesthetic freedom: Jörg Schaub, Bloomsbury Academic, London, 2026, 288pp., ISBN 9781350586727",
    "url": "https://doi.org/10.1057/s41296-026-00850-8",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1472,15 +1173,7 @@
    "title": "Lottery: friend or foe to democracy?: Cristina Lafont and Nadia Urbinati, The Lottocratic Mentality: Defending Democracy against Lottocracy (Oxford: Oxford University Press, 2024)",
    "url": "https://doi.org/10.1057/s41296-026-00852-6",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1505,15 +1198,7 @@
    "title": "Universities, science, and politics",
    "url": "https://doi.org/10.1057/s41296-026-00853-5",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1534,15 +1219,7 @@
    "title": "Atrocity without punishment: a political theory of leniency in Mexico’s war on drugs: Juan Espíndola, Stanford, Stanford University Press, 2026, 209 pp., ISBN: 9781503644922",
    "url": "https://doi.org/10.1057/s41296-026-00854-4",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1563,15 +1240,7 @@
    "title": "Controversial to whom? A defense of the intra-scientific consensus view",
    "url": "https://doi.org/10.1057/s41296-026-00855-3",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1592,15 +1261,7 @@
    "title": "The politics of narra(c)tion against the policy of lying: reading Hannah Arendt in women's courts",
    "url": "https://doi.org/10.1057/s41296-026-00857-1",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1621,15 +1282,7 @@
    "title": "Reparations and redress for historical injustice: Timothy Waligore Cambridge, Cambridge University Press, 2026, pp. 86, ISBN 9781009184298",
    "url": "https://doi.org/10.1057/s41296-026-00858-0",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1650,15 +1303,7 @@
    "title": "Disjunctures: Indigenous redirections in political theory: Yann Allard-Tremblay 2025, Oxford University Press, 280pp, ISBN: 9780197811597",
    "url": "https://doi.org/10.1057/s41296-026-00859-z",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1679,15 +1324,7 @@
    "title": "The forgotten contents of liberal constitutionalism: Defending the political constitution: Richard Bellamy, Oxford University Press, Oxford, 2026, 324 pp., ISBN 9780198784494; Constitutionalism and its discontents: Mark Tushnet and Bojan Bugarič, University of Chicago Press, Chicago IL, 2026, 203 pp., ISBN-13: 978-0-226-83429-0",
    "url": "https://doi.org/10.1057/s41296-026-00860-6",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1712,15 +1349,7 @@
    "title": "Citizenship, civility and the democracy of everyday life",
    "url": "https://doi.org/10.1057/s41296-026-00861-5",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1741,15 +1370,7 @@
    "title": "Melanie Klein: Julia Kristeva, translated by Ross Guberman, Columbia University Press, 2026 [2000], x + 298 pp, ISBN: 9780231223928",
    "url": "https://doi.org/10.1057/s41296-026-00862-4",
    "volume": "25",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "This essay argues that hunger functions as one of the primary passions driving political association in Thomas Hobbes’s materialist political philosophy. Despite the extensive scholarly focus on fear and the social contract, the pivotal role of bodily needs—particularly hunger—in shaping Hobbes’s entire political framework remains underexamined. By attending closely to hunger within Hobbes’s political thought, we can understand how his metaphysical materialism directly informed his political ideas, providing unique insights into the bodily basis of political legitimacy and prefiguring later materialist philosophies. The analysis critically engages with Samantha Frost’s materialist interpretation of Hobbes whilst also incorporating insights from Gregory Kavka and contemporary phenomenological approaches to embodied vulnerability. Through an examination of seventeenth-century English economic conditions, and drawing on Maurice Merleau-Ponty’s phenomenological work, the essay demonstrates that, according to Hobbes, political legitimacy fundamentally depends on the sovereign’s ability to ensure not just survival, but also the material conditions that enable a “delightful living.” This ",
@@ -1770,15 +1391,7 @@
    "title": "The Bodily Foundations of Sovereignty: Hunger and Material Necessity in Hobbes’s Political Philosophy",
    "url": "https://doi.org/10.1177/00905917261463527",
    "volume": "54",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "Today, it is commonplace to claim that liberalism created the modern world. This paper examines how and why the rise-of-liberalism narrative first emerged by examining textbooks and surveys on the history of political thought published in Britain and the United States between 1890 and the 1990s. In doing so, it shows how, in the interwar period, a new conception of “liberalism” was invented, imagining it as a secular emancipatory movement that shaped the modern world in its image. Second, this paper highlights how this master narrative was created by liberalism’s self-professed enemies—by Marxists and conservative thinkers—as much as by its friends, to serve different polemical purposes. Finally, this paper offers some reflections on the implications of this account of the historiography of liberalism for its contemporary defenders. It concludes that liberals themselves might have good reason to relinquish overblown claims about the importance of liberalism in the making of the modern world.",
@@ -1799,15 +1412,7 @@
    "title": "The Invention of Liberalism",
    "url": "https://doi.org/10.1177/00905917261501468",
    "volume": "54",
-   "why": [
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
-    }
-   ]
+   "why": []
   },
   {
    "abstract": "",
@@ -1835,13 +1440,6 @@
      "points": 2.0,
      "term": "ideology",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -1871,13 +1469,6 @@
      "points": 2.0,
      "term": "populism",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -1907,13 +1498,6 @@
      "points": 2.0,
      "term": "revolution",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -1943,13 +1527,6 @@
      "points": 2.0,
      "term": "ideology",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -1979,13 +1556,6 @@
      "points": 1.0,
      "term": "socialism",
      "where": "abstract"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -2016,13 +1586,6 @@
      "points": 1.0,
      "term": "recognition",
      "where": "abstract"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -16554,5 +16117,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-01"
+ "last_run": "2026-12-02"
 }

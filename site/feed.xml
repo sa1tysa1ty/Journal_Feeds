@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-01T10:21:00Z</updated>
+  <updated>2026-12-02T17:10:43Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
@@ -35,6 +35,16 @@
     <author><name>Florian Pistrol、Anna Weithaler</name></author>
     <category term="Contemporary Political Theory"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (8.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Florian Pistrol、Anna Weithaler&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Derrida、deconstruction&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[必读] Editorial Introduction: Reconsidering Lukács’ Destruction of Reason Today</title>
+    <id>urn:doi:10.1163/1569206x-bja10142</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1163/1569206x-bja10142"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Daniel Tutt、Matthew Sharpe</name></author>
+    <category term="Historical Materialism"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Historical Materialism&lt;/strong&gt; · 1-44 · 预印(online-first) · 必读 (8.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Daniel Tutt、Matthew Sharpe&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This editorial introduction reconsiders Georg Lukács’ The Destruction of Reason against influential dismissals of the book as a crude Stalinist tract. We reconstruct its long intellectual genesis in Lukács’ seldom addressed and commented upon writings on fascism from the early 1930s. They clarify his concept of irrationalism through its hostility to objective knowledge, aristocratic epistemology, abandonment of dialectics, and indirect apologetics of capitalism. The essay also considers the contemporary relevance of this work, suggesting that it implies a distinct theory of the engaged intellectual and that its concepts aid in the struggle to combat fascist ideology today. The authors contest Enzo Traverso’s interpretation and defend Lukács’ work as a vital resource for understanding contemporary authoritarian nationalism and the new right.&lt;/p&gt;&lt;p&gt;命中:Lukács、ideology&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[必读] The dialectic of neoliberalism: postfascism and the antipolitics of trump</title>
@@ -595,16 +605,5 @@
     <author><name>Eve Warburton</name></author>
     <category term="Perspectives on Politics"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Perspectives on Politics&lt;/strong&gt; · Vol. 24 No. 4 1860-1862 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Eve Warburton&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:revolution&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] &lt;i&gt;When Rebels Win: Ideology, Statebuilding, and Power After Civil Wars&lt;/i&gt;
-                    . By Kai Thaler. Ithaca, NY: Cornell University Press, 2025. 270p. – CORRIGENDUM</title>
-    <id>urn:doi:10.1017/s1537592726106082</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s1537592726106082"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Paul Staniland</name></author>
-    <category term="Perspectives on Politics"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Perspectives on Politics&lt;/strong&gt; · Vol. 24 No. 4 1879-1879 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Paul Staniland&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:ideology&lt;/p&gt;</content>
   </entry>
 </feed>

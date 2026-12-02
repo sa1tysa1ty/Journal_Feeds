@@ -1,11 +1,11 @@
 # 分数分布
 
 ```
-n = 1401   min -1.0   max 15.5
-percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.0  p99=12.7
-     -1.0 | # 24
+n = 1406   min -1.0   max 15.5
+percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.5  p99=12.7
+     -1.0 | # 26
      -0.2 | ######## 165
-      0.6 | ######################################## 736
+      0.6 | ######################################## 738
       1.5 | # 36
       2.3 | ########## 202
       3.1 |  15
@@ -13,7 +13,7 @@ percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.0  p99=12.7
       4.8 | ### 66
       5.6 | # 27
       6.4 | ## 37
-      7.2 |  17
+      7.2 |  18
       8.1 |  4
       8.9 |  16
       9.7 |  5
@@ -27,14 +27,14 @@ percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.0  p99=12.7
 
 
 建议:必读线取 p95,推荐线取 p75 —— 即每次收获约 5% 进必读。
-  must_read: 7.0
+  must_read: 7.5
   recommended: 3.0
 
 | 期刊 | 条目 | 中位分 | 最高分 |
 |---|---|---|---|
-| Perspectives on Politics | 244 | 1.0 | 6.0 |
+| Perspectives on Politics | 245 | 1.0 | 6.0 |
 | Thesis Eleven | 85 | 1.0 | 10.2 |
-| American Political Science Review | 66 | 1.0 | 4.0 |
+| American Political Science Review | 69 | 1.0 | 4.0 |
 | Political Studies | 63 | 1.0 | 5.0 |
 | Ethics | 60 | 1.0 | 5.0 |
 | Journal of the History of Philosophy | 58 | 0.0 | 4.0 |
@@ -49,7 +49,7 @@ percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.0  p99=12.7
 | Political Theology | 47 | 0.0 | 8.0 |
 | Critical Inquiry | 46 | 0.0 | 0.0 |
 | New Left Review | 37 | 1.0 | 4.0 |
-| Historical Materialism | 35 | 8.0 | 15.5 |
+| Historical Materialism | 36 | 8.0 | 15.5 |
 | Political Theory | 35 | 3.0 | 15.5 |
 | Continental Philosophy Review | 30 | 1.0 | 7.7 |
 | Angelaki | 30 | 1.0 | 11.0 |
