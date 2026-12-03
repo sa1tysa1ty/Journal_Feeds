@@ -1,12 +1,48 @@
 {
  "counts": {
-  "browse": 103,
+  "browse": 101,
   "must_read": 104,
-  "recommended": 334,
-  "total": 541
+  "recommended": 335,
+  "total": 540
  },
- "generated": "2026-12-02T17:10:43+00:00",
+ "generated": "2026-12-03T21:17:22+00:00",
  "items": [
+  {
+   "abstract": "In the study of political economy, we often observe the estrangement of economic theory from economic reality. Why is this so?",
+   "authors": [
+    "Cynthia Yuan Gao"
+   ],
+   "band": "recommended",
+   "doi": "10.1017/s1479244326100717",
+   "first_seen": "2026-12-03",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Modern Intellectual History",
+   "page": "1-12",
+   "published": "2026-12-03",
+   "score": 3.0,
+   "stage": "online-first",
+   "tier": "T2",
+   "title": "“The Problem of Connecting Theory with Reality in the Study of Political Economy,” by Wang Yanan. Translated with a Commentary, “Unfamiliar, Or Even Unknown”",
+   "url": "https://doi.org/10.1017/s1479244326100717",
+   "volume": "",
+   "why": [
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "political economy",
+     "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
+  },
   {
    "abstract": "",
    "authors": [
@@ -1619,27 +1655,6 @@
    ]
   },
   {
-   "abstract": "",
-   "authors": [
-    "Dana Lloyd"
-   ],
-   "band": "browse",
-   "doi": "10.1080/1462317x.2026.2738968",
-   "first_seen": "2026-12-01",
-   "has_abstract": false,
-   "issue": "",
-   "journal": "Political Theology",
-   "page": "1-3",
-   "published": "2026-11-30",
-   "score": 0.0,
-   "stage": "online-first",
-   "tier": "T3",
-   "title": "Why Political Theology Needs Children: An Introduction",
-   "url": "https://doi.org/10.1080/1462317x.2026.2738968",
-   "volume": "",
-   "why": []
-  },
-  {
    "abstract": "In recent years, radical realism has emerged as a distinctive approach in political philosophy, but critics ask what difference it makes in practice. This research note answers by demonstration. We first offer an explicit definition of radical realism, distinguishing it from liberal realism, from moralist ideology critique and from non-ideal theory. We then run a question of wide scholarly concern – political corruption – through the approach’s three central tools. Genealogy reconceptualises corruption from illicit exchange to the capture of public power. Epistemic ideology critique explains the persistence of the narrow concept and yields a testable hypothesis about perception-based measurement. Problem-solving, disciplined by conditions of power and motivation, redirects remedies from integrity management to counter-power institutions. The result is a jointly normative and empirical research agenda.",
    "authors": [
     "Ugur Aytac",
@@ -1928,27 +1943,6 @@
      "where": "abstract"
     }
    ]
-  },
-  {
-   "abstract": "",
-   "authors": [
-    "Susan B. Ridgely"
-   ],
-   "band": "browse",
-   "doi": "10.1080/1462317x.2026.2738969",
-   "first_seen": "2026-11-27",
-   "has_abstract": false,
-   "issue": "",
-   "journal": "Political Theology",
-   "page": "1-4",
-   "published": "2026-11-26",
-   "score": 0.0,
-   "stage": "online-first",
-   "tier": "T3",
-   "title": "Response",
-   "url": "https://doi.org/10.1080/1462317x.2026.2738969",
-   "volume": "",
-   "why": []
   },
   {
    "abstract": "",
@@ -16117,5 +16111,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-02"
+ "last_run": "2026-12-03"
 }
