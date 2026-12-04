@@ -1,15 +1,15 @@
 # 分数分布
 
 ```
-n = 1410   min -1.0   max 15.5
+n = 1412   min -1.0   max 15.5
 percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.5  p99=12.7
      -1.0 | # 26
      -0.2 | ######## 165
       0.6 | ######################################## 741
       1.5 | # 36
-      2.3 | ########## 203
+      2.3 | ########### 204
       3.1 |  15
-      4.0 | # 23
+      4.0 | # 24
       4.8 | ### 66
       5.6 | # 27
       6.4 | # 37
@@ -39,14 +39,14 @@ percentile:  p50=1.0  p75=3.0  p90=5.0  p95=7.5  p99=12.7
 | Ethics | 60 | 1.0 | 5.0 |
 | Journal of the History of Philosophy | 58 | 0.0 | 4.0 |
 | Modern Intellectual History | 56 | 1.0 | 9.0 |
-| Constellations | 55 | 3.0 | 15.2 |
+| Constellations | 56 | 3.0 | 15.2 |
 | Polity | 53 | 1.0 | 9.0 |
 | Contemporary Political Theory | 51 | 3.0 | 8.0 |
 | Theory, Culture & Society | 50 | 1.0 | 13.0 |
 | Philosophy & Social Criticism | 49 | 5.7 | 14.5 |
+| Political Theology | 48 | 0.0 | 8.0 |
 | Theory & Event | 48 | 3.0 | 8.0 |
 | The Review of Politics | 47 | 1.0 | 5.0 |
-| Political Theology | 47 | 0.0 | 8.0 |
 | Critical Inquiry | 46 | 0.0 | 0.0 |
 | New Left Review | 37 | 1.0 | 4.0 |
 | Historical Materialism | 36 | 8.0 | 15.5 |

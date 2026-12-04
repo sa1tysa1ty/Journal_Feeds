@@ -2,11 +2,68 @@
  "counts": {
   "browse": 101,
   "must_read": 104,
-  "recommended": 335,
-  "total": 540
+  "recommended": 337,
+  "total": 542
  },
- "generated": "2026-12-03T21:17:22+00:00",
+ "generated": "2026-12-04T10:55:01+00:00",
  "items": [
+  {
+   "abstract": "",
+   "authors": [
+    "Casey Stanley"
+   ],
+   "band": "recommended",
+   "doi": "10.1080/1462317x.2026.2765077",
+   "first_seen": "2026-12-04",
+   "has_abstract": false,
+   "issue": "",
+   "journal": "Political Theology",
+   "page": "1-23",
+   "published": "2026-12-04",
+   "score": 4.0,
+   "stage": "online-first",
+   "tier": "T3",
+   "title": "Scotus, AI, and Human Distinction: Freedom Beyond Alienation in Post-Labor Capitalism",
+   "url": "https://doi.org/10.1080/1462317x.2026.2765077",
+   "volume": "",
+   "why": [
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "alienation",
+     "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "Ioannis Kampourakis"
+   ],
+   "band": "recommended",
+   "doi": "10.1111/1467-8675.70100",
+   "first_seen": "2026-12-04",
+   "has_abstract": false,
+   "issue": "",
+   "journal": "Constellations",
+   "page": "",
+   "published": "2026-12-03",
+   "score": 3.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "The Law of Capitalism and How to Transform It",
+   "url": "https://doi.org/10.1111/1467-8675.70100",
+   "volume": "",
+   "why": []
+  },
   {
    "abstract": "In the study of political economy, we often observe the estrangement of economic theory from economic reality. Why is this so?",
    "authors": [
@@ -33,13 +90,6 @@
      "points": 2.0,
      "term": "political economy",
      "where": "title"
-    },
-    {
-     "group": "时新度",
-     "kind": "recency",
-     "points": 0.0,
-     "term": "0 天内",
-     "where": "date"
     }
    ]
   },
@@ -16111,5 +16161,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-03"
+ "last_run": "2026-12-04"
 }
