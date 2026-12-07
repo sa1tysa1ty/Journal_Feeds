@@ -1,12 +1,78 @@
 {
  "counts": {
   "browse": 106,
-  "must_read": 104,
-  "recommended": 340,
-  "total": 550
+  "must_read": 106,
+  "recommended": 342,
+  "total": 554
  },
- "generated": "2026-12-06T02:55:00+00:00",
+ "generated": "2026-12-07T02:57:58+00:00",
  "items": [
+  {
+   "abstract": "In Destruction of Reason Lukács classifies Nietzsche amongst other ‘irrationalists’ such as the late Schelling, Bergson, and Heidegger. More importantly, Nietzsche explicitly puts irrationalism into the service of anti-egalitarian politics. This article argues that while Lukács is correct about Nietzsche’s reactionary, anti-egalitarian politics, Lukács’s analysis of Nietzsche’s epistemology could benefit from considering how Nietzsche drew upon the physiological neo-Kantianism of his day. This matters because it is precisely by way of his commitment to naturalism that Nietzsche aims to vindicate global scepticism: we lack access to epistemic criteria for adjudicating between competing interpretations. It is this peculiar conjunction of naturalism and scepticism that makes reckoning with Nietzsche an urgent task for Marxists who argue that naturalism is compatible with rationalism.",
+   "authors": [
+    "Carl B. Sachs"
+   ],
+   "band": "must_read",
+   "doi": "10.1163/1569206x-bja10144",
+   "first_seen": "2026-12-07",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-20",
+   "published": "2026-12-04",
+   "score": 9.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "From Physiological Psychology to Global Scepticism: In Defence of Lukács’s Nietzsche",
+   "url": "https://doi.org/10.1163/1569206x-bja10144",
+   "volume": "",
+   "why": [
+    {
+     "group": "卢卡奇与法兰克福学派",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Lukács",
+     "where": "title"
+    },
+    {
+     "group": "后海德格尔与欧陆本体论",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "Heidegger",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "Henri Lefebvre",
+    "Roberto Mozzachiodi"
+   ],
+   "band": "must_read",
+   "doi": "10.1163/1569206x-bja10147",
+   "first_seen": "2026-12-07",
+   "has_abstract": false,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-45",
+   "published": "2026-12-04",
+   "score": 7.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Georg Lukács – Presentation Delivered at the Hungarian Institute of Paris 8 June 1955",
+   "url": "https://doi.org/10.1163/1569206x-bja10147",
+   "volume": "",
+   "why": [
+    {
+     "group": "卢卡奇与法兰克福学派",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Lukács",
+     "where": "title"
+    }
+   ]
+  },
   {
    "abstract": "This article identifies the emergence of an abolitionist moment within the German literary public in the period between 1788 and 1807. Analyzing the formation of Kantian philosophy against the backdrop of this moment, the article outlines a constellation of Kantian thinkers who explicitly criticized the transatlantic slave trade. By tracing the conceptual transformation of Immanuel Kant’s categorical imperative to G. W. F. Hegel’s concept of recognition within this Kantian constellation, the article demonstrates how the question of the slave trade shaped the development of classical German thought. Closer analysis of the constellation shows that the Kantian critique of slavery was not merely abstract philosophy. The Danish minister of finance and key architect of the Danish abolition of the slave trade, for instance, sought to translate Kantian thought into political practice. Following these intellectual and political connections, the article argues that the emergence of an abolitionist orientation within Kantian thought was part of a collective communicative process involving philosophers, writers, and political actors. This process not only transformed the reception and applicat",
    "authors": [
@@ -69,6 +135,80 @@
      "points": 4.0,
      "term": "alienation",
      "where": "title"
+    }
+   ]
+  },
+  {
+   "abstract": "The unity of the working class is a perennial issue in Marx’s work. Establishing this unity is the main political task of the working class, something that will enable it to conquer political power and economic emancipation. Though some of the reasons for the disunion of the working class have been raised in the literature, due notice has not been given to the way Marx deals with the problem in the first volume of Capital . This forms this article’s main focus. It is especially in the chapter on machinery that Marx presents reasons for disunion and shows the contradictory socialisation of the working class by capital. Marx shows how the revolutionary potential contained in his analysis of relative surplus-value is realised in distorted forms of working-class consciousness which often lead to political disorientation and apathy.",
+   "authors": [
+    "Nikolaos Folinas",
+    "Thomas Noutsopoulos"
+   ],
+   "band": "recommended",
+   "doi": "10.1163/1569206x-bja10137",
+   "first_seen": "2026-12-07",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-26",
+   "published": "2026-12-03",
+   "score": 6.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "In Unity the Power: The Disunion of the Working Class",
+   "url": "https://doi.org/10.1163/1569206x-bja10137",
+   "volume": "",
+   "why": [
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "Marx",
+     "where": "abstract"
+    },
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 1.0,
+     "term": "emancipation",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "This essay reads the often-coerced movements into, around, and out of modern Palestine/Israel as moments in a history of proletarianisation. We concentrate on three transformations of the agrarian sphere which have been accompanied by the recruitment of ‘foreign’ groups. Following an introduction tracing the broad historical curve of Palestine/Israel’s agricultural sector, we examine the appearance of a workforce of Egyptian origin in the Palestinian-owned citrus industry of the mid-nineteenth century; the arrival of Yemeni Jews for work in Zionist moshavot in the early twentieth century; and the importation of Thai migrants to work on Israeli farms beginning in the early 1990s. We argue that agrarian proletarianisation is associated with racialisations that form at an oblique angle to the settler/indigenous/migrant divide, but also plays a part in constituting it. Attention to such subaltern movements can contribute to an emplacement of settler colonialism in Palestine/Israel in a non-Eurocentric history of global political economy.",
+   "authors": [
+    "Matan Kaminer",
+    "Zvi Ben-Dor Benite"
+   ],
+   "band": "recommended",
+   "doi": "10.1163/1569206x-bja10138",
+   "first_seen": "2026-12-07",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-31",
+   "published": "2026-12-03",
+   "score": 6.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Workers From Elsewhere: Migration and Agrarian Proletarianisation in Palestine/Israel",
+   "url": "https://doi.org/10.1163/1569206x-bja10138",
+   "volume": "",
+   "why": [
+    {
+     "group": "葛兰西与霸权",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "subaltern",
+     "where": "abstract"
+    },
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 1.0,
+     "term": "political economy",
+     "where": "abstract"
     }
    ]
   },
@@ -16365,5 +16505,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-06"
+ "last_run": "2026-12-07"
 }
