@@ -91,7 +91,7 @@ check("T1 item kept regardless of score", doi in kept_dois)
 check("T2 item with hits kept", "10.1080/0893569.2026.999" in kept_dois)
 check("T2 item with zero hits dropped",
       "10.1017/s0003055426000111" not in kept_dois or apsr["hits"] > 0)
-check("T3 item survives as monthly top-N", "10.1086/ci.2026.77" in kept_dois)
+check("T3 item survives as monthly top-N", "10.1086/ca.2026.77" in kept_dois)
 
 print("\n=== scores ===")
 for s in sorted(scored, key=lambda x: -x["score"]):
