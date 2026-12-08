@@ -129,9 +129,42 @@ journals:
     verified: false
     note: "Crossref 覆盖弱"
 
-  # ---------------- T3 泛读刊 ----------------
+  # 2026-12 新增:美学政治／代表理论
+  - name: Representation
+    issn: "0034-4893"
+    tier: T2
+    verified: false
+    note: "代表理论那场争论的专刊"
+  - name: Democratic Theory
+    issn: "2332-8894"
+    tier: T2
+    verified: false
+  - name: Critical Review of International Social and Political Philosophy
+    issn: "1369-8230"
+    tier: T2
+    verified: false
   - name: Critical Inquiry
     issn: "0093-1896"
+    tier: T2
+    verified: false
+    note: "2026-12 由 T3 升 T2:Panagia 等在此发表,旧词表下 46 条全 0 分"
+
+  # ---------------- T3 泛读刊 ----------------
+  - name: Public Culture
+    issn: "0899-2363"
+    tier: T3
+    verified: false
+  - name: Current Anthropology
+    issn: "0011-3204"
+    tier: T3
+    verified: false
+    note: "只为 Frank 那类人群／民粹文章"
+  - name: The Journal of Aesthetics and Art Criticism
+    issn: "0021-8529"
+    tier: T3
+    verified: false
+  - name: The British Journal of Aesthetics
+    issn: "0007-0904"
     tier: T3
     verified: false
   - name: Social Research

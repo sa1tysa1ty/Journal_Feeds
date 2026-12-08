@@ -48,6 +48,35 @@ authors:
     - Hamza
     - Žižek
     - Zizek
+    # 2026-12 新增:美学政治／代表理论／可见性(论文选题 aesthetic emancipation)
+    - Panagia
+    - Disch
+    - Saward
+    - Urbinati
+    - Schaub
+    - Gooding-Williams
+    - Zerilli
+    - Markell
+    - Kompridis
+    - Menke
+    - Rebentisch
+    - Pachirat
+    - Zacka
+    - Sartwell
+    - Rockhill
+    - Fricker
+    - Dotson
+    - Brighenti
+    - Asenbaum
+    - Marchart
+    - Hartman
+    - Moten
+    - Campt
+    - Pitkin
+    - Mansbridge
+    - Ferrara
+    # 注:Frank / Green / Chambers 故意不收——姓氏太常见,
+    #    它们只进下面的「人物」组,用全名匹配
 
 keywords:
   - group: 阿尔都塞系
@@ -134,6 +163,36 @@ keywords:
       - Hamza
       - Žižek
       - Zizek
+      # 2026-12 新增:全名匹配,避免裸姓氏误报
+      - Davide Panagia
+      - Jason Frank
+      - Lisa Disch
+      - Michael Saward
+      - Nadia Urbinati
+      - Jörg Schaub
+      - Joerg Schaub
+      - Robert Gooding-Williams
+      - Linda Zerilli
+      - Patchen Markell
+      - Jeffrey Edward Green
+      - Nikolas Kompridis
+      - Christoph Menke
+      - Juliane Rebentisch
+      - Timothy Pachirat
+      - Bernardo Zacka
+      - Crispin Sartwell
+      - Gabriel Rockhill
+      - Alessandro Ferrara
+      - Miranda Fricker
+      - Kristie Dotson
+      - Andrea Mubi Brighenti
+      - Hans Asenbaum
+      - Oliver Marchart
+      - Saidiya Hartman
+      - Fred Moten
+      - Tina Campt
+      - Pitkin
+      - Jane Mansbridge
 
   - group: 黑格尔—马克思
     weight: 2.0
@@ -232,10 +291,11 @@ keywords:
       - misrecognition
       - Anerkennung
 
-  - group: 美学与分歧
+  - group: 美学政治与显现
     weight: 2.5
     terms:
       - distribution of the sensible
+      - partition of the sensible
       - partage du sensible
       - mésentente               # 注:不用英文 "disagreement",太泛
       - dissensus
@@ -246,6 +306,81 @@ keywords:
       - emancipated spectator
       - politics of aesthetics
       - proletarian nights
+      # 2026-12 新增:显现／审美解放一侧
+      - aesthetic emancipation
+      - aesthetic freedom
+      - aesthetic education
+      - aesthetic recognition
+      - political aesthetics
+      - aesthetics of politics
+      - aesthetic turn
+      - aestheticization
+      - aestheticisation
+      - space of appearance
+      - spaces of appearance
+      - politics of appearance
+      - modes of appearance
+      - democratic sublime
+      - popular assembly
+      - popular assemblies
+      - crowd politics
+      - figuration of the people
+      - sensus communis
+      - reflective judgment
+      - reflective judgement
+      - aesthetic judgment
+      - aesthetic judgement
+      - Schiller
+      # 注:裸 "appearance" / "visibility" / "judgment" 一律不收,泛用语境太多
+
+  - group: 代表理论与建构主义转向
+    weight: 2.5
+    terms:
+      - constructivist turn
+      - representative claim
+      - representative claims
+      - claim-making
+      - claims-making
+      - making constituencies
+      - constituency formation
+      - hegemonic representation
+      - surrogate representation
+      - gyroscopic representation
+      - anticipatory representation
+      - crisis of representation
+      - Darstellung
+      - Vertretung
+      - diarchy
+      - audience democracy
+      - ocular democracy
+      - plebiscitarian
+      # 注:裸 "representation" 不收;"descriptive/substantive representation"
+      #    也不收——那是经验代表性文献,会把定量性别／族裔研究全灌进来
+
+  - group: 可见性与认知排除
+    weight: 2.0
+    terms:
+      - politics of visibility
+      - politics of invisibility
+      - regime of visibility
+      - regimes of visibility
+      - visibility politics
+      - politics of sight
+      - invisibilization
+      - invisibilisation
+      - politics of opacity
+      - right to opacity
+      - epistemic injustice
+      - hermeneutical injustice
+      - testimonial injustice
+      - testimonial smothering
+      - epistemic exclusion
+      - state legibility
+      - illegibility
+      - classification struggle
+      - symbolic power
+      - right to have rights
+      - statelessness
 
   - group: 后海德格尔与欧陆本体论
     weight: 2.0
@@ -283,6 +418,13 @@ keywords:
       - democratic theory
       - radical democracy
       - populism
+      # 2026-12 新增:弱信号,靠组合上分
+      - political representation
+      - popular sovereignty
+      - public sphere
+      - counterpublic
+      - aesthetics
+      - visibility
 
 # 降权词:命中则扣分(过滤掉学科噪音)
 penalties:
