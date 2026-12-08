@@ -13,7 +13,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-20",
   "published": "2026-12-04",
   "score": 9.0,
@@ -54,7 +54,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-45",
   "published": "2026-12-04",
   "score": 7.0,
@@ -87,7 +87,7 @@
   "issn": "1479-2443",
   "issue": "",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-25",
   "published": "2026-12-04",
   "score": 6.0,
@@ -127,7 +127,7 @@
   "issn": "1462-317X",
   "issue": "",
   "journal": "Political Theology",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-23",
   "published": "2026-12-04",
   "score": 4.0,
@@ -161,7 +161,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-26",
   "published": "2026-12-03",
   "score": 6.0,
@@ -202,7 +202,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-31",
   "published": "2026-12-03",
   "score": 6.0,
@@ -242,7 +242,7 @@
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-12-03",
   "score": 3.0,
@@ -267,7 +267,7 @@
   "issn": "1479-2443",
   "issue": "",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-12",
   "published": "2026-12-03",
   "score": 3.0,
@@ -283,6 +283,106 @@
     "points": 2.0,
     "term": "political economy",
     "where": "title"
+   }
+  ]
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Benjamin Randolph"
+  ],
+  "band": "must_read",
+  "doi": "10.1057/s41296-026-00850-8",
+  "first_seen": "2026-09-24",
+  "has_abstract": false,
+  "hits": 3,
+  "issn": "1470-8914",
+  "issue": "1",
+  "journal": "Contemporary Political Theory",
+  "last_seen": "2026-11-17",
+  "page": "",
+  "published": "2026-12-01",
+  "score": 15.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "Modern aesthetics and democratic life: the struggle for aesthetic freedom: Jörg Schaub, Bloomsbury Academic, London, 2026, 288pp., ISBN 9781350586727",
+  "url": "https://doi.org/10.1057/s41296-026-00850-8",
+  "volume": "25",
+  "why": [
+   {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 5.0,
+    "term": "Jörg Schaub",
+    "where": "title"
+   },
+   {
+    "group": "美学政治与显现",
+    "kind": "keyword",
+    "points": 5.0,
+    "term": "aesthetic freedom",
+    "where": "title"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "aesthetics",
+    "where": "title"
+   }
+  ]
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "James Fishkin",
+   "Lisa Disch",
+   "Eric Beerbohm",
+   "Alex Zakaras",
+   "Samuel Hayat",
+   "Cristina Lafont",
+   "Nadia Urbinati"
+  ],
+  "band": "must_read",
+  "doi": "10.1057/s41296-026-00852-6",
+  "first_seen": "2026-10-01",
+  "has_abstract": false,
+  "hits": 3,
+  "issn": "1470-8914",
+  "issue": "1",
+  "journal": "Contemporary Political Theory",
+  "last_seen": "2026-11-17",
+  "page": "",
+  "published": "2026-12-01",
+  "score": 14.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "Lottery: friend or foe to democracy?: Cristina Lafont and Nadia Urbinati, The Lottocratic Mentality: Defending Democracy against Lottocracy (Oxford: Oxford University Press, 2024)",
+  "url": "https://doi.org/10.1057/s41296-026-00852-6",
+  "volume": "25",
+  "why": [
+   {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 5.0,
+    "term": "Nadia Urbinati",
+    "where": "title"
+   },
+   {
+    "group": "watchlist",
+    "kind": "author",
+    "points": 3.0,
+    "term": "Disch",
+    "where": "author"
+   },
+   {
+    "group": "watchlist",
+    "kind": "author",
+    "points": 3.0,
+    "term": "Urbinati",
+    "where": "author"
    }
   ]
  },
@@ -415,7 +515,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-44",
   "published": "2026-12-01",
   "score": 8.0,
@@ -686,7 +786,7 @@
   "issn": "0090-5917",
   "issue": "6",
   "journal": "Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "896-921",
   "published": "2026-12-01",
   "score": 6.0,
@@ -792,7 +892,7 @@
   "issn": "1470-8914",
   "issue": "1",
   "journal": "Contemporary Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-12-01",
   "score": 5.0,
@@ -825,7 +925,7 @@
   "issn": "0090-5917",
   "issue": "6",
   "journal": "Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "872-895",
   "published": "2026-12-01",
   "score": 5.0,
@@ -858,7 +958,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "987-1006",
   "published": "2026-12-01",
   "score": 5.0,
@@ -931,7 +1031,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "757-778",
   "published": "2026-12-01",
   "score": 4.0,
@@ -1666,62 +1766,6 @@
   "abstract": "",
   "announced": false,
   "authors": [
-   "Benjamin Randolph"
-  ],
-  "band": "recommended",
-  "doi": "10.1057/s41296-026-00850-8",
-  "first_seen": "2026-09-24",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "1470-8914",
-  "issue": "1",
-  "journal": "Contemporary Political Theory",
-  "last_seen": "2026-11-17",
-  "page": "",
-  "published": "2026-12-01",
-  "score": 3.0,
-  "stage": "in-issue",
-  "tier": "T1",
-  "title": "Modern aesthetics and democratic life: the struggle for aesthetic freedom: Jörg Schaub, Bloomsbury Academic, London, 2026, 288pp., ISBN 9781350586727",
-  "url": "https://doi.org/10.1057/s41296-026-00850-8",
-  "volume": "25",
-  "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "James Fishkin",
-   "Lisa Disch",
-   "Eric Beerbohm",
-   "Alex Zakaras",
-   "Samuel Hayat",
-   "Cristina Lafont",
-   "Nadia Urbinati"
-  ],
-  "band": "recommended",
-  "doi": "10.1057/s41296-026-00852-6",
-  "first_seen": "2026-10-01",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "1470-8914",
-  "issue": "1",
-  "journal": "Contemporary Political Theory",
-  "last_seen": "2026-11-17",
-  "page": "",
-  "published": "2026-12-01",
-  "score": 3.0,
-  "stage": "in-issue",
-  "tier": "T1",
-  "title": "Lottery: friend or foe to democracy?: Cristina Lafont and Nadia Urbinati, The Lottocratic Mentality: Defending Democracy against Lottocracy (Oxford: Oxford University Press, 2024)",
-  "url": "https://doi.org/10.1057/s41296-026-00852-6",
-  "volume": "25",
-  "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
    "Zeynep Pamuk",
    "Lisa Herzog",
    "Alfred Moore",
@@ -1736,7 +1780,7 @@
   "issn": "1470-8914",
   "issue": "1",
   "journal": "Contemporary Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-12-01",
   "score": 3.0,
@@ -1940,7 +1984,7 @@
   "issn": "1470-8914",
   "issue": "1",
   "journal": "Contemporary Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-12-01",
   "score": 3.0,
@@ -1965,7 +2009,7 @@
   "issn": "0090-5917",
   "issue": "6",
   "journal": "Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "823-849",
   "published": "2026-12-01",
   "score": 3.0,
@@ -1990,7 +2034,7 @@
   "issn": "0090-5917",
   "issue": "6",
   "journal": "Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "799-822",
   "published": "2026-12-01",
   "score": 3.0,
@@ -2015,7 +2059,7 @@
   "issn": "1537-5927",
   "issue": "4",
   "journal": "Perspectives on Politics",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1871-1872",
   "published": "2026-12-01",
   "score": 3.0,
@@ -2081,7 +2125,7 @@
   "issn": "1537-5927",
   "issue": "4",
   "journal": "Perspectives on Politics",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1860-1862",
   "published": "2026-12-01",
   "score": 3.0,
@@ -2104,6 +2148,39 @@
   "abstract": "",
   "announced": false,
   "authors": [
+   "Dominika Koter"
+  ],
+  "band": "recommended",
+  "doi": "10.1017/s1537592726106008",
+  "first_seen": "2026-09-16",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "1537-5927",
+  "issue": "4",
+  "journal": "Perspectives on Politics",
+  "last_seen": "2026-12-08",
+  "page": "1859-1860",
+  "published": "2026-12-01",
+  "score": 3.0,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "The Political Logic of Cultural Revival: Ethnic Visibility, Linked Fate, and Electoral Politics in Africa. By Amanda Lea Robinson. Oxford: Oxford University Press, 2024. 229p.",
+  "url": "https://doi.org/10.1017/s1537592726106008",
+  "volume": "24",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "visibility",
+    "where": "title"
+   }
+  ]
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
    "Paul Staniland"
   ],
   "band": "recommended",
@@ -2114,7 +2191,7 @@
   "issn": "1537-5927",
   "issue": "4",
   "journal": "Perspectives on Politics",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1879-1879",
   "published": "2026-12-01",
   "score": 3.0,
@@ -2147,7 +2224,7 @@
   "issn": "0034-6705",
   "issue": "",
   "journal": "The Review of Politics",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-21",
   "published": "2026-12-01",
   "score": 2.0,
@@ -2203,6 +2280,58 @@
  {
   "abstract": "",
   "announced": false,
+  "authors": [
+   "Julia Ashworth"
+  ],
+  "band": "browse",
+  "doi": "10.1086/743556",
+  "first_seen": "2026-12-08",
+  "has_abstract": false,
+  "hits": 0,
+  "issn": "0011-3204",
+  "issue": "",
+  "journal": "Current Anthropology",
+  "last_seen": "2026-12-08",
+  "page": "000-000",
+  "published": "2026-12-01",
+  "score": 0.0,
+  "stage": "online-first",
+  "tier": "T3",
+  "title": "Shining Light on the Brown Grove Community: Social Media and Collective Witnessing as Modes of Promoting Activist Solidarity",
+  "url": "https://doi.org/10.1086/743556",
+  "volume": "",
+  "why": []
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Nathaniel J. Dominy",
+   "Smithy Clark",
+   "Catherine Hobaiter"
+  ],
+  "band": "browse",
+  "doi": "10.1086/743590",
+  "first_seen": "2026-12-08",
+  "has_abstract": false,
+  "hits": 0,
+  "issn": "0011-3204",
+  "issue": "",
+  "journal": "Current Anthropology",
+  "last_seen": "2026-12-08",
+  "page": "000-000",
+  "published": "2026-12-01",
+  "score": 0.0,
+  "stage": "online-first",
+  "tier": "T3",
+  "title": "Fishing with Firelight",
+  "url": "https://doi.org/10.1086/743590",
+  "volume": "",
+  "why": []
+ },
+ {
+  "abstract": "",
+  "announced": false,
   "authors": [],
   "band": "browse",
   "doi": "10.1353/sor.2026.a1009016",
@@ -2212,7 +2341,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "ix-xiii",
   "published": "2026-12-01",
   "score": 0.0,
@@ -2237,7 +2366,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "723-756",
   "published": "2026-12-01",
   "score": 0.0,
@@ -2262,7 +2391,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "779-796",
   "published": "2026-12-01",
   "score": 0.0,
@@ -2270,56 +2399,6 @@
   "tier": "T3",
   "title": "Population Decline, Reproductive Reductionism, and Environmental Crisis",
   "url": "https://doi.org/10.1353/sor.2026.a1009019",
-  "volume": "93",
-  "why": []
- },
- {
-  "abstract": ": This essay places today's American pronatalism in the context of pronatalisms in the United States over the past 125 years, identifying four distinct moments: the jingoist pronatalism of the turn of the twentieth century; the eugenic pronatalism of the interwar period; the neoliberal pronatalism of the second half of the twentieth century; and today's pronatalism, which draws from a range of religious and secular ideologies. The essay argues that the target of these pronatalisms—including the current one—has not been population size, but rather population composition, and that each pronatalism has been selective, combining efforts to increase the birth rate of some segments of US society with efforts to reduce that of others and/or to restrict immigration.",
-  "announced": false,
-  "authors": [
-   "Emily Klancher Merchant"
-  ],
-  "band": "browse",
-  "doi": "10.1353/sor.2026.a1009020",
-  "first_seen": "2026-12-05",
-  "has_abstract": true,
-  "hits": 0,
-  "issn": "1944-768X",
-  "issue": "4",
-  "journal": "Social Research",
-  "last_seen": "2026-12-07",
-  "page": "797-825",
-  "published": "2026-12-01",
-  "score": 0.0,
-  "stage": "in-issue",
-  "tier": "T3",
-  "title": "From Race Suicide to Human Extinction: American Pronatalisms Past and Present",
-  "url": "https://doi.org/10.1353/sor.2026.a1009020",
-  "volume": "93",
-  "why": []
- },
- {
-  "abstract": ": Ectogenesis is the most prominent of several pronatalist technologies under development today to compensate for Japan's declining birth rate ( shōshika ), a trend linked to the concomitant decline in marriage, which remains the only socially acceptable milieu for childbirth. I explore the sociohistorical context of imagined and actual propositions in response to diverse demographic challenges over the past 150 years. I summarize demographic trends in premodern Japan, but my point of analytical departure is the late nineteenth century, when demographic discourses converged within a policy framework of eugenics and scientific nationalism to address the urgent demands of nation-building and imperialist expansion. I argue that the legacy of these early initiatives continues to inform both the rhetoric and the realities of demographic strategizing in the twenty-first century.",
-  "announced": false,
-  "authors": [
-   "Jennifer Robertson"
-  ],
-  "band": "browse",
-  "doi": "10.1353/sor.2026.a1009021",
-  "first_seen": "2026-12-05",
-  "has_abstract": true,
-  "hits": 0,
-  "issn": "1944-768X",
-  "issue": "4",
-  "journal": "Social Research",
-  "last_seen": "2026-12-07",
-  "page": "827-853",
-  "published": "2026-12-01",
-  "score": 0.0,
-  "stage": "in-issue",
-  "tier": "T3",
-  "title": "From Eugenics to Ectogenesis: 150 Years of Demographic Strategizing in Japan",
-  "url": "https://doi.org/10.1353/sor.2026.a1009021",
   "volume": "93",
   "why": []
  },
@@ -2337,7 +2416,7 @@
   "issn": "0090-5917",
   "issue": "",
   "journal": "Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-11-30",
   "score": 5.0,
@@ -2355,6 +2434,31 @@
     "where": "abstract"
    }
   ]
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Emine Hande Tuna"
+  ],
+  "band": "browse",
+  "doi": "10.1093/jaac/kpag049",
+  "first_seen": "2026-12-08",
+  "has_abstract": false,
+  "hits": 0,
+  "issn": "0021-8529",
+  "issue": "",
+  "journal": "The Journal of Aesthetics and Art Criticism",
+  "last_seen": "2026-12-08",
+  "page": "",
+  "published": "2026-11-30",
+  "score": 0.0,
+  "stage": "online-first",
+  "tier": "T3",
+  "title": "<i>Seeing More: Kant’s Theory of Imagination</i>\n                    , Samantha Matherne",
+  "url": "https://doi.org/10.1093/jaac/kpag049",
+  "volume": "",
+  "why": []
  },
  {
   "abstract": "In recent years, radical realism has emerged as a distinctive approach in political philosophy, but critics ask what difference it makes in practice. This research note answers by demonstration. We first offer an explicit definition of radical realism, distinguishing it from liberal realism, from moralist ideology critique and from non-ideal theory. We then run a question of wide scholarly concern – political corruption – through the approach’s three central tools. Genealogy reconceptualises corruption from illicit exchange to the capture of public power. Epistemic ideology critique explains the persistence of the narrow concept and yields a testable hypothesis about perception-based measurement. Problem-solving, disciplined by conditions of power and motivation, redirects remedies from integrity management to counter-power institutions. The result is a jointly normative and empirical research agenda.",
@@ -2377,7 +2481,7 @@
   "issn": "0032-3217",
   "issue": "",
   "journal": "Political Studies",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-11-28",
   "score": 2.0,
@@ -2410,7 +2514,7 @@
   "issn": "1440-9917",
   "issue": "",
   "journal": "Critical Horizons",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-9",
   "published": "2026-11-27",
   "score": 5.0,
@@ -2439,14 +2543,14 @@
   "doi": "10.1017/s0034670526101429",
   "first_seen": "2026-11-28",
   "has_abstract": true,
-  "hits": 1,
+  "hits": 2,
   "issn": "0034-6705",
   "issue": "",
   "journal": "The Review of Politics",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-4",
   "published": "2026-11-27",
-  "score": 3.5,
+  "score": 4.38,
   "stage": "online-first",
   "tier": "T2",
   "title": "Author’s Response: Rule and its Wages",
@@ -2458,6 +2562,13 @@
     "kind": "keyword",
     "points": 2.5,
     "term": "Rancière",
+    "where": "abstract"
+   },
+   {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 0.88,
+    "term": "Robert Gooding-Williams",
     "where": "abstract"
    }
   ]
@@ -2476,7 +2587,7 @@
   "issn": "0003-0554",
   "issue": "",
   "journal": "American Political Science Review",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-11",
   "published": "2026-11-27",
   "score": 3.0,
@@ -2496,6 +2607,48 @@
   ]
  },
  {
+  "abstract": "When thinking about public opinion, politicians commonly exhibit three general perceptual errors: a tendency to overestimate their constituents’ conservatism ( conservative bias ), a tendency to hold more accurate knowledge of privileged constituents than constituents in general ( privilege bias ), and a tendency to overestimate how much their constituents share their views ( projection bias ). Studies documenting these patterns invariably rely on assessing politicians’ perceptions of aggregated public opinion. In practice, however, politicians heavily prioritize and rely on the opinions of individual constituents, raising concerns about the external validity of these findings. Thus, in this article, we explore whether politicians’ common perceptual errors persist when they think about specific individual constituents, rather than aggregate public opinion. We assign more than 1,400 Canadian politicians to predict the ideology and issue positions of more than 4,000 randomly generated citizen profiles that vary by a host of salient sociodemographic and political factors. We then compare their evaluations to estimates of these citizens’ real-life positions drawn from a general population survey. We find that politicians do not exhibit conservative bias or privilege bias when making inferences about individual constituents. However, even when thinking about individual constituents, projection bias persists, and the perception errors it creates are amplified when politicians are more similar to their constituents. We discuss the implications of these findings for theories of political representation.",
+  "announced": false,
+  "authors": [
+   "JACK LUCAS",
+   "LIOR SHEFFER",
+   "NOAM TITELMAN"
+  ],
+  "band": "browse",
+  "doi": "10.1017/s0003055426102238",
+  "first_seen": "2026-11-28",
+  "has_abstract": true,
+  "hits": 2,
+  "issn": "0003-0554",
+  "issue": "",
+  "journal": "American Political Science Review",
+  "last_seen": "2026-12-08",
+  "page": "1-14",
+  "published": "2026-11-27",
+  "score": 2.35,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Do Politicians’ Errors in Understanding Public Opinion Persist When They Encounter Individual Constituents?",
+  "url": "https://doi.org/10.1017/s0003055426102238",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "ideology",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "political representation",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "In a certain account of contemporary theoretical phenomenology—as it has developed since the 1960s, especially within the French-speaking world—phenomena are not conceived as static givens but as dynamic, pre-phenomenal processes, the analysis of which demands a methodological move beyond the premises of natural experience. The discipline investigates the conditions of phenomenalization itself, revealing the original processes of sense-formation that underlie experience. Central methodological tools include phenomenological “construction” and “contraction”, which trace the genesis of sense and the affective link between subjectivity and the world. Phenomenological construction undermines the precedence of the descriptive approach; phenomenological contraction identifies the pre-reflective, pre-objective source of consciousness’s engagement with phenomena, integrating self-affection (Henry), condensation of affectivity (Richir), and the synthesis of objects (Kant). This framework avoids both naive realism and subjectivism, emphasizing that phenomena are never fully present or self-identical, but emerge in a flickering interplay between appearance and concealment, grounded in a “transcendental matrix of sense-formation”. Theoretical generative phenomenology thereby articulates a rigorous, pre-phenomenal field in which epistemological and ontological dimensions are inseparably intertwined, revealing the conditions of appearance and establishing a coherent, dynamic account of the original relation between consciousness and the world.",
   "announced": false,
   "authors": [
@@ -2509,7 +2662,7 @@
   "issn": "1387-2842",
   "issue": "",
   "journal": "Continental Philosophy Review",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-11-27",
   "score": 2.0,
@@ -2529,41 +2682,6 @@
   ]
  },
  {
-  "abstract": "When thinking about public opinion, politicians commonly exhibit three general perceptual errors: a tendency to overestimate their constituents’ conservatism ( conservative bias ), a tendency to hold more accurate knowledge of privileged constituents than constituents in general ( privilege bias ), and a tendency to overestimate how much their constituents share their views ( projection bias ). Studies documenting these patterns invariably rely on assessing politicians’ perceptions of aggregated public opinion. In practice, however, politicians heavily prioritize and rely on the opinions of individual constituents, raising concerns about the external validity of these findings. Thus, in this article, we explore whether politicians’ common perceptual errors persist when they think about specific individual constituents, rather than aggregate public opinion. We assign more than 1,400 Canadian politicians to predict the ideology and issue positions of more than 4,000 randomly generated citizen profiles that vary by a host of salient sociodemographic and political factors. We then compare their evaluations to estimates of these citizens’ real-life positions drawn from a general population survey. We find that politicians do not exhibit conservative bias or privilege bias when making inferences about individual constituents. However, even when thinking about individual constituents, projection bias persists, and the perception errors it creates are amplified when politicians are more similar to their constituents. We discuss the implications of these findings for theories of political representation.",
-  "announced": false,
-  "authors": [
-   "JACK LUCAS",
-   "LIOR SHEFFER",
-   "NOAM TITELMAN"
-  ],
-  "band": "browse",
-  "doi": "10.1017/s0003055426102238",
-  "first_seen": "2026-11-28",
-  "has_abstract": true,
-  "hits": 1,
-  "issn": "0003-0554",
-  "issue": "",
-  "journal": "American Political Science Review",
-  "last_seen": "2026-12-07",
-  "page": "1-14",
-  "published": "2026-11-27",
-  "score": 2.0,
-  "stage": "online-first",
-  "tier": "T2",
-  "title": "Do Politicians’ Errors in Understanding Public Opinion Persist When They Encounter Individual Constituents?",
-  "url": "https://doi.org/10.1017/s0003055426102238",
-  "volume": "",
-  "why": [
-   {
-    "group": "政治理论通用",
-    "kind": "keyword",
-    "points": 1.0,
-    "term": "ideology",
-    "where": "abstract"
-   }
-  ]
- },
- {
   "abstract": "The Destruction of Reason has been maligned. No matter how one approaches the book’s thesis and thinks of its merits and demerits, it is undoubtedly an extraordinary feat of scholarship, astonishing in its ambition, scope and erudition. The study delivers an in-depth presentation of virtually the entirety of German humanities and social sciences from the mid-nineteenth century to the mid-twentieth century. Yet, far from receiving due recognition, the book has become notorious, even taboo. The tone for the subsequent doxa about DOR , a very hostile and dismissive doxa, was firmly set by a one-time admirer of Lukács, Theodor Adorno, in his polemical critique ‘Reconciliation under Duress’. Yet, in retrospect, many of the charges made by Adorno seem exaggerated, while many of the arguments advanced in the DOR hardly have the power to shock us now; from his analysis of Nietzsche as a thinker committed to the fight against democracy and socialism, to his dissection of the profound complicity of such figures as Schmitt and Heidegger with German fascism. Why did this book elicit such a fury, and make the author an almost ostracised figure? In this paper, it will be argued that when Lukács took Nietzsche to task he wasn’t simply addressing a single thinker; he was turning an entire tradition into a problem, the Nietzschean complex, with its roots in German romanticism, and its aftermath in various derivative or analogous forms of epistemologies and cultural and political ramifications. This was a tradition that many of Lukács’ most vehement critics, including obviously Adorno, were at home in. Revisiting DOR will help us not only to question its reputation; it will highlight the abiding relevance of the book’s thesis as a defence of the emancipating power of rational and dialectical critique.",
   "announced": false,
   "authors": [
@@ -2577,7 +2695,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-24",
   "published": "2026-11-26",
   "score": 13.05,
@@ -2645,7 +2763,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-23",
   "published": "2026-11-26",
   "score": 12.0,
@@ -2692,7 +2810,7 @@
   "issn": "1440-9917",
   "issue": "",
   "journal": "Critical Horizons",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-11",
   "published": "2026-11-25",
   "score": 5.0,
@@ -2712,23 +2830,59 @@
   ]
  },
  {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Josh Holloway",
+   "Narelle Miragliotta",
+   "Rob Manwaring",
+   "Emily Foley"
+  ],
+  "band": "recommended",
+  "doi": "10.1080/00344893.2026.2764878",
+  "first_seen": "2026-12-08",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "0034-4893",
+  "issue": "",
+  "journal": "Representation",
+  "last_seen": "2026-12-08",
+  "page": "1-23",
+  "published": "2026-11-25",
+  "score": 3.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Values, Perceptions and Ideology: Public Support for Donations Bans",
+  "url": "https://doi.org/10.1080/00344893.2026.2764878",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "ideology",
+    "where": "title"
+   }
+  ]
+ },
+ {
   "abstract": "This paper examines how digital platforms reconfigure the conditions of contemporary social and political life by transforming the organization of time, memory, attention, and judgment. Drawing on Bernard Stiegler's framework of general organology, it interprets digital infrastructures as part of an interdependent system linking psychic, technical, and social organs. Within this perspective, digital platforms can be understood as historically specific forms of writing that, at the same time, industrialize the formation of individual and collective memory through data processing governed by the extractive economic logic typical of Silicon Valley. Building on Simondon's concept of modulation, the paper argues that algorithmic systems continuously recalibrate visibility and relevance, thereby shaping the environments in which political and social experience emerge. The analysis culminates in a dialogue with Hannah Arendt's notion of sensus communis, suggesting that digital modulation undermines the shared horizon necessary for political judgment by fragmenting the public realm into individually biased informational environments. By linking organology, modulation, and sensus communis the paper develops a conceptual framework for understanding the erosion of a common world in contemporary digital society and its implications for democratic life.",
   "announced": false,
   "authors": [
    "Diego Maria Chece"
   ],
-  "band": "recommended",
+  "band": "must_read",
   "doi": "10.1111/1467-8675.70097",
   "first_seen": "2026-11-25",
   "has_abstract": true,
-  "hits": 1,
+  "hits": 3,
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-11-24",
-  "score": 5.0,
+  "score": 8.5,
   "stage": "online-first",
   "tier": "T1",
   "title": "Fragmenting the Common World: Digital Technologies and the Crisis of Plurality",
@@ -2736,10 +2890,24 @@
   "volume": "",
   "why": [
    {
+    "group": "美学政治与显现",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "sensus communis",
+    "where": "abstract"
+   },
+   {
     "group": "后海德格尔与欧陆本体论",
     "kind": "keyword",
     "points": 2.0,
     "term": "Stiegler",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "visibility",
     "where": "abstract"
    }
   ]
@@ -2758,7 +2926,7 @@
   "issn": "1440-9917",
   "issue": "",
   "journal": "Critical Horizons",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-12",
   "published": "2026-11-23",
   "score": 5.0,
@@ -2791,7 +2959,7 @@
   "issn": "1440-9917",
   "issue": "",
   "journal": "Critical Horizons",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-12",
   "published": "2026-11-23",
   "score": 5.0,
@@ -2824,7 +2992,7 @@
   "issn": "1440-9917",
   "issue": "",
   "journal": "Critical Horizons",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-11",
   "published": "2026-11-23",
   "score": 5.0,
@@ -2858,7 +3026,7 @@
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-11-23",
   "score": 3.0,
@@ -2884,7 +3052,7 @@
   "issn": "0263-2764",
   "issue": "",
   "journal": "Theory, Culture & Society",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-11-21",
   "score": 6.0,
@@ -2951,7 +3119,7 @@
   "issn": "0263-2764",
   "issue": "",
   "journal": "Theory, Culture & Society",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-11-21",
   "score": 5.0,
@@ -3111,7 +3279,7 @@
   "issn": "1440-9917",
   "issue": "",
   "journal": "Critical Horizons",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "1-13",
   "published": "2026-11-19",
   "score": 5.0,
@@ -3872,7 +4040,7 @@
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-11-05",
   "score": 4.7,
@@ -4091,7 +4259,7 @@
     "where": "title"
    },
    {
-    "group": "美学与分歧",
+    "group": "美学政治与显现",
     "kind": "keyword",
     "points": 2.5,
     "term": "dissensus",
@@ -4601,6 +4769,41 @@
   "why": []
  },
  {
+  "abstract": "How is hope sustained under conditions of violence, loss, and political disappointment? Recent feminist and critical theorists have reimagined hope as entangled with grief and failure, yet this work remains largely focused on texts and representation. In this article, we develop a feminist theory of embodied hope grounded in Latin American feminist protest. Drawing on interviews and ethnographic and visual documentation from Colombia and Mexico (2022–23), we show how activists enact hope through what we call choreographies of presence: collective acts of public visibility, such as mourning, dance, mutual aid, and bodily exposure. We argue that these practices reframe feminist hope as a collective, democratic capacity for endurance grounded in return, relationality, and a refusal of closure. Rather than deferring hope to a future horizon, these movements sustain political life by returning to sites of loss and enduring together.",
+  "announced": false,
+  "authors": [
+   "Camila Páez-Bernal",
+   "Maša Mrovlje",
+   "Jennet Kirkpatrick"
+  ],
+  "band": "browse",
+  "doi": "10.1017/s1537592726106434",
+  "first_seen": "2026-10-31",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "1537-5927",
+  "issue": "",
+  "journal": "Perspectives on Politics",
+  "last_seen": "2026-11-13",
+  "page": "1-14",
+  "published": "2026-10-30",
+  "score": 2.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Embodying Hope: Choreographies of Presence and Reiterative Endurance in Latin American Feminist Protest",
+  "url": "https://doi.org/10.1017/s1537592726106434",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "visibility",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "",
   "announced": false,
   "authors": [
@@ -4893,14 +5096,14 @@
   "doi": "10.1177/01914537261496517",
   "first_seen": "2026-10-23",
   "has_abstract": true,
-  "hits": 6,
+  "hits": 7,
   "issn": "0191-4537",
   "issue": "",
   "journal": "Philosophy & Social Criticism",
   "last_seen": "2026-11-07",
   "page": "",
   "published": "2026-10-21",
-  "score": 8.8,
+  "score": 9.15,
   "stage": "online-first",
   "tier": "T1",
   "title": "The Contraction of the Possible: Algorithmic Infrastructures and the Erosion of Critical Imagination",
@@ -4948,6 +5151,13 @@
     "points": 0.7,
     "term": "Walter Benjamin",
     "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "public sphere",
+    "where": "abstract"
    }
   ]
  },
@@ -4962,14 +5172,14 @@
   "doi": "10.1177/07255136261462207",
   "first_seen": "2026-10-22",
   "has_abstract": true,
-  "hits": 2,
+  "hits": 3,
   "issn": "0725-5136",
   "issue": "",
   "journal": "Thesis Eleven",
   "last_seen": "2026-11-06",
   "page": "",
   "published": "2026-10-21",
-  "score": 7.0,
+  "score": 7.35,
   "stage": "online-first",
   "tier": "T2",
   "title": "Affective topology and symbolic resistance: An exploration of Michèle Bernstein's Situationist narrative mechanisms",
@@ -4988,6 +5198,13 @@
     "kind": "keyword",
     "points": 1.0,
     "term": "revolution",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "aesthetics",
     "where": "abstract"
    }
   ]
@@ -5133,14 +5350,14 @@
   "doi": "10.1017/s0003055426102081",
   "first_seen": "2026-10-20",
   "has_abstract": true,
-  "hits": 1,
+  "hits": 2,
   "issn": "0003-0554",
   "issue": "",
   "journal": "American Political Science Review",
   "last_seen": "2026-11-02",
   "page": "1-14",
   "published": "2026-10-19",
-  "score": 2.0,
+  "score": 2.35,
   "stage": "online-first",
   "tier": "T2",
   "title": "On Liberalism’s Global Career: Dadabhai Naoroji and Representative Government",
@@ -5152,6 +5369,13 @@
     "kind": "keyword",
     "points": 1.0,
     "term": "political economy",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "political representation",
     "where": "abstract"
    }
   ]
@@ -5500,14 +5724,14 @@
   "doi": "10.1007/s11007-026-09748-z",
   "first_seen": "2026-10-09",
   "has_abstract": true,
-  "hits": 1,
+  "hits": 2,
   "issn": "1387-2842",
   "issue": "",
   "journal": "Continental Philosophy Review",
   "last_seen": "2026-10-22",
   "page": "",
   "published": "2026-10-08",
-  "score": 3.0,
+  "score": 4.0,
   "stage": "online-first",
   "tier": "T2",
   "title": "What is called thinking, what calls for thought: translation and transposition",
@@ -5519,6 +5743,13 @@
     "kind": "keyword",
     "points": 2.0,
     "term": "Heidegger",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "aesthetics",
     "where": "abstract"
    }
   ]
@@ -6679,6 +6910,46 @@
   "why": []
  },
  {
+  "abstract": "In the 1961 essay “On Beauty and Ugliness in Life,” the literary critic Yao Wenyuan takes up the task of articulating a positive vision of proletarian aesthetics. This translation and commentary aim to illuminate the historical context and intellectual traditions within which Yao’s essay found purchase. Published in the aftermath of the multiple failures of the Great Leap Forward, the question of the aesthetic was particularly fraught in the People’s Republic of China at the time. Cadres in the cultural sphere seriously questioned the Maoist embrace of mass participation as a driving force of cultural production. Yet Yao insisted on a full rejection of subjective standards for beauty and on immersing aesthetics within social relations, offering a vision of the aesthetic that came to characterize the most prominent art and culture produced in the PRC, especially during the Cultural Revolution.",
+  "announced": false,
+  "authors": [
+   "A. C. Baecker"
+  ],
+  "band": "recommended",
+  "doi": "10.1017/s147924432610081x",
+  "first_seen": "2026-10-01",
+  "has_abstract": true,
+  "hits": 2,
+  "issn": "1479-2443",
+  "issue": "",
+  "journal": "Modern Intellectual History",
+  "last_seen": "2026-10-14",
+  "page": "1-16",
+  "published": "2026-09-30",
+  "score": 3.35,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "“On Beauty and Ugliness in Life: Notes on Aesthetics (Yao Wenyuan)”; “Commentary: Toward a Socialist Vision of Beauty”",
+  "url": "https://doi.org/10.1017/s147924432610081x",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "aesthetics",
+    "where": "title"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "revolution",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "In the 2010s, the theme of the commons operated across different critiques of the global capitalist economy, helping to articulate alternatives for a fragmented left. This interview with a contemporary leading philosopher and anti-colonial Black feminist thinker addresses the intrinsic limitations of the theme of the commons. It specifically considers its deficiency as an emancipatory political descriptor with relation to colonial and cisheteropatriarchal modes of political subjugation. This manifests in the enduring presupposition and demand of universality, unity and identity which operate in the commons as a political fantasy. The interview argues that a recomposition of the notion of the commons as a general emancipatory proposition in the current global moment requires a shift at the level of imagination – that is, an image of existence that mobilizes the infinite and the elemental as providing a sense of commonality without unity or separability.",
   "announced": false,
   "authors": [
@@ -6746,35 +7017,56 @@
   ]
  },
  {
-  "abstract": "In the 1961 essay “On Beauty and Ugliness in Life,” the literary critic Yao Wenyuan takes up the task of articulating a positive vision of proletarian aesthetics. This translation and commentary aim to illuminate the historical context and intellectual traditions within which Yao’s essay found purchase. Published in the aftermath of the multiple failures of the Great Leap Forward, the question of the aesthetic was particularly fraught in the People’s Republic of China at the time. Cadres in the cultural sphere seriously questioned the Maoist embrace of mass participation as a driving force of cultural production. Yet Yao insisted on a full rejection of subjective standards for beauty and on immersing aesthetics within social relations, offering a vision of the aesthetic that came to characterize the most prominent art and culture produced in the PRC, especially during the Cultural Revolution.",
+  "abstract": "",
   "announced": false,
   "authors": [
-   "A. C. Baecker"
+   "Michelle K. L. Rose"
   ],
-  "band": "browse",
-  "doi": "10.1017/s147924432610081x",
-  "first_seen": "2026-10-01",
-  "has_abstract": true,
-  "hits": 1,
-  "issn": "1479-2443",
+  "band": "must_read",
+  "doi": "10.1177/00905917261487669",
+  "first_seen": "2026-09-30",
+  "has_abstract": false,
+  "hits": 3,
+  "issn": "0090-5917",
   "issue": "",
-  "journal": "Modern Intellectual History",
-  "last_seen": "2026-10-14",
-  "page": "1-16",
-  "published": "2026-09-30",
-  "score": 2.0,
+  "journal": "Political Theory",
+  "last_seen": "2026-10-15",
+  "page": "",
+  "published": "2026-09-29",
+  "score": 13.0,
   "stage": "online-first",
-  "tier": "T2",
-  "title": "“On Beauty and Ugliness in Life: Notes on Aesthetics (Yao Wenyuan)”; “Commentary: Toward a Socialist Vision of Beauty”",
-  "url": "https://doi.org/10.1017/s147924432610081x",
+  "tier": "T1",
+  "title": "Book Review:\n                    <i>Democracy and Beauty: The Political Aesthetics of W.E.B. Du Bois</i>\n                    , by Robert Gooding-Williams Democracy and Beauty: The Political Aesthetics of W.E.B. Du Bois, by Gooding-WilliamsRobert, New York, NY: Columbia University Press, 2025, 272 pp.",
+  "url": "https://doi.org/10.1177/00905917261487669",
   "volume": "",
   "why": [
    {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 5.0,
+    "term": "Robert Gooding-Williams",
+    "where": "title"
+   },
+   {
+    "group": "美学政治与显现",
+    "kind": "keyword",
+    "points": 5.0,
+    "term": "political aesthetics",
+    "where": "title"
+   },
+   {
     "group": "政治理论通用",
     "kind": "keyword",
-    "points": 1.0,
-    "term": "revolution",
-    "where": "abstract"
+    "points": 2.0,
+    "term": "aesthetics",
+    "where": "title"
+   },
+   {
+    "group": "降权",
+    "kind": "penalty",
+    "points": -2.0,
+    "term": "book review",
+    "where": "title/abstract"
    }
   ]
  },
@@ -6853,35 +7145,35 @@
   ]
  },
  {
-  "abstract": "",
+  "abstract": "In his final published essay, which appeared in the New York Review of Books shortly after his death in 1997, Isaiah Berlin reflected on the major themes of his life’s work. 1 Under the heading “Pluralism,” he wrote that “there is a plurality of values which men can and do seek, and … these values differ.” He argued that a belief in pluralism enables people to understand why others might endorse values different from their own. He also stressed that a belief in pluralism does not make one a relativist: “I do not say ‘I like my coffee with milk and you like it without; I am in favor of kindness and you prefer concentration camps.’” Pluralism as Berlin understands it is a key premise of Respect and Loathing in American Democracy. 2 Like Berlin, Spinner-Halev and Theiss-Morse believe there are plural values that people might endorse, including plural values that are reasonable in the Rawlsian sense that one can hold them while respecting others who do not. Examples are liberal values, such as individual liberty and human rights, and democratic values, such as popular sovereignty and political equality.",
   "announced": false,
   "authors": [
-   "Michelle K. L. Rose"
+   "Clarissa Rile Hayward"
   ],
   "band": "browse",
-  "doi": "10.1177/00905917261487669",
+  "doi": "10.1017/s0034670526101193",
   "first_seen": "2026-09-30",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "0090-5917",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0034-6705",
   "issue": "",
-  "journal": "Political Theory",
-  "last_seen": "2026-10-15",
-  "page": "",
+  "journal": "The Review of Politics",
+  "last_seen": "2026-10-13",
+  "page": "1-4",
   "published": "2026-09-29",
-  "score": 1.0,
+  "score": 2.0,
   "stage": "online-first",
-  "tier": "T1",
-  "title": "Book Review:\n                    <i>Democracy and Beauty: The Political Aesthetics of W.E.B. Du Bois</i>\n                    , by Robert Gooding-Williams Democracy and Beauty: The Political Aesthetics of W.E.B. Du Bois, by Gooding-WilliamsRobert, New York, NY: Columbia University Press, 2025, 272 pp.",
-  "url": "https://doi.org/10.1177/00905917261487669",
+  "tier": "T2",
+  "title": "Pluralism vs. Moralism",
+  "url": "https://doi.org/10.1017/s0034670526101193",
   "volume": "",
   "why": [
    {
-    "group": "降权",
-    "kind": "penalty",
-    "points": -2.0,
-    "term": "book review",
-    "where": "title/abstract"
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "popular sovereignty",
+    "where": "abstract"
    }
   ]
  },
@@ -6928,14 +7220,14 @@
   "doi": "10.1111/1467-8675.70079",
   "first_seen": "2026-09-26",
   "has_abstract": true,
-  "hits": 5,
+  "hits": 6,
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
   "last_seen": "2026-10-09",
   "page": "",
   "published": "2026-09-25",
-  "score": 10.7,
+  "score": 13.2,
   "stage": "online-first",
   "tier": "T1",
   "title": "The Constellation: A Reappraisal of Walter Benjamin's Influence on Theodor W. Adorno",
@@ -6948,6 +7240,13 @@
     "points": 2.94,
     "term": "Adorno",
     "where": "title"
+   },
+   {
+    "group": "代表理论与建构主义转向",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "Darstellung",
+    "where": "abstract"
    },
    {
     "group": "黑格尔—马克思",
@@ -8716,6 +9015,39 @@
   ]
  },
  {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Alessandro Ferrara"
+  ],
+  "band": "recommended",
+  "doi": "10.1111/1467-8675.70066",
+  "first_seen": "2026-09-16",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "1351-0487",
+  "issue": "3",
+  "journal": "Constellations",
+  "last_seen": "2026-09-22",
+  "page": "428-429",
+  "published": "2026-09-01",
+  "score": 6.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "At the Margins of the Modern State: By Seyla Benhabib, Cambridge: Polity Press, 2025, 219 pages, paperback £17.99, €20.99 ISBN 9781509563586",
+  "url": "https://doi.org/10.1111/1467-8675.70066",
+  "volume": "33",
+  "why": [
+   {
+    "group": "watchlist",
+    "kind": "author",
+    "points": 3.0,
+    "term": "Ferrara",
+    "where": "author"
+   }
+  ]
+ },
+ {
   "abstract": "This essay explores the distinctive humanist method through which The Greatest of All Plagues investigates the presence of economic inequality in the history of political thought. It then follows the various thinkers in the book—from Plato to Marx—and observes that a vocabulary of virtue and wisdom not only accompanies but often underwrites criticisms of inequality deep into the 19th century. In conclusion, Williams’ book implicitly allows his readers to perceive how virtue ethics and criticisms of inequality have only become separated in the late modern period. In the 21st century, their rapprochement will deepen and energize inquiries into virtue ethics and egalitarian approaches to political economy alike.",
   "announced": false,
   "authors": [
@@ -8908,7 +9240,7 @@
   "issn": "1387-2842",
   "issue": "3",
   "journal": "Continental Philosophy Review",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "405-415",
   "published": "2026-09-01",
   "score": 3.7,
@@ -9106,31 +9438,6 @@
   "tier": "T1",
   "title": "Pain Beyond Disvalue: On Constitutive Role of Pain in Moral and Democratic Life",
   "url": "https://doi.org/10.1111/1467-8675.70057",
-  "volume": "33",
-  "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Alessandro Ferrara"
-  ],
-  "band": "recommended",
-  "doi": "10.1111/1467-8675.70066",
-  "first_seen": "2026-09-16",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "1351-0487",
-  "issue": "3",
-  "journal": "Constellations",
-  "last_seen": "2026-09-22",
-  "page": "428-429",
-  "published": "2026-09-01",
-  "score": 3.0,
-  "stage": "in-issue",
-  "tier": "T1",
-  "title": "At the Margins of the Modern State: By Seyla Benhabib, Cambridge: Polity Press, 2025, 219 pages, paperback £17.99, €20.99 ISBN 9781509563586",
-  "url": "https://doi.org/10.1111/1467-8675.70066",
   "volume": "33",
   "why": []
  },
@@ -9597,14 +9904,14 @@
   "doi": "10.1177/14748851261479214",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 1,
+  "hits": 2,
   "issn": "1474-8851",
   "issue": "",
   "journal": "European Journal of Political Theory",
   "last_seen": "2026-09-16",
   "page": "",
   "published": "2026-08-30",
-  "score": 5.0,
+  "score": 6.0,
   "stage": "online-first",
   "tier": "T1",
   "title": "Fear, power, and superintelligence: A realist reframing of AI catastrophic risk",
@@ -9616,6 +9923,13 @@
     "kind": "keyword",
     "points": 2.0,
     "term": "hegemonic",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "visibility",
     "where": "abstract"
    }
   ]
@@ -9734,6 +10048,39 @@
   "url": "https://doi.org/10.1163/1569206x-12340016",
   "volume": "33",
   "why": []
+ },
+ {
+  "abstract": "How does the scientific measurement of human movement inform artistic representation? This article focuses on the 19th-century art-science initiative ‘physiological aesthetics’ and its 21st-century legacy. Pioneered by Grant Allen and Charles Henry, physiological aesthetics aimed to derive artistic techniques from physiological measurements using laboratory instruments developed by figures like Étienne-Jules Marey. By organizing shapes, colours, and arcs to suggest movement and elicit embodied responses, this initiative influenced avant-garde painters such as Paul Signac, Georges Seurat and Francis Picabia. More recently, these principles resonate in advertising and ‘neurocinematics’, a field described by Uri Hasson. Neurocinematics uses brain imaging and biometric data such as heart rate, galvanic response, and eye movements to shape audiovisual media, including cinema trailers, to optimize emotional and sensory effects. This article concludes by critically reflecting on the democratization of biometric devices and forms of graphical inscription, examining their impact on artistic creation and collective sensory experiences.",
+  "announced": false,
+  "authors": [
+   "Mark Paterson"
+  ],
+  "band": "recommended",
+  "doi": "10.1177/02632764261465338",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0263-2764",
+  "issue": "",
+  "journal": "Theory, Culture & Society",
+  "last_seen": "2026-09-16",
+  "page": "",
+  "published": "2026-08-28",
+  "score": 3.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "The Data-Driven Art of Moving Bodies: ‘Physiological Aesthetics’, Scientific Visualization, and Neurocinematics",
+  "url": "https://doi.org/10.1177/02632764261465338",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "aesthetics",
+    "where": "title"
+   }
+  ]
  },
  {
   "abstract": "Breaking carries many meanings, yet public life rarely lets it remain multiple: interruption is most often made legible only as damage awaiting repair. This article follows breaking through contemporary social movements to specify what a critical tradition descending from Foucault, Scott, and De Certeau leaves underarticulated, now that infrastructural systems are designed to anticipate and absorb disruption. Reading Alfred Sohn-Rethel’s account of Neapolitan tinkering, alongside Yuk Hui’s diagnosis of unbreakable technical ensembles, the argument situates breaking as world-making: a material politics over what is held together, what is relinquished, and at whose cost. Four contemporary repertoires – the No TAV movement, Soulèvements de la Terre , the looting of Black uprisings, and algorithmic poisoning – yield four recurring dimensions of breaking as intentionality, labour, temporality, and byproduction. Against repair’s moral economy, breaking emerges here as a diagnostic practice that prises open provisional futures where systems still give way.",
@@ -10497,6 +10844,39 @@
   "why": []
  },
  {
+  "abstract": "This essay concerns two distinct topics in Husserlian phenomenology. The first is “image consciousness” [ Bildbewusstsein ], which concerns the experiential nature of our encounters with pictures and other depictive objects. The second is “historicity” [ Geschichtlichkeit ], which refers to how human subjects, prior to any detailed knowledge of history, are in some sense always already temporally embedded and orientated. These topics come from quite different periods of Husserl’s career, and normally receive separate treatments, but I will show that they have rich connections. Drawing from phenomenology, aesthetics and art history, I examine phenomenological and interdisciplinary connections between image consciousness and historicity relating to visual perception, intersubjectivity and narrativization.",
+  "announced": false,
+  "authors": [
+   "Jonathan Owen Clark"
+  ],
+  "band": "browse",
+  "doi": "10.1163/15691640-12341606",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0085-5553",
+  "issue": "3",
+  "journal": "Research in Phenomenology",
+  "last_seen": "2026-09-18",
+  "page": "390-414",
+  "published": "2026-08-25",
+  "score": 2.0,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "Image Consciousness and Historicity: between Phenomenology and Art History",
+  "url": "https://doi.org/10.1163/15691640-12341606",
+  "volume": "56",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "aesthetics",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "This paper engages with recent debates about the value and future of work by proposing a shift in perspective: instead of asking whether work is normatively good or bad, the focus is placed on how work operates. Drawing on Michel Foucault’s concept of the dispositive, I conceptualise work as a historically specific and strategic arrangement of discourses, institutions, practices, and norms that binds individuals to the social world. Using Kathi Weeks’ theory of work’s antinomies, I show how contradiction is not incidental to work but central to its mode of operation. This framework makes it possible to reassess both contemporary attempts to recover the moral worth of work and post-work imaginaries that aim to abolish it. The paper argues that prominent normative accounts of work (e.g. Honneth, Gheaus and Herzog) overlook the mechanisms through which work is constituted as meaningful, while post-work theories, though politically generative, tend to underestimate the infrastructural and affective grip of the work dispositive. Reframing work as a dispositive thus offers a more critical and nuanced account of how it continues to shape subjectivity, social order, and ethical life—even in its imagined absence.",
   "announced": false,
   "authors": [
@@ -11164,6 +11544,68 @@
   ]
  },
  {
+  "abstract": "The work of being an elected representative today is increasingly demanding as they seek to perform representation amid political distrust, polarised electorates, and rising populism. In response, elected representatives and their teams invest heavily in developing and showcasing their capacities to represent. This variously involves constructing representative personas, designing participatory events, curating diverse digital content, and communicating evidence on how and where they are representing. Extending Saward’s representative claim-making framework, this article develops the concept of representative-capacity-making to better understand this overlooked (‘backstage’) aspect of modern representation. The article explores – in concept only – the work involved in developing and demonstrating four key representative capacities. The normative implications of representative-capacity-making in an era of democratic strain are considered. While representative-capacity-making can be read as a response to the challenges of democratic representation today, the extent to which it can be a solution is mixed, in specified ways.",
+  "announced": false,
+  "authors": [
+   "Carolyn M. Hendriks",
+   "Michael Saward"
+  ],
+  "band": "must_read",
+  "doi": "10.1177/00323217261469290",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 5,
+  "issn": "0032-3217",
+  "issue": "",
+  "journal": "Political Studies",
+  "last_seen": "2026-09-17",
+  "page": "",
+  "published": "2026-08-10",
+  "score": 9.72,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Representative-capacity-making: The strategic backstage work of political representation",
+  "url": "https://doi.org/10.1177/00323217261469290",
+  "volume": "",
+  "why": [
+   {
+    "group": "watchlist",
+    "kind": "author",
+    "points": 3.0,
+    "term": "Saward",
+    "where": "author"
+   },
+   {
+    "group": "代表理论与建构主义转向",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "representative claim",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "political representation",
+    "where": "title"
+   },
+   {
+    "group": "代表理论与建构主义转向",
+    "kind": "keyword",
+    "points": 0.88,
+    "term": "claim-making",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "populism",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "In this article, I interrogate the theoretical architecture that underpins three increasingly influential normative prescriptions for a just political configuration in Israel–Palestine: reconciliation, decolonization of relationships, and egalitarian bi-nationalism (RDB-N). Although recent scholarship has attempted to integrate them into a shared framework, they remain insufficiently articulated, delaying the emergence of a transformative praxis. Here, I argue that the core impasse lies in the dominant “top-down” conception of reconciliation, which, by presuming that a postconflict political order is a prerequisite for implementation, produces a dependency that obstructs the normative potential of RDB-N as a coherent framework for structural transformation. In response, I advance a “bottom-up” conception of reconciliation that is both theoretically plausible and normatively desirable. This reimagines reconciliation as an implementation-driven and grassroots dynamic capable of initiating decolonial transformation and prefiguring an egalitarian binational future, rather than a postconflict process led by the state and its institutions. In proposing this theoretical rearticulation, I set the groundwork for a new praxis of RDB-N grounded in localized political agency. The analysis culminates in the Palestinian Community of Israel (PCI), whose liminal position and situated political condition potentially make it a particularly fertile site for developing such a praxis. Although largely theoretical, this contribution has practical implications for conflict resolution, settler-colonial critique, and political transformation in asymmetric contexts. It also opens avenues for future empirical and normative research into both justice in non-ideal conditions and collective action.",
   "announced": false,
   "authors": [
@@ -11225,40 +11667,6 @@
     "kind": "keyword",
     "points": 1.0,
     "term": "revolution",
-    "where": "abstract"
-   }
-  ]
- },
- {
-  "abstract": "The work of being an elected representative today is increasingly demanding as they seek to perform representation amid political distrust, polarised electorates, and rising populism. In response, elected representatives and their teams invest heavily in developing and showcasing their capacities to represent. This variously involves constructing representative personas, designing participatory events, curating diverse digital content, and communicating evidence on how and where they are representing. Extending Saward’s representative claim-making framework, this article develops the concept of representative-capacity-making to better understand this overlooked (‘backstage’) aspect of modern representation. The article explores – in concept only – the work involved in developing and demonstrating four key representative capacities. The normative implications of representative-capacity-making in an era of democratic strain are considered. While representative-capacity-making can be read as a response to the challenges of democratic representation today, the extent to which it can be a solution is mixed, in specified ways.",
-  "announced": false,
-  "authors": [
-   "Carolyn M. Hendriks",
-   "Michael Saward"
-  ],
-  "band": "browse",
-  "doi": "10.1177/00323217261469290",
-  "first_seen": "2026-09-16",
-  "has_abstract": true,
-  "hits": 1,
-  "issn": "0032-3217",
-  "issue": "",
-  "journal": "Political Studies",
-  "last_seen": "2026-09-17",
-  "page": "",
-  "published": "2026-08-10",
-  "score": 2.0,
-  "stage": "online-first",
-  "tier": "T2",
-  "title": "Representative-capacity-making: The strategic backstage work of political representation",
-  "url": "https://doi.org/10.1177/00323217261469290",
-  "volume": "",
-  "why": [
-   {
-    "group": "政治理论通用",
-    "kind": "keyword",
-    "points": 1.0,
-    "term": "populism",
     "where": "abstract"
    }
   ]
@@ -11346,20 +11754,27 @@
   "doi": "10.1111/1467-8675.70067",
   "first_seen": "2026-09-16",
   "has_abstract": false,
-  "hits": 2,
+  "hits": 4,
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
   "last_seen": "2026-09-16",
   "page": "",
   "published": "2026-08-06",
-  "score": 9.0,
+  "score": 15.25,
   "stage": "online-first",
   "tier": "T1",
   "title": "Philosophical Anthropology, Radical Subjectivity, and Aesthetic Education: The Psychology of the Drives in Marcuse, Freud, and Schiller",
   "url": "https://doi.org/10.1111/1467-8675.70067",
   "volume": "",
   "why": [
+   {
+    "group": "美学政治与显现",
+    "kind": "keyword",
+    "points": 4.63,
+    "term": "aesthetic education",
+    "where": "title"
+   },
    {
     "group": "卢卡奇与法兰克福学派",
     "kind": "keyword",
@@ -11372,6 +11787,13 @@
     "kind": "keyword",
     "points": 2.0,
     "term": "subjectivity",
+    "where": "title"
+   },
+   {
+    "group": "美学政治与显现",
+    "kind": "keyword",
+    "points": 1.62,
+    "term": "Schiller",
     "where": "title"
    }
   ]
@@ -11502,29 +11924,72 @@
   "why": []
  },
  {
+  "abstract": "Drawing on an inductive analysis of 21 interviews with women candidates at the 2024 elections in Belgium, our article questions how the perpetuation of sexism in politics is facilitated by its invisibilization, even among its victims. First, we show that despite an awareness of the prevalence of sexism in politics, women candidates often struggle to clearly identify its expressions. We show how the type of target (candidates’ profile), the type of sexism (benevolent vs hostile), and the context of its expression (online vs offline) affect the type of mechanisms women candidates turn to, but that it ultimately all leads to the same outcome: the invisibilization of sexism and its disconnect from candidates’ experience. We argue that the mechanisms uncovered can serve as an analytical grid in other contexts. Our findings call for a reconsideration of how sexism in politics is defined, understood, measured, and addressed by actors and institutions.",
+  "announced": false,
+  "authors": [
+   "Clémence Deswert",
+   "Robin Devroe",
+   "Elise Storme",
+   "Emilie van Haute"
+  ],
+  "band": "recommended",
+  "doi": "10.1177/00323217261470570",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0032-3217",
+  "issue": "",
+  "journal": "Political Studies",
+  "last_seen": "2026-09-16",
+  "page": "",
+  "published": "2026-08-05",
+  "score": 3.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Too burdensome to be acknowledged? How sexism is rendered invisible to women candidates through seven mechanisms",
+  "url": "https://doi.org/10.1177/00323217261470570",
+  "volume": "",
+  "why": [
+   {
+    "group": "可见性与认知排除",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "invisibilization",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "With its Afrological roots, debates about jazz improvisation almost invariably involve a discussion of freedom. This article argues that jazz improvisation is not concerned with individual liberty but focused on collective escape. This article proposes that improvisation is politically efficacious insofar that it is the motor of perennial revolution. That improvisation can transform apparatus of control from within is optimistic. Connecting Gilles Deleuze’s conception of exhaustion with Fred Moten's notion of escape, however, tempers this optimism and describes the ardour of the task. The variation of musical structures – and the habituated social relations to which they are tied – is exhausted by improvisation. This is not a destructive process but a creative one, producing novel connections and spaces in which political communities can be reimagined. Improvisation does not install some new hierarchy but opens itself to this same exhaustive process.",
   "announced": false,
   "authors": [
    "Alistair Macaulay"
   ],
-  "band": "recommended",
+  "band": "must_read",
   "doi": "10.1177/01914537261471946",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 2,
+  "hits": 3,
   "issn": "0191-4537",
   "issue": "",
   "journal": "Philosophy & Social Criticism",
   "last_seen": "2026-09-16",
   "page": "",
   "published": "2026-08-04",
-  "score": 6.0,
+  "score": 8.5,
   "stage": "online-first",
   "tier": "T1",
   "title": "Exhaustion and Escape: The Political Efficacy of Jazz Improvisation",
   "url": "https://doi.org/10.1177/01914537261471946",
   "volume": "",
   "why": [
+   {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "Fred Moten",
+    "where": "abstract"
+   },
    {
     "group": "后海德格尔与欧陆本体论",
     "kind": "keyword",
@@ -11593,6 +12058,53 @@
   "why": []
  },
  {
+  "abstract": "This article argues that Carl Schmitt’s approach to the visual expression of political power evolves from an early reliance on symbolic form to a later adoption of allegory, influenced by Walter Benjamin. Initially attracted to the Catholic Church as a symbolic synthesis of bureaucracy and charisma, Schmitt grew disillusioned with its modes of visual representation. He then turned to political myth, envisioning the national leader as the symbolic incarnation of a unified people. This model, however, also proved untenable. In search of an alternative, Schmitt drew on Benjamin’s theory of allegory to retrieve the Baroque tradition of state personification: Sovereigns, like actors on a stage, outwardly represent the state without claiming to exhaust its meaning. I contend that this allegorical framework allowed Schmitt not only to sidestep the totalizing tendencies of political myth but also to open a conceptual path for reimagining Europe’s postwar fractured space.",
+  "announced": false,
+  "authors": [
+   "Jerónimo Rilla"
+  ],
+  "band": "must_read",
+  "doi": "10.1177/00905917261433978",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 3,
+  "issn": "0090-5917",
+  "issue": "4",
+  "journal": "Political Theory",
+  "last_seen": "2026-09-16",
+  "page": "602-628",
+  "published": "2026-08-01",
+  "score": 7.7,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "The Visibility of the State: Symbolic and Allegorical Representations in the Work of Carl Schmitt",
+  "url": "https://doi.org/10.1177/00905917261433978",
+  "volume": "54",
+  "why": [
+   {
+    "group": "卢卡奇与法兰克福学派",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "Benjamin",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "visibility",
+    "where": "title"
+   },
+   {
+    "group": "卢卡奇与法兰克福学派",
+    "kind": "keyword",
+    "points": 0.7,
+    "term": "Walter Benjamin",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "",
   "announced": false,
   "authors": [
@@ -11626,42 +12138,89 @@
   ]
  },
  {
-  "abstract": "This article argues that Carl Schmitt’s approach to the visual expression of political power evolves from an early reliance on symbolic form to a later adoption of allegory, influenced by Walter Benjamin. Initially attracted to the Catholic Church as a symbolic synthesis of bureaucracy and charisma, Schmitt grew disillusioned with its modes of visual representation. He then turned to political myth, envisioning the national leader as the symbolic incarnation of a unified people. This model, however, also proved untenable. In search of an alternative, Schmitt drew on Benjamin’s theory of allegory to retrieve the Baroque tradition of state personification: Sovereigns, like actors on a stage, outwardly represent the state without claiming to exhaust its meaning. I contend that this allegorical framework allowed Schmitt not only to sidestep the totalizing tendencies of political myth but also to open a conceptual path for reimagining Europe’s postwar fractured space.",
+  "abstract": "As a well-known neo-Marxist critical theorist from Eastern Europe, Zygmunt Bauman continues reflecting on aesthetic issues. On the basis of sociology of knowledge, especially Antonio Gramsci's theory of intellectuals, he establishes the intimate relation between this knowledge and aesthetic autonomy and develops the understanding of aesthetic modernity. He deeply explores the transformation from the aesthetic legislators in modernity to interpreters in postmodernity. It is obvious that there is some continuity in his whole theory from the 1960s to the new century. The continuity is evident from the perspective of sociology of knowledge, especially of aesthetic knowledge. With the critical sociology of knowledge, semantic analysis and cultural anthropology, Bauman provides a new paradigm for contemporary aesthetics and a new version of critical theory in his over sixty of years academic life.",
   "announced": false,
   "authors": [
-   "Jerónimo Rilla"
+   "Fu Qilin"
   ],
   "band": "recommended",
-  "doi": "10.1177/00905917261433978",
+  "doi": "10.1177/07255136261458388",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 2,
-  "issn": "0090-5917",
-  "issue": "4",
-  "journal": "Political Theory",
+  "hits": 3,
+  "issn": "0725-5136",
+  "issue": "1",
+  "journal": "Thesis Eleven",
   "last_seen": "2026-09-16",
-  "page": "602-628",
+  "page": "101-122",
   "published": "2026-08-01",
-  "score": 5.7,
+  "score": 6.0,
   "stage": "in-issue",
-  "tier": "T1",
-  "title": "The Visibility of the State: Symbolic and Allegorical Representations in the Work of Carl Schmitt",
-  "url": "https://doi.org/10.1177/00905917261433978",
-  "volume": "54",
+  "tier": "T2",
+  "title": "Zygmunt Bauman's sociology of aesthetic knowledge",
+  "url": "https://doi.org/10.1177/07255136261458388",
+  "volume": "195",
   "why": [
    {
-    "group": "卢卡奇与法兰克福学派",
+    "group": "葛兰西与霸权",
     "kind": "keyword",
     "points": 2.0,
-    "term": "Benjamin",
+    "term": "Gramsci",
     "where": "abstract"
    },
    {
     "group": "卢卡奇与法兰克福学派",
     "kind": "keyword",
-    "points": 0.7,
-    "term": "Walter Benjamin",
+    "points": 2.0,
+    "term": "critical theory",
     "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "aesthetics",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
+  "abstract": "This paper offers a critical reflection on Zygmunt Bauman's diagnosis of digital modernity, particularly his concern with the erosion of privacy in an era of confessional culture and performative self-disclosure. Engaging Bauman's work alongside thinkers such as Blumenberg, Honneth, Arendt and Thompson, it explores visibility as an anthropological and political condition. The paper fields the notion of ‘prepositional sociology’, inspired by Maria Markus, as a mode of analysis that foregrounds the creative capacities of individuals to construct meaningful lives despite the pressures of a commodified, surveillant world. In this context, friendship is discussed as a form of non-instrumental intimacy that resists the logic of economic rationality. The paper seeks to contribute to a critical sociology that recognises both the dehumanising dynamics of modernity and the ordinary practices that exceed them.",
+  "announced": false,
+  "authors": [
+   "Harry Blatterer"
+  ],
+  "band": "recommended",
+  "doi": "10.1177/07255136261458383",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 2,
+  "issn": "0725-5136",
+  "issue": "1",
+  "journal": "Thesis Eleven",
+  "last_seen": "2026-09-16",
+  "page": "24-32",
+  "published": "2026-08-01",
+  "score": 5.5,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "Reflections on Zygmunt Bauman: Visibility, privacy and prepositional sociology",
+  "url": "https://doi.org/10.1177/07255136261458383",
+  "volume": "195",
+  "why": [
+   {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "Honneth",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "visibility",
+    "where": "title"
    }
   ]
  },
@@ -11699,46 +12258,6 @@
   ]
  },
  {
-  "abstract": "As a well-known neo-Marxist critical theorist from Eastern Europe, Zygmunt Bauman continues reflecting on aesthetic issues. On the basis of sociology of knowledge, especially Antonio Gramsci's theory of intellectuals, he establishes the intimate relation between this knowledge and aesthetic autonomy and develops the understanding of aesthetic modernity. He deeply explores the transformation from the aesthetic legislators in modernity to interpreters in postmodernity. It is obvious that there is some continuity in his whole theory from the 1960s to the new century. The continuity is evident from the perspective of sociology of knowledge, especially of aesthetic knowledge. With the critical sociology of knowledge, semantic analysis and cultural anthropology, Bauman provides a new paradigm for contemporary aesthetics and a new version of critical theory in his over sixty of years academic life.",
-  "announced": false,
-  "authors": [
-   "Fu Qilin"
-  ],
-  "band": "recommended",
-  "doi": "10.1177/07255136261458388",
-  "first_seen": "2026-09-16",
-  "has_abstract": true,
-  "hits": 2,
-  "issn": "0725-5136",
-  "issue": "1",
-  "journal": "Thesis Eleven",
-  "last_seen": "2026-09-16",
-  "page": "101-122",
-  "published": "2026-08-01",
-  "score": 5.0,
-  "stage": "in-issue",
-  "tier": "T2",
-  "title": "Zygmunt Bauman's sociology of aesthetic knowledge",
-  "url": "https://doi.org/10.1177/07255136261458388",
-  "volume": "195",
-  "why": [
-   {
-    "group": "葛兰西与霸权",
-    "kind": "keyword",
-    "points": 2.0,
-    "term": "Gramsci",
-    "where": "abstract"
-   },
-   {
-    "group": "卢卡奇与法兰克福学派",
-    "kind": "keyword",
-    "points": 2.0,
-    "term": "critical theory",
-    "where": "abstract"
-   }
-  ]
- },
- {
   "abstract": "This paper offers a reading of Immanuel Kant's discussion of hospitality in his treatise Zum ewigen Frieden (Toward Eternal Peace) (1795) in order to explore ways in which the text goes beyond its stated definition of hospitality and sketches the possibility of a “homeless hospitality” that would be akin to Jacques Derrida's quasi-concept of unconditional hospitality. Derrida argues that the concept of hospitality presupposes conditions (a host, a home, etc.) that it also has to exceed. He repeatedly invokes Kant's discussion of hospitality, but claims that “there is no unconditional hospitality in Kant.” This paper disputes that claim, while paying homage to Derrida's pathbreaking work, which has indirectly made possible the reading of Kant that will be presented.",
   "announced": false,
   "authors": [
@@ -11768,39 +12287,6 @@
     "points": 4.0,
     "term": "Derrida",
     "where": "title"
-   }
-  ]
- },
- {
-  "abstract": "This paper offers a critical reflection on Zygmunt Bauman's diagnosis of digital modernity, particularly his concern with the erosion of privacy in an era of confessional culture and performative self-disclosure. Engaging Bauman's work alongside thinkers such as Blumenberg, Honneth, Arendt and Thompson, it explores visibility as an anthropological and political condition. The paper fields the notion of ‘prepositional sociology’, inspired by Maria Markus, as a mode of analysis that foregrounds the creative capacities of individuals to construct meaningful lives despite the pressures of a commodified, surveillant world. In this context, friendship is discussed as a form of non-instrumental intimacy that resists the logic of economic rationality. The paper seeks to contribute to a critical sociology that recognises both the dehumanising dynamics of modernity and the ordinary practices that exceed them.",
-  "announced": false,
-  "authors": [
-   "Harry Blatterer"
-  ],
-  "band": "recommended",
-  "doi": "10.1177/07255136261458383",
-  "first_seen": "2026-09-16",
-  "has_abstract": true,
-  "hits": 1,
-  "issn": "0725-5136",
-  "issue": "1",
-  "journal": "Thesis Eleven",
-  "last_seen": "2026-09-16",
-  "page": "24-32",
-  "published": "2026-08-01",
-  "score": 3.5,
-  "stage": "in-issue",
-  "tier": "T2",
-  "title": "Reflections on Zygmunt Bauman: Visibility, privacy and prepositional sociology",
-  "url": "https://doi.org/10.1177/07255136261458383",
-  "volume": "195",
-  "why": [
-   {
-    "group": "人物 · 当代思想家",
-    "kind": "keyword",
-    "points": 2.5,
-    "term": "Honneth",
-    "where": "abstract"
    }
   ]
  },
@@ -11946,6 +12432,39 @@
   ]
  },
  {
+  "abstract": "This article examines Zygmunt Bauman's limited academic reception in France, despite his global influence and numerous French translations. Building on Simon Tabet's ‘missed appointment’ concept, it analyses the fragmented publishing history and lack of a strong academic patron that hindered his integration. Challenges included postmodernism controversies and Bourdieu's dominance, leading to Bauman's perception as a public intellectual rather than a rigorous academic. The paper then explores recent shifts: growing interdisciplinarity; stabilized publishing; and President Macron's unexpected political use of Baumanian concepts. This political visibility, though ironic, has pushed Bauman's ‘liquid’ metaphors into mainstream discourse. The article suggests that France's current societal changes may finally foster deeper academic engagement with Bauman's work.",
+  "announced": false,
+  "authors": [
+   "Izabela Wagner"
+  ],
+  "band": "browse",
+  "doi": "10.1177/07255136261458378",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0725-5136",
+  "issue": "1",
+  "journal": "Thesis Eleven",
+  "last_seen": "2026-09-16",
+  "page": "39-53",
+  "published": "2026-08-01",
+  "score": 2.0,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "Zygmunt Bauman in France − puzzle assembly in 3 times: Past−present−future",
+  "url": "https://doi.org/10.1177/07255136261458378",
+  "volume": "195",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "visibility",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "",
   "announced": false,
   "authors": [
@@ -12084,6 +12603,39 @@
   ]
  },
  {
+  "abstract": "Why do governments prevent crime in some places while neglecting others? Crime prevention policies are often viewed as too slow, diffuse, and politically intangible to generate electoral rewards. When implemented, existing research suggests they primarily serve to reward co-partisans or mobilize ideologically aligned voters. This article challenges that view by arguing that incumbents allocate crime prevention resources to electorally competitive municipalities because these investments yield electoral returns. Using detailed project-level data from Colombia, I show that national incumbents disproportionately direct crime prevention funds to municipalities where recent presidential elections were closely contested, rather than to areas with higher crime rates or strong partisan loyalties. I then show that these allocations increase the vote share of the right-wing incumbent coalition in subsequent elections. Drawing on quantitative analyses and interviews with policymakers and bureaucrats, I argue that these effects operate primarily through the visibility and attribution of crime prevention projects, particularly those aligned with right-wing issue ownership of public security.",
+  "announced": false,
+  "authors": [
+   "Juan David Gelvez"
+  ],
+  "band": "browse",
+  "doi": "10.1177/00323217261468169",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0032-3217",
+  "issue": "",
+  "journal": "Political Studies",
+  "last_seen": "2026-09-17",
+  "page": "",
+  "published": "2026-07-30",
+  "score": 2.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "The politics of crime prevention: Evidence from Colombia",
+  "url": "https://doi.org/10.1177/00323217261468169",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "visibility",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "Stasis amidst crisis defines the present conjuncture, while the left seems trapped in a fractured sequence between short-lived and fundamentally constrained uprisings and electoral bids. This essay attempts to define the terrain of contemporary struggles in reference to their impasses, especially as these relate to transformations in capitalist nation-states. Tracing the limits of opposed strategic poles – a strong ‘protective’ state and ‘prolonged’ forms of dual power – it situates their common turn to social reproduction struggles and criticises their common presupposition: that states have abandoned core aspects of social reproduction, opening new paths for resistance. Instead we have ‘organised abandonment’: the developing, if still contradictory, integration of state capacities and international capital, extending into new modalities of social reproduction. State capacities have come to be structured in ways that impose impasses on traditional aims of working-class autonomy. In this light, the key strategic question is how we can conceive of an ascending sequence of struggles.",
   "announced": false,
   "authors": [
@@ -12137,18 +12689,18 @@
    "Nicola Pratt",
    "Joss Wozencroft"
   ],
-  "band": "recommended",
+  "band": "must_read",
   "doi": "10.1017/s153759272610499x",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 2,
+  "hits": 3,
   "issn": "1537-5927",
   "issue": "",
   "journal": "Perspectives on Politics",
   "last_seen": "2026-10-07",
   "page": "1-25",
   "published": "2026-07-29",
-  "score": 6.0,
+  "score": 7.0,
   "stage": "online-first",
   "tier": "T2",
   "title": "Repression as Aesthetic Ordering: How UK Universities Make Palestine Solidarity Illegible in a Time of Genocide",
@@ -12163,10 +12715,17 @@
     "where": "abstract"
    },
    {
-    "group": "美学与分歧",
+    "group": "美学政治与显现",
     "kind": "keyword",
     "points": 2.5,
     "term": "distribution of the sensible",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "visibility",
     "where": "abstract"
    }
   ]
@@ -12301,7 +12860,7 @@
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-07-24",
   "score": 7.0,
@@ -12436,14 +12995,14 @@
   "doi": "10.1177/00323217261469493",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 1,
+  "hits": 2,
   "issn": "0032-3217",
   "issue": "",
   "journal": "Political Studies",
   "last_seen": "2026-09-16",
   "page": "",
   "published": "2026-07-24",
-  "score": 5.0,
+  "score": 6.0,
   "stage": "online-first",
   "tier": "T2",
   "title": "Constituent power and constituent collectives in a Union context: Deciding the futures of Scotland and the United Kingdom",
@@ -12456,6 +13015,13 @@
     "points": 4.0,
     "term": "constituent power",
     "where": "title"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "popular sovereignty",
+    "where": "abstract"
    }
   ]
  },
@@ -12773,7 +13339,7 @@
   "issn": "1474-8851",
   "issue": "",
   "journal": "European Journal of Political Theory",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-07-21",
   "score": 3.0,
@@ -13061,7 +13627,7 @@
   "issn": "0191-4537",
   "issue": "",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-07-12",
   "score": 12.0,
@@ -13188,6 +13754,39 @@
   "why": []
  },
  {
+  "abstract": "Amid global assaults on higher education, this reflection analyzes a video performance created by Boğaziçi University (Istanbul, Turkey) students during widespread protests against President Erdoğan’s appointment of a loyalist as rector in 2021. Although it disputes the appointment and the subsequent crackdown on campus protest, the performance more directly responds to the punitive and vilifying reaction of the university administration and the government to a campus exhibition that included a controversial artwork juxtaposing Islamic, mythological, and LGBTQ+ imagery. In the video, a small group of pious Muslim and nonpious students share their divergent views on the artwork while presenting a unified voice against the defamatory campaign targeting their peers. Drawing on democratic theoretical accounts of Aristotelian political friendship, I interpret the performance as an experiment in mutual trust and confidence countering Erdoğan’s tyrannical rule, which thrives on distrust and apathy among citizens, as a form of concerted action that finds its strength in difference and disagreement, and as a model for preserving the university as a site where public issues can be debated openly. Envisioning a democratic life grounded in political friendship, the performance, I argue, reasserts universities’ role as laboratories of democracy, preparing students for collective deliberation, negotiation, and reflective judgment.",
+  "announced": false,
+  "authors": [
+   "Nazlı Konya"
+  ],
+  "band": "recommended",
+  "doi": "10.1017/s1537592726105131",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "1537-5927",
+  "issue": "",
+  "journal": "Perspectives on Politics",
+  "last_seen": "2026-09-16",
+  "page": "1-15",
+  "published": "2026-07-06",
+  "score": 3.5,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Universities as Laboratories of Democratic Action",
+  "url": "https://doi.org/10.1017/s1537592726105131",
+  "volume": "",
+  "why": [
+   {
+    "group": "美学政治与显现",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "reflective judgment",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "Contrary to the notion of collective self-rule, in modern democratic states the set of individuals that make the rules and the set of individuals to whom rules apply cannot be one and the same. Recognizing this “non-identity thesis” has important implications for democratic theory. Among them is the need to recognize that any democratic system will involve rule over others and that democratic procedures will not be sufficient for political legitimacy.",
   "announced": false,
   "authors": [
@@ -13257,14 +13856,14 @@
   "doi": "10.1177/01914537261463694",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 2,
+  "hits": 3,
   "issn": "0191-4537",
   "issue": "",
   "journal": "Philosophy & Social Criticism",
   "last_seen": "2026-09-16",
   "page": "",
   "published": "2026-07-02",
-  "score": 11.0,
+  "score": 12.0,
   "stage": "online-first",
   "tier": "T1",
   "title": "The Unconscious of Critique: Adorno and Deleuze as Readers of Kant and Freud",
@@ -13284,6 +13883,13 @@
     "points": 4.0,
     "term": "Deleuze",
     "where": "title"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "aesthetics",
+    "where": "abstract"
    }
   ]
  },
@@ -13421,14 +14027,14 @@
   "doi": "10.1177/02632764261419083",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 7,
+  "hits": 8,
   "issn": "0263-2764",
   "issue": "4",
   "journal": "Theory, Culture & Society",
   "last_seen": "2026-09-16",
   "page": "21-41",
   "published": "2026-07-01",
-  "score": 13.0,
+  "score": 13.35,
   "stage": "in-issue",
   "tier": "T2",
   "title": "The Dwelling Question: A Critical Theory of the Bourgeois Home",
@@ -13482,6 +14088,13 @@
     "kind": "keyword",
     "points": 0.65,
     "term": "Walter Benjamin",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "public sphere",
     "where": "abstract"
    }
   ]
@@ -13553,6 +14166,39 @@
     "kind": "keyword",
     "points": 0.7,
     "term": "alienation",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
+  "abstract": ": This essay includes a political repertoire for thought and action rooted in Black feminism that I call a politics of futurity . It consists of four parts: purpose, strategy, tactics, and goal. The first builds on the politics of care that I developed in Reckoning . The second adapts and extends Saidiya Hartman's method of critical fabulation augmented by a notion of political fabrication. The third suggests tactics derived from the folkloric character of the Trickster. And the fourth forwards the goal of democratic redesign and reconstruction, which we can think of as worldbuilding.",
+  "announced": false,
+  "authors": [
+   "Deva Woodly"
+  ],
+  "band": "recommended",
+  "doi": "10.1353/tae.2026.a993494",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "1092-311X",
+  "issue": "3",
+  "journal": "Theory & Event",
+  "last_seen": "2026-09-16",
+  "page": "434-457",
+  "published": "2026-07-01",
+  "score": 5.5,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "Meditations on a Politics of Futurity: A Black Feminist Repertoire for Worldbuilding",
+  "url": "https://doi.org/10.1353/tae.2026.a993494",
+  "volume": "29",
+  "why": [
+   {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "Saidiya Hartman",
     "where": "abstract"
    }
   ]
@@ -13657,6 +14303,39 @@
   ]
  },
  {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Lubomira Radoilska"
+  ],
+  "band": "recommended",
+  "doi": "10.1086/741053",
+  "first_seen": "2026-09-16",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "0014-1704",
+  "issue": "4",
+  "journal": "Ethics",
+  "last_seen": "2026-09-16",
+  "page": "901-906",
+  "published": "2026-07-01",
+  "score": 5.0,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "<i>The Dynamics of Epistemic Injustice: Situating Epistemic Power and Agency</i>",
+  "url": "https://doi.org/10.1086/741053",
+  "volume": "136",
+  "why": [
+   {
+    "group": "可见性与认知排除",
+    "kind": "keyword",
+    "points": 4.0,
+    "term": "epistemic injustice",
+    "where": "title"
+   }
+  ]
+ },
+ {
   "abstract": ": This essay explores the implications of far-Right violence for democratic theory and feminist ethics by analyzing deliberative forums and violent confrontations over Charlottesville's Confederate monuments. The forums exemplified deliberation's best participatory qualities, but failed to prevent white supremacist violence at Unite the Right. I develop the concept of Embodied Confrontation—or assembling in public space to contest attempted construction of a neo-fascist people—to theorize one radically democratic practice that remains available when far-Right violence interrupts democratic processes. Complicating feminist theories of nonviolence, I critique binary violence/nonviolence distinctions and create space for self/community defense.",
   "announced": false,
   "authors": [
@@ -13723,6 +14402,47 @@
   ]
  },
  {
+  "abstract": "This article argues that while the instability and violence of the French Revolution has been overwhelmingly attributed to the transfer of unitary sovereignty from king to people, popular sovereignty was neither conceptually novel nor inherently destabilizing in 1789. We begin by drawing on early modern political theory, most importantly Bodin, d’Argenson and Rousseau, to argue that democracy was understood to be as much a form of government as a type of sovereignty. By tracing successive experiments from mixed government in 1789 to ‘revolutionary government’ in 1794 to imperial government under Napoleon, the article shows how suspicion towards government shaped revolutionary politics and drove institutional change. The Terror and the First Empire emerge not as inevitable outcomes of democracy, characterized by unitary popular sovereignty, but as contingent responses to perceived failures of previous governmental arrangements. By recovering a neglected history of democracy, this article renews the ambition of providing a political matrix for situating revolutionary politics within the longer historical arc of modern democratic politics.",
+  "announced": false,
+  "authors": [
+   "Dan Edelstein",
+   "Stephen W. Sawyer"
+  ],
+  "band": "recommended",
+  "doi": "10.53765/20512988.47.2.349",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 2,
+  "issn": "0143-781X",
+  "issue": "2",
+  "journal": "History of Political Thought",
+  "last_seen": "2026-09-16",
+  "page": "349-382",
+  "published": "2026-07-01",
+  "score": 3.35,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "Sovereignty and Government in the French Revolution",
+  "url": "https://doi.org/10.53765/20512988.47.2.349",
+  "volume": "47",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "revolution",
+    "where": "title"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "popular sovereignty",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "",
   "announced": false,
   "authors": [],
@@ -13742,31 +14462,6 @@
   "tier": "T1",
   "title": "Editor's Introduction to the July Issue",
   "url": "https://doi.org/10.1353/tae.2026.a993493",
-  "volume": "29",
-  "why": []
- },
- {
-  "abstract": ": This essay includes a political repertoire for thought and action rooted in Black feminism that I call a politics of futurity . It consists of four parts: purpose, strategy, tactics, and goal. The first builds on the politics of care that I developed in Reckoning . The second adapts and extends Saidiya Hartman's method of critical fabulation augmented by a notion of political fabrication. The third suggests tactics derived from the folkloric character of the Trickster. And the fourth forwards the goal of democratic redesign and reconstruction, which we can think of as worldbuilding.",
-  "announced": false,
-  "authors": [
-   "Deva Woodly"
-  ],
-  "band": "recommended",
-  "doi": "10.1353/tae.2026.a993494",
-  "first_seen": "2026-09-16",
-  "has_abstract": true,
-  "hits": 0,
-  "issn": "1092-311X",
-  "issue": "3",
-  "journal": "Theory & Event",
-  "last_seen": "2026-09-16",
-  "page": "434-457",
-  "published": "2026-07-01",
-  "score": 3.0,
-  "stage": "in-issue",
-  "tier": "T1",
-  "title": "Meditations on a Politics of Futurity: A Black Feminist Repertoire for Worldbuilding",
-  "url": "https://doi.org/10.1353/tae.2026.a993494",
   "volume": "29",
   "why": []
  },
@@ -13938,35 +14633,34 @@
   "why": []
  },
  {
-  "abstract": "This article argues that while the instability and violence of the French Revolution has been overwhelmingly attributed to the transfer of unitary sovereignty from king to people, popular sovereignty was neither conceptually novel nor inherently destabilizing in 1789. We begin by drawing on early modern political theory, most importantly Bodin, d’Argenson and Rousseau, to argue that democracy was understood to be as much a form of government as a type of sovereignty. By tracing successive experiments from mixed government in 1789 to ‘revolutionary government’ in 1794 to imperial government under Napoleon, the article shows how suspicion towards government shaped revolutionary politics and drove institutional change. The Terror and the First Empire emerge not as inevitable outcomes of democracy, characterized by unitary popular sovereignty, but as contingent responses to perceived failures of previous governmental arrangements. By recovering a neglected history of democracy, this article renews the ambition of providing a political matrix for situating revolutionary politics within the longer historical arc of modern democratic politics.",
+  "abstract": "",
   "announced": false,
   "authors": [
-   "Dan Edelstein",
-   "Stephen W. Sawyer"
+   "Louise Richardson"
   ],
   "band": "recommended",
-  "doi": "10.53765/20512988.47.2.349",
+  "doi": "10.1086/741045",
   "first_seen": "2026-09-16",
-  "has_abstract": true,
+  "has_abstract": false,
   "hits": 1,
-  "issn": "0143-781X",
-  "issue": "2",
-  "journal": "History of Political Thought",
+  "issn": "0014-1704",
+  "issue": "4",
+  "journal": "Ethics",
   "last_seen": "2026-09-16",
-  "page": "349-382",
+  "page": "917-921",
   "published": "2026-07-01",
   "score": 3.0,
   "stage": "in-issue",
   "tier": "T2",
-  "title": "Sovereignty and Government in the French Revolution",
-  "url": "https://doi.org/10.53765/20512988.47.2.349",
-  "volume": "47",
+  "title": "<i>Aesthetics in Grief and Mourning: Philosophical Reflections on Coping with Loss</i>",
+  "url": "https://doi.org/10.1086/741045",
+  "volume": "136",
   "why": [
    {
     "group": "政治理论通用",
     "kind": "keyword",
     "points": 2.0,
-    "term": "revolution",
+    "term": "aesthetics",
     "where": "title"
    }
   ]
@@ -14290,6 +14984,39 @@
   "why": []
  },
  {
+  "abstract": "Rousseau’s civil religion in the Social Contract has been interpreted as either an authoritarian institution that reinforces the collectivist ideal of the Social Contract or as a non-coercive proposal aimed at promoting toleration. This article offers an alternative account that emphasizes popular sovereignty as both the source and object of civil religion. On this reading, civil religion is a democratic choice by a sovereign people of the kind of beliefs and behavior they want to collectively endorse and expect from each other. When established by the people, civil religion serves the higher function of exemplifying and preserving political freedom in a political community. Recognizing the popular roots of civil religion helps us to understand it as an essential condition for maintaining the body politic that Rousseau envisions in the Social Contract and an important component of his democratic thought.",
+  "announced": false,
+  "authors": [
+   "Wan Ning Seah"
+  ],
+  "band": "browse",
+  "doi": "10.1017/s003467052610093x",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0034-6705",
+  "issue": "",
+  "journal": "The Review of Politics",
+  "last_seen": "2026-09-16",
+  "page": "1-20",
+  "published": "2026-06-25",
+  "score": 2.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Civil Religion and Political Freedom in Rousseau’s\n                    <i>Social Contract</i>",
+  "url": "https://doi.org/10.1017/s003467052610093x",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "popular sovereignty",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "This paper applies a critical, materialist and micropolitical analysis to answer the question ‘What can the capitalist secret state do?’ It argues that the activities of contemporary capitalist states are shaped foundationally by economic imperatives, and that the secret state performs what the capitalist state needs to do but cannot publicly avow. Following a micropolitical analysis of ‘the secret’ and secrecy in terms of flows of power and resistance, the paper applies Deleuze and Guattari’s argument that the prime objective of a capitalist state is to assure free flows of matter, labour and money that enable capital accumulation and economic growth. It uses Deleuze’s ethological ontology and methodology to analyse micropolitically undercover infiltrations of domestic anti-capitalist organisations and clandestine overseas interventions. The paper concludes that the secret state contributes to an architecture of control that sustains the material flows upon which capitalism depends.",
   "announced": false,
   "authors": [
@@ -14388,6 +15115,40 @@
   "why": []
  },
  {
+  "abstract": "The physical structures in which urban life occurs are an underappreciated determinant of how grassroots urban politics unfolds. In many rapidly growing cities, housing scarcity forces residents into multifamily buildings that create daily exposure to neighbors. We argue that these exposures affect political behavior by shaping residents’ access to political information and capacity for collective action. We focus on the informal, vernacular architecture of West Africa’s dominant urban housing form—the compound house. Compound house residents in urban Ghana participate more in politics than similar residents of other housing types. Leveraging an original survey, including novel measures of tenants’ spatial network centrality within their residential buildings, we suggest that key mechanisms for this relationship emerge from the effects of architectural design on visibility and social ties among co-tenants. Ultimately, built environments must be studied alongside demographic environments to best understand contextual effects on political behavior.",
+  "announced": false,
+  "authors": [
+   "PAIGE BOLLEN",
+   "NOAH L. NATHAN"
+  ],
+  "band": "browse",
+  "doi": "10.1017/s0003055426101592",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0003-0554",
+  "issue": "",
+  "journal": "American Political Science Review",
+  "last_seen": "2026-09-17",
+  "page": "1-24",
+  "published": "2026-06-17",
+  "score": 2.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Vernacular Architecture and Grassroots Urban Politics: How Politics Is Embedded in Residential Design",
+  "url": "https://doi.org/10.1017/s0003055426101592",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "visibility",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "The article develops the concept of algorithmic publicity to theorize the pre-discursive structuring of visibility in digital environments. It argues that algorithmic infrastructures shape the conditions under which content becomes publicly accessible, relocating the dynamics of communicative rationality and systemic coordination to the infrastructural level. Drawing on Jürgen Habermas, the argument situates these developments within the trajectory of modernity as a reconfiguration rather than a rupture. Existing approaches, including communicative capitalism, platform society and surveillance capitalism, remain focused on processes within visibility, leaving its underlying conditions insufficiently theorized. Algorithmic publicity addresses this gap by conceptualizing visibility as a regime produced by predictive systems that operate prior to communication. This transformation extends the systemic media of money and power into the formation of visibility. The ‘Fediverse’ is introduced as a conceptual test case, illustrating the contingency and contestability of these infrastructural arrangements.",
   "announced": false,
   "authors": [
@@ -14397,14 +15158,14 @@
   "doi": "10.1177/07255136261458836",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 1,
+  "hits": 3,
   "issn": "0725-5136",
   "issue": "",
   "journal": "Thesis Eleven",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "page": "",
   "published": "2026-06-16",
-  "score": 3.0,
+  "score": 5.5,
   "stage": "online-first",
   "tier": "T2",
   "title": "Algorithmic publicity: Rethinking the conditions of visibility in the public sphere",
@@ -14417,6 +15178,20 @@
     "points": 2.0,
     "term": "Habermas",
     "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.85,
+    "term": "public sphere",
+    "where": "title"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.65,
+    "term": "visibility",
+    "where": "title"
    }
   ]
  },
@@ -14696,6 +15471,40 @@
     "kind": "keyword",
     "points": 2.5,
     "term": "Rancière",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
+  "abstract": "Language is central to political representation, yet the role of dialects remains understudied. This study examines how dialects are associated with citizens’ feelings of and preferences for political representation. We argue that dialect use can be a part of social identity: politicians who share their constituents’ dialect may signal local attachment and social proximity. However, dialects also carry social stigma, potentially leading to underrepresentation in a political sphere dominated by standard language. Using original survey data from Germany, we test whether dialect-speaking citizens (1) feel less represented and (2) prefer politicians who speak a dialect. We find support for both: dialect speakers feel less represented and have stronger preferences for dialect-speaking representatives. These results suggest that dialects can serve as a subtle but meaningful form of descriptive representation. Our findings underscore the role of linguistic identity in political inclusion and call for greater attention to language in research on political behaviour.",
+  "announced": false,
+  "authors": [
+   "Martin Gross",
+   "L. Constantin Wurthmann"
+  ],
+  "band": "browse",
+  "doi": "10.1177/00323217261450437",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0032-3217",
+  "issue": "",
+  "journal": "Political Studies",
+  "last_seen": "2026-09-16",
+  "page": "",
+  "published": "2026-06-05",
+  "score": 2.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Feeling overlooked and underrepresented? Citizens’ preferences for dialect-speaking representatives",
+  "url": "https://doi.org/10.1177/00323217261450437",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "political representation",
     "where": "abstract"
    }
   ]
@@ -15371,6 +16180,39 @@
   ]
  },
  {
+  "abstract": ": In this essay I consider the effects of contemporary technological developments on writing. Have digital innovations infiltrated literary genres and critical styles? With these questions in mind, I focus on what autobiographical projects and millennial fiction may tell us about twenty-first-century aesthetics through a mini case study of Molly Jong-Fast's 2025 memoir How to Lose Your Mother and her mother Erica Jong's 1973 best-selling novel Fear of Flying (reissued, most recently, in 2023). Throughout the essay I query the role played by age in the production and reception of writing across genres in our relentlessly digital era.",
+  "announced": false,
+  "authors": [
+   "Nancy K. Miller"
+  ],
+  "band": "browse",
+  "doi": "10.1353/sor.2026.a992289",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "1944-768X",
+  "issue": "2",
+  "journal": "Social Research",
+  "last_seen": "2026-09-16",
+  "page": "409-424",
+  "published": "2026-06-01",
+  "score": 1.0,
+  "stage": "in-issue",
+  "tier": "T3",
+  "title": "Old Writing",
+  "url": "https://doi.org/10.1353/sor.2026.a992289",
+  "volume": "93",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "aesthetics",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "",
   "announced": false,
   "authors": [
@@ -15542,31 +16384,6 @@
   "tier": "T3",
   "title": "Szene New York: David Salle and Cindy Sherman’s International          Thrift",
   "url": "https://doi.org/10.1086/741163",
-  "volume": "52",
-  "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Maurice Ebileeni"
-  ],
-  "band": "browse",
-  "doi": "10.1086/741164",
-  "first_seen": "2026-09-16",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "0093-1896",
-  "issue": "4",
-  "journal": "Critical Inquiry",
-  "last_seen": "2026-09-16",
-  "page": "732-751",
-  "published": "2026-06-01",
-  "score": 0.0,
-  "stage": "in-issue",
-  "tier": "T3",
-  "title": "Digital Palestine and the National Imagination",
-  "url": "https://doi.org/10.1086/741164",
   "volume": "52",
   "why": []
  },
@@ -15850,6 +16667,53 @@
   ]
  },
  {
+  "abstract": "Despite decades of feminist critique, historical realism retains a powerful hold on historiography, sustained not only by disciplinary convention but by the imaginative investments that realist norms simultaneously require and disavow. This article argues that feminist historiography cannot escape this impasse by critique alone: it must embrace imagination as a necessary condition of its own practice – not as an embellishment but as the instituting power through which genuinely new historical meanings come into being. Drawing on Saidiya Hartman’s critical fabulation and Cornelius Castoriadis’s radical imagination and social instituting imaginary, it challenges evidentiary norms that render certain lives illegible and redefines historical rigor as an ethical responsibility to configure traces, silences, and possibilities into politically accountable narratives. Critical feminist historiography becomes, on this account, both an exposure of archival violence and a world-making endeavor that institutes new social imaginaries to animate action and judgment in the present.",
+  "announced": false,
+  "authors": [
+   "Linda M.G. Zerilli"
+  ],
+  "band": "must_read",
+  "doi": "10.1177/02632764261440767",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 3,
+  "issn": "0263-2764",
+  "issue": "",
+  "journal": "Theory, Culture & Society",
+  "last_seen": "2026-09-16",
+  "page": "",
+  "published": "2026-05-19",
+  "score": 9.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Radical Imagination and Freedom-Centered Feminist Historiography",
+  "url": "https://doi.org/10.1177/02632764261440767",
+  "volume": "",
+  "why": [
+   {
+    "group": "watchlist",
+    "kind": "author",
+    "points": 3.0,
+    "term": "Zerilli",
+    "where": "author"
+   },
+   {
+    "group": "法国马克思主义与激进左翼",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "Castoriadis",
+    "where": "abstract"
+   },
+   {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "Saidiya Hartman",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "",
   "announced": false,
   "authors": [
@@ -15966,39 +16830,6 @@
     "points": 2.0,
     "term": "revolution",
     "where": "title"
-   }
-  ]
- },
- {
-  "abstract": "Despite decades of feminist critique, historical realism retains a powerful hold on historiography, sustained not only by disciplinary convention but by the imaginative investments that realist norms simultaneously require and disavow. This article argues that feminist historiography cannot escape this impasse by critique alone: it must embrace imagination as a necessary condition of its own practice – not as an embellishment but as the instituting power through which genuinely new historical meanings come into being. Drawing on Saidiya Hartman’s critical fabulation and Cornelius Castoriadis’s radical imagination and social instituting imaginary, it challenges evidentiary norms that render certain lives illegible and redefines historical rigor as an ethical responsibility to configure traces, silences, and possibilities into politically accountable narratives. Critical feminist historiography becomes, on this account, both an exposure of archival violence and a world-making endeavor that institutes new social imaginaries to animate action and judgment in the present.",
-  "announced": false,
-  "authors": [
-   "Linda M.G. Zerilli"
-  ],
-  "band": "recommended",
-  "doi": "10.1177/02632764261440767",
-  "first_seen": "2026-09-16",
-  "has_abstract": true,
-  "hits": 1,
-  "issn": "0263-2764",
-  "issue": "",
-  "journal": "Theory, Culture & Society",
-  "last_seen": "2026-09-16",
-  "page": "",
-  "published": "2026-05-19",
-  "score": 3.5,
-  "stage": "online-first",
-  "tier": "T2",
-  "title": "Radical Imagination and Freedom-Centered Feminist Historiography",
-  "url": "https://doi.org/10.1177/02632764261440767",
-  "volume": "",
-  "why": [
-   {
-    "group": "法国马克思主义与激进左翼",
-    "kind": "keyword",
-    "points": 2.5,
-    "term": "Castoriadis",
-    "where": "abstract"
    }
   ]
  },
@@ -16574,6 +17405,46 @@
   ]
  },
  {
+  "abstract": "This interview with literary critic Anna Kornbluh was conducted on October 18, 2024, in conjunction with her delivery of the 2024–25 Babcock Lecture at Hartwick College. With her most recent book, Immediacy; or, The Style of Too Late Capitalism (2024), Kornbluh has established herself as one of the most insightful and important critics of contemporary culture. In this conversation, she reflects on how she came to literary studies, the strangeness of realism, dialectical reading, and the role of style in literary criticism. Kornbluh also discusses political formalism and the value of institutions, the term neoliberalism, social media, the relationship between organizing and literary study, recent projects on climate counteraesthetics and middlebrow aesthetics, and the political realities of late 2024.",
+  "announced": false,
+  "authors": [
+   "Bradley J. Fest"
+  ],
+  "band": "recommended",
+  "doi": "10.1215/01903659-12297935",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 2,
+  "issn": "0190-3659",
+  "issue": "2",
+  "journal": "boundary 2",
+  "last_seen": "2026-09-16",
+  "page": "29-65",
+  "published": "2026-05-01",
+  "score": 4.0,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "Art Is for Everybody: An Interview with Anna Kornbluh",
+  "url": "https://doi.org/10.1215/01903659-12297935",
+  "volume": "53",
+  "why": [
+   {
+    "group": "黑格尔—马克思",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "dialectical",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "aesthetics",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "This article examines how post-1945 historiographic writings from France and Korea figure the anti-national “collaborator.” The transnational figuration and circulation of the collaborator reinforce its unique, constitutive role within networked nationalist formations. This article sketches a dialectics of the collaborator as a phenomenon that accounts for both the othering and the incorporation of this anti-national figure into contemporary nation-foundation narratives. Key theorizations from Jean-Paul Sartre, Henry Rousso, Im Chong-guk, and others have transformed collaboration as a postwar problem into the collaborator, a figure-object onto which nationalist anxieties are inscribed across different political affiliations. Tracing eras of remembrance, forgetting, and obsession, this article demonstrates that rhetorical figurations shape collective, cultural perceptions of who collaborators are and what they do for the contemporary nation.",
   "announced": false,
   "authors": [
@@ -16602,39 +17473,6 @@
     "kind": "keyword",
     "points": 2.5,
     "term": "Sartre",
-    "where": "abstract"
-   }
-  ]
- },
- {
-  "abstract": "This interview with literary critic Anna Kornbluh was conducted on October 18, 2024, in conjunction with her delivery of the 2024–25 Babcock Lecture at Hartwick College. With her most recent book, Immediacy; or, The Style of Too Late Capitalism (2024), Kornbluh has established herself as one of the most insightful and important critics of contemporary culture. In this conversation, she reflects on how she came to literary studies, the strangeness of realism, dialectical reading, and the role of style in literary criticism. Kornbluh also discusses political formalism and the value of institutions, the term neoliberalism, social media, the relationship between organizing and literary study, recent projects on climate counteraesthetics and middlebrow aesthetics, and the political realities of late 2024.",
-  "announced": false,
-  "authors": [
-   "Bradley J. Fest"
-  ],
-  "band": "recommended",
-  "doi": "10.1215/01903659-12297935",
-  "first_seen": "2026-09-16",
-  "has_abstract": true,
-  "hits": 1,
-  "issn": "0190-3659",
-  "issue": "2",
-  "journal": "boundary 2",
-  "last_seen": "2026-09-16",
-  "page": "29-65",
-  "published": "2026-05-01",
-  "score": 3.0,
-  "stage": "in-issue",
-  "tier": "T2",
-  "title": "Art Is for Everybody: An Interview with Anna Kornbluh",
-  "url": "https://doi.org/10.1215/01903659-12297935",
-  "volume": "53",
-  "why": [
-   {
-    "group": "黑格尔—马克思",
-    "kind": "keyword",
-    "points": 2.0,
-    "term": "dialectical",
     "where": "abstract"
    }
   ]
@@ -16945,6 +17783,40 @@
   ]
  },
  {
+  "abstract": "This study explores how Muslim women in Malaysia’s punk scene use dress as a means of negotiating identity at the intersection of gender, religion, and subculture. Drawing on ethnographic fieldwork, including participant observation and in-depth interviews, it examines how these women rework punk aesthetics to local cultural and moral frameworks. Their sartorial practices emerge through careful negotiation rather than outright resistance, blending personal agency with religious and social expectations. By reinterpreting elements of both punk and Islamic style, participants reshape conventional norms of modesty, femininity, and subcultural belonging. These creative expressions generate hybrid cultural capital, an alternative form of value that bridges subcultural authenticity and religious respectability. This research challenges binary portrays of Muslim women as either compliant or rebellious, offering a more nuanced understanding of agency and cultural expression. Ultimately, the study positions subcultures as dynamic, intersectional spaces shaped by broader social and cultural forces.",
+  "announced": false,
+  "authors": [
+   "Mengye Liu",
+   "Roslina Ismail"
+  ],
+  "band": "browse",
+  "doi": "10.1177/02632764261437661",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "0263-2764",
+  "issue": "",
+  "journal": "Theory, Culture & Society",
+  "last_seen": "2026-09-16",
+  "page": "",
+  "published": "2026-04-20",
+  "score": 2.0,
+  "stage": "online-first",
+  "tier": "T2",
+  "title": "Malay-Muslim Punk Women in Malaysia",
+  "url": "https://doi.org/10.1177/02632764261437661",
+  "volume": "",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "aesthetics",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
   "abstract": "In an article published in 1965, Carl Schmitt discusses political theology in the context of Protestant legal theories and calls for more political theological reflection on Calvinist thought. In this paper, I intend to answer Schmitt’s call and adopt his political theological method as a ‘sociology of juristic concepts’, and apply it to the concept of ‘sphere sovereignty’ that was developed by Dutch Neo-Calvinist thinkers in the nineteenth and twentieth centuries. In contrast to the decisionist concept of sovereignty that Schmitt derived from Catholic authors, the Neo-Calvinist concept of sphere sovereignty is intended to limit the power of the sovereign and secure the independence of other institutions, primarily that of the church. A political theology of sphere sovereignty simultaneously contributes to Max Weber’s study of Calvinist economic influence on modernity. On this basis, some preliminary conclusions are provided about the relationship between Calvinism and secular modernity.",
   "announced": false,
   "authors": [
@@ -17205,6 +18077,53 @@
   "why": []
  },
  {
+  "abstract": "This article asks how contemporary labor domination is sustained through the organization of knowledge, evidence, and procedure. Building on work in epistemic injustice, it introduces the concept of “processual epistemic burdens,” meaning the cumulative mental exhaustion and iterative cognitive labor imposed on disadvantaged actors who must repeatedly interpret events, assemble evidence, translate their experience in ways that are legible to relevant institutions and authorities, and defend their claims over time. Much of the epistemic injustice literature is oriented to discrete and episodic harms, yet insufficiently accounts for the protracted process by which the oppressed must struggle for recognition. Centering the platform gig economy as an archetypal case, this article shows how algorithmic opacity, fragmented accountability, and adversarial litigation compel workers to become perpetual investigators, translators, and litigants. Reconceptualizing domination as epistemically mediated, the article shows that reducing epistemic injustice in the digital economy requires a more equitable distribution of epistemic labor.",
+  "announced": false,
+  "authors": [
+   "Chi Kwok"
+  ],
+  "band": "must_read",
+  "doi": "10.1177/14748851261438075",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 3,
+  "issn": "1474-8851",
+  "issue": "",
+  "journal": "European Journal of Political Theory",
+  "last_seen": "2026-10-03",
+  "page": "",
+  "published": "2026-04-06",
+  "score": 11.0,
+  "stage": "online-first",
+  "tier": "T1",
+  "title": "Processual epistemic burdens and the struggles for recognition: Epistemic injustice in the platform economy",
+  "url": "https://doi.org/10.1177/14748851261438075",
+  "volume": "",
+  "why": [
+   {
+    "group": "可见性与认知排除",
+    "kind": "keyword",
+    "points": 4.0,
+    "term": "epistemic injustice",
+    "where": "title"
+   },
+   {
+    "group": "卢卡奇与法兰克福学派",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "struggle for recognition",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "recognition",
+    "where": "title"
+   }
+  ]
+ },
+ {
   "abstract": "This article critically interrogates Max Horkheimer’s and Jürgen Habermas’s criticisms of Husserl’s idea of phenomenological philosophy as a rigorous science. It argues that both critical theorists basically misconstrue Husserl’s understanding of philosophical method and, consequently, miss an opportunity to engage not only with transcendental phenomenology’s critique of modern mathematical natural science but also with its significance for the renewal of a concept of substantive reason consistent with critical theory. Although Horkheimer posits, without ever properly clarifying, such a concept of reason and Habermas’s project centres on rethinking this concept, the lingering positivist and pragmatist presuppositions of both thinkers hinders serious engagement with Husserl’s thought.",
   "announced": false,
   "authors": [
@@ -17247,46 +18166,6 @@
     "kind": "keyword",
     "points": 1.03,
     "term": "Habermas",
-    "where": "title"
-   }
-  ]
- },
- {
-  "abstract": "This article asks how contemporary labor domination is sustained through the organization of knowledge, evidence, and procedure. Building on work in epistemic injustice, it introduces the concept of “processual epistemic burdens,” meaning the cumulative mental exhaustion and iterative cognitive labor imposed on disadvantaged actors who must repeatedly interpret events, assemble evidence, translate their experience in ways that are legible to relevant institutions and authorities, and defend their claims over time. Much of the epistemic injustice literature is oriented to discrete and episodic harms, yet insufficiently accounts for the protracted process by which the oppressed must struggle for recognition. Centering the platform gig economy as an archetypal case, this article shows how algorithmic opacity, fragmented accountability, and adversarial litigation compel workers to become perpetual investigators, translators, and litigants. Reconceptualizing domination as epistemically mediated, the article shows that reducing epistemic injustice in the digital economy requires a more equitable distribution of epistemic labor.",
-  "announced": false,
-  "authors": [
-   "Chi Kwok"
-  ],
-  "band": "must_read",
-  "doi": "10.1177/14748851261438075",
-  "first_seen": "2026-09-16",
-  "has_abstract": true,
-  "hits": 2,
-  "issn": "1474-8851",
-  "issue": "",
-  "journal": "European Journal of Political Theory",
-  "last_seen": "2026-10-03",
-  "page": "",
-  "published": "2026-04-06",
-  "score": 7.0,
-  "stage": "online-first",
-  "tier": "T1",
-  "title": "Processual epistemic burdens and the struggles for recognition: Epistemic injustice in the platform economy",
-  "url": "https://doi.org/10.1177/14748851261438075",
-  "volume": "",
-  "why": [
-   {
-    "group": "卢卡奇与法兰克福学派",
-    "kind": "keyword",
-    "points": 2.0,
-    "term": "struggle for recognition",
-    "where": "abstract"
-   },
-   {
-    "group": "政治理论通用",
-    "kind": "keyword",
-    "points": 2.0,
-    "term": "recognition",
     "where": "title"
    }
   ]
@@ -17473,6 +18352,39 @@
     "kind": "keyword",
     "points": 3.0,
     "term": "conjunctural",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
+  "abstract": ": Drawing on the Øens Have workshop, a performative experiment in multispecies sense-making, this article argues that environmental political theory remains limited by a sociocentric conception of representation that excludes nonhumans as agents of political articulation. Rather than merely extending human representation to other species, the article proposes a transfiguration of representation itself, recognizing that representative claims already emerge across species lines. From this perspective, the Øens Have experiment shows how representation might become a multispecies practice of mutual attunement—an ecocentric reorientation that not only widens the field of representation but transforms its ground, inviting us to imagine politics otherwise.",
+  "announced": false,
+  "authors": [
+   "Lars Tønder"
+  ],
+  "band": "recommended",
+  "doi": "10.1353/tae.2026.a986563",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "1092-311X",
+  "issue": "2",
+  "journal": "Theory & Event",
+  "last_seen": "2026-09-16",
+  "page": "321-346",
+  "published": "2026-04-01",
+  "score": 5.5,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "How to Do More-Than-Human Politics: Towards an Ecocentric Model of Democratic Representation",
+  "url": "https://doi.org/10.1353/tae.2026.a986563",
+  "volume": "29",
+  "why": [
+   {
+    "group": "代表理论与建构主义转向",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "representative claims",
     "where": "abstract"
    }
   ]
@@ -17698,31 +18610,6 @@
   "why": []
  },
  {
-  "abstract": ": Drawing on the Øens Have workshop, a performative experiment in multispecies sense-making, this article argues that environmental political theory remains limited by a sociocentric conception of representation that excludes nonhumans as agents of political articulation. Rather than merely extending human representation to other species, the article proposes a transfiguration of representation itself, recognizing that representative claims already emerge across species lines. From this perspective, the Øens Have experiment shows how representation might become a multispecies practice of mutual attunement—an ecocentric reorientation that not only widens the field of representation but transforms its ground, inviting us to imagine politics otherwise.",
-  "announced": false,
-  "authors": [
-   "Lars Tønder"
-  ],
-  "band": "recommended",
-  "doi": "10.1353/tae.2026.a986563",
-  "first_seen": "2026-09-16",
-  "has_abstract": true,
-  "hits": 0,
-  "issn": "1092-311X",
-  "issue": "2",
-  "journal": "Theory & Event",
-  "last_seen": "2026-09-16",
-  "page": "321-346",
-  "published": "2026-04-01",
-  "score": 3.0,
-  "stage": "in-issue",
-  "tier": "T1",
-  "title": "How to Do More-Than-Human Politics: Towards an Ecocentric Model of Democratic Representation",
-  "url": "https://doi.org/10.1353/tae.2026.a986563",
-  "volume": "29",
-  "why": []
- },
- {
   "abstract": ": Zoometrics—the shifting hierarchies that calibrate value between the more-or-less human and the more-or-less animal—is a core technology of settler colonialism. Such hierarchies govern life and death, authorizing both violence and care. Drawing on the literature on posthumanism, more-than-human geographies, political ecology, Black and decolonial studies, and critical animal studies, this project identifies strategies of humanization, dehumanization, and feralization performed in Gaza through companion, free-roaming, and military dogs, especially since October 2023. Most acutely, I trace how conceptual violence through zoometrics precedes, and often precisely predicts, physical violence. I write about dogs not to center their suffering over that of Palestinians, but to reveal how species difference intersects with race to rationalize and justify extreme atrocities. At the same time, the dogs in Gaza are not mere metaphors; they are living beings with relations and capacities that matter and resist.",
   "announced": false,
   "authors": [
@@ -17899,6 +18786,39 @@
   "abstract": "",
   "announced": false,
   "authors": [
+   "Loren Reinoso"
+  ],
+  "band": "recommended",
+  "doi": "10.1086/739647",
+  "first_seen": "2026-09-16",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "0014-1704",
+  "issue": "3",
+  "journal": "Ethics",
+  "last_seen": "2026-09-16",
+  "page": "742-747",
+  "published": "2026-04-01",
+  "score": 3.0,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": ":\n                    <i>Speaking for Others: The Ethics of Informal Political Representation</i>",
+  "url": "https://doi.org/10.1086/739647",
+  "volume": "136",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "political representation",
+    "where": "title"
+   }
+  ]
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
    "Danny Daneri",
    "Paul Frymer"
   ],
@@ -17926,6 +18846,39 @@
     "points": 2.0,
     "term": "political economy",
     "where": "title"
+   }
+  ]
+ },
+ {
+  "abstract": ": In the Groundwork and all three Critiques , Kant expresses the hope of unifying theoretical and practical reason in one system governed by a common principle—but does not clarify how he aims to achieve this unity. Here, I show that Kant refers to the \"autonomy of ideas of reason\" in his final decade, enabling a new approach to the unity of reason. This concept of autonomy, however, is not the moral autonomy of the self-legislating will, nor the spontaneity of theoretical reason. Instead, it corresponds to the autonomy ascribed to reflective judgment in representing both theoretical and practical ideas of reason in accordance with the principle of purposiveness, which I propose as the unifying principle Kant had been seeking.",
+  "announced": false,
+  "authors": [
+   "Sabina Vaccarino Bremner"
+  ],
+  "band": "browse",
+  "doi": "10.1353/hph.2026.a986620",
+  "first_seen": "2026-09-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "1538-4586",
+  "issue": "2",
+  "journal": "Journal of the History of Philosophy",
+  "last_seen": "2026-09-16",
+  "page": "237-262",
+  "published": "2026-04-01",
+  "score": 2.5,
+  "stage": "in-issue",
+  "tier": "T3",
+  "title": "The Unity of Reason, Reconsidered: On the \"Autonomy of Ideas\" in the Later Kant",
+  "url": "https://doi.org/10.1353/hph.2026.a986620",
+  "volume": "64",
+  "why": [
+   {
+    "group": "美学政治与显现",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "reflective judgment",
+    "where": "abstract"
    }
   ]
  },
@@ -18074,29 +19027,6 @@
   "tier": "T3",
   "title": "Books of Interest",
   "url": "https://doi.org/10.1353/hph.2026.a986608",
-  "volume": "64",
-  "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [],
-  "band": "browse",
-  "doi": "10.1353/hph.2026.a986609",
-  "first_seen": "2026-09-16",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "1538-4586",
-  "issue": "2",
-  "journal": "Journal of the History of Philosophy",
-  "last_seen": "2026-09-16",
-  "page": "316-317",
-  "published": "2026-04-01",
-  "score": 0.0,
-  "stage": "in-issue",
-  "tier": "T3",
-  "title": "Fractured Goodness: Aristotle's Response to Plato's Form of the Good by Christopher Shields (review)",
-  "url": "https://doi.org/10.1353/hph.2026.a986609",
   "volume": "64",
   "why": []
  },
@@ -18387,14 +19317,14 @@
   "doi": "10.1177/01914537261434915",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 3,
+  "hits": 5,
   "issn": "0191-4537",
   "issue": "",
   "journal": "Philosophy & Social Criticism",
   "last_seen": "2026-09-16",
   "page": "",
   "published": "2026-03-25",
-  "score": 14.5,
+  "score": 15.85,
   "stage": "online-first",
   "tier": "T1",
   "title": "Gilles Deleuze and Jacques Rancière on the Limits of Representation",
@@ -18416,10 +19346,24 @@
     "where": "title"
    },
    {
-    "group": "美学与分歧",
+    "group": "美学政治与显现",
     "kind": "keyword",
     "points": 2.5,
     "term": "dissensus",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "public sphere",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 0.35,
+    "term": "visibility",
     "where": "abstract"
    }
   ]
@@ -18434,20 +19378,28 @@
   "doi": "10.1177/01914537261438156",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 0,
+  "hits": 1,
   "issn": "0191-4537",
   "issue": "",
   "journal": "Philosophy & Social Criticism",
   "last_seen": "2026-09-16",
   "page": "",
   "published": "2026-03-25",
-  "score": 3.0,
+  "score": 4.0,
   "stage": "online-first",
   "tier": "T1",
   "title": "What Incentive Structures Do to Political Philosophy: Epistemic Pathologies and Institutional Design",
   "url": "https://doi.org/10.1177/01914537261438156",
   "volume": "",
-  "why": []
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "visibility",
+    "where": "abstract"
+   }
+  ]
  },
  {
   "abstract": "How can constituent power be simultaneously constrained by law and genuinely democratic? This question has haunted constitutional theory since Sieyès distinguished constituent from constituted power. This article argues that political liberalism’s attempts to resolve this paradox generate two structural aporias. First, anti-foundationalist approaches to constituent power inevitably produce an invisible foundation: normative standards like “the most reasonable” operate as quasi-transcendental constraints even while disclaiming metaphysical commitments. Second, locating sovereignty in a transgenerational people creates an absent sovereign: ultimate democratic authority resides in an entity accessible only through juridical interpretation, never directly present to living citizens. Through critical engagement with Alessandro Ferrara’s Sovereignty across Generations (2023) and recent scholarship on intergenerational constitutionalism, I demonstrate that these aporias are not contingent flaws in particular theories but constitutive features of political liberalism’s broader project. Drawing on Lefort’s concept of democracy’s “empty place of power” and Arendt’s notion of natality, I argue that constitutional democracy depends on sustaining permanent tensions between popular sovereignty and normative constraint, between democratic self-governance and inherited commitments. Political liberalism’s future lies in embracing rather than eliminating its internal contradictions, accepting that sovereignty must remain contested if freedom is to endure without metaphysical foundations.",
@@ -18459,14 +19411,14 @@
   "doi": "10.1177/01914537261434929",
   "first_seen": "2026-09-16",
   "has_abstract": true,
-  "hits": 1,
+  "hits": 3,
   "issn": "0191-4537",
   "issue": "",
   "journal": "Philosophy & Social Criticism",
   "last_seen": "2026-09-16",
   "page": "",
   "published": "2026-03-24",
-  "score": 7.0,
+  "score": 10.5,
   "stage": "online-first",
   "tier": "T1",
   "title": "The Absent Sovereign and the Invisible Foundation: Political Liberalism’s Aporias in Theorizing Constituent Power",
@@ -18479,6 +19431,20 @@
     "points": 4.0,
     "term": "constituent power",
     "where": "title"
+   },
+   {
+    "group": "人物 · 当代思想家",
+    "kind": "keyword",
+    "points": 2.5,
+    "term": "Alessandro Ferrara",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 1.0,
+    "term": "popular sovereignty",
+    "where": "abstract"
    }
   ]
  },
