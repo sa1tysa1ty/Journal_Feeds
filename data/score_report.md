@@ -1,10 +1,10 @@
 # 分数分布
 
 ```
-n = 1449   min -1.0   max 15.8
+n = 1451   min -1.0   max 15.8
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
-     -0.2 | ######### 178
+     -0.2 | ######### 179
       0.7 | ######################################## 739
       1.5 | ## 45
       2.4 | ########## 199
@@ -14,7 +14,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
       5.7 | # 29
       6.6 | # 35
       7.4 | # 19
-      8.3 |  15
+      8.3 |  16
       9.1 |  9
      10.0 |  6
      10.8 |  6
@@ -54,7 +54,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Political Theory | 35 | 3.0 | 15.5 |
 | Continental Philosophy Review | 31 | 1.0 | 7.7 |
 | Angelaki | 30 | 1.0 | 11.0 |
-| Critical Horizons | 25 | 5.0 | 11.0 |
+| Critical Horizons | 26 | 5.0 | 11.0 |
 | European Journal of Political Theory | 25 | 3.0 | 15.0 |
 | boundary 2 | 25 | 1.0 | 11.0 |
 | Philosophy & Public Affairs | 24 | 1.0 | 4.0 |
@@ -65,4 +65,4 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Rethinking Marxism | 3 | 1.0 | 1.0 |
 | Democratic Theory | 2 | 1.0 | 1.0 |
 | Current Anthropology | 2 | 0.0 | 0.0 |
-| The Journal of Aesthetics and Art Criticism | 1 | 0.0 | 0.0 |
+| The Journal of Aesthetics and Art Criticism | 2 | 0.0 | 0.0 |

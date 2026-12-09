@@ -1,12 +1,48 @@
 {
  "counts": {
   "browse": 113,
-  "must_read": 115,
+  "must_read": 116,
   "recommended": 344,
-  "total": 572
+  "total": 573
  },
- "generated": "2026-12-08T07:28:10+00:00",
+ "generated": "2026-12-09T06:21:27+00:00",
  "items": [
+  {
+   "abstract": "",
+   "authors": [
+    "Giulia Battistoni"
+   ],
+   "band": "must_read",
+   "doi": "10.1080/14409917.2026.2752683",
+   "first_seen": "2026-12-09",
+   "has_abstract": false,
+   "issue": "",
+   "journal": "Critical Horizons",
+   "page": "1-12",
+   "published": "2026-12-08",
+   "score": 9.0,
+   "stage": "online-first",
+   "tier": "T2",
+   "title": "Diffracting the History of Psychiatry: Reading Hegel and Pinel beyond Foucault",
+   "url": "https://doi.org/10.1080/14409917.2026.2752683",
+   "volume": "",
+   "why": [
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Hegel",
+     "where": "title"
+    },
+    {
+     "group": "后海德格尔与欧陆本体论",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Foucault",
+     "where": "title"
+    }
+   ]
+  },
   {
    "abstract": "In Destruction of Reason Lukács classifies Nietzsche amongst other ‘irrationalists’ such as the late Schelling, Bergson, and Heidegger. More importantly, Nietzsche explicitly puts irrationalism into the service of anti-egalitarian politics. This article argues that while Lukács is correct about Nietzsche’s reactionary, anti-egalitarian politics, Lukács’s analysis of Nietzsche’s epistemology could benefit from considering how Nietzsche drew upon the physiological neo-Kantianism of his day. This matters because it is precisely by way of his commitment to naturalism that Nietzsche aims to vindicate global scepticism: we lack access to epistemic criteria for adjudicating between competing interpretations. It is this peculiar conjunction of naturalism and scepticism that makes reckoning with Nietzsche an urgent task for Marxists who argue that naturalism is compatible with rationalism.",
    "authors": [
@@ -17434,5 +17470,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-08"
+ "last_run": "2026-12-09"
 }

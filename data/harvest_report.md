@@ -1,18 +1,19 @@
 # 抓取报告
 
-运行于 2026-12-08 07:28 UTC
-窗口:from-index-date `2026-11-24` / from-pub-date `2026-06-11`
-本次新增 17,转正式期号 0,库中共 1449 条。
+运行于 2026-12-09 06:21 UTC
+窗口:from-index-date `2026-11-25` / from-pub-date `2026-06-12`
+本次新增 2,转正式期号 0,库中共 1451 条。
 
 ## 发表年份分布
 
 | 年份 | 条目 |
 |---|---|
-| 2026 | 1449 |
+| 2026 | 1451 |
 
 ## 本次无数据的刊
 
 - Theory & Event
+- Philosophy & Social Criticism
 - Journal of Political Philosophy
 - Polity
 - History of Political Thought
@@ -21,6 +22,7 @@
 - Rethinking Marxism
 - Angelaki
 - Cultural Critique
+- boundary 2
 - Diacritics
 - Philosophy Today
 - Critical Inquiry
