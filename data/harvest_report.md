@@ -1,19 +1,18 @@
 # 抓取报告
 
-运行于 2026-12-09 06:21 UTC
-窗口:from-index-date `2026-11-25` / from-pub-date `2026-06-12`
-本次新增 2,转正式期号 0,库中共 1451 条。
+运行于 2026-12-10 10:09 UTC
+窗口:from-index-date `2026-11-26` / from-pub-date `2026-06-13`
+本次新增 22,转正式期号 9,库中共 1473 条。
 
 ## 发表年份分布
 
 | 年份 | 条目 |
 |---|---|
-| 2026 | 1451 |
+| 2026 | 1473 |
 
 ## 本次无数据的刊
 
 - Theory & Event
-- Philosophy & Social Criticism
 - Journal of Political Philosophy
 - Polity
 - History of Political Thought
