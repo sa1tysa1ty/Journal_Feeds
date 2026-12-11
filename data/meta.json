@@ -1,9 +1,8 @@
 {
  "base_url": "https://sa1tysa1ty.github.io/Journal_Feeds",
- "last_run": "2026-12-10",
+ "last_run": "2026-12-11",
  "last_stats": {
   "failed_journals": [
-   "Theory & Event",
    "Journal of Political Philosophy",
    "Polity",
    "History of Political Thought",
@@ -14,15 +13,16 @@
    "Cultural Critique",
    "boundary 2",
    "Diacritics",
+   "Research in Phenomenology",
    "Philosophy Today",
    "Critical Inquiry",
    "Public Culture",
    "The British Journal of Aesthetics",
    "Journal of the History of Philosophy"
   ],
-  "new": 22,
-  "promoted": 9,
-  "seen": 177
+  "new": 21,
+  "promoted": 0,
+  "seen": 147
  },
- "total_items": 1473
+ "total_items": 1494
 }

@@ -1,12 +1,402 @@
 {
  "counts": {
-  "browse": 114,
-  "must_read": 116,
-  "recommended": 355,
-  "total": 585
+  "browse": 113,
+  "must_read": 117,
+  "recommended": 369,
+  "total": 599
  },
- "generated": "2026-12-10T10:09:39+00:00",
+ "generated": "2026-12-11T11:18:52+00:00",
  "items": [
+  {
+   "abstract": ": This essay analyzes sport as a terrain of the Gramscian war of position by demonstrating how the mixed martial arts (MMA) ecosystem has become a vital political trench-system of the contemporary far right, most evident in the alliance of Donald Trump and his MAGA movement with the Ultimate Fighting Championship and the wider MMA world. Drawing upon Klaus Theweleit's study of the Freikorps soldiers of post-World War I Germany, I analyze the formative role of the armored male , armored against the invasion of feminine-coded threats to the collective and individual political bodies of the nation and its patriarchal defenders. In the contemporary era, the armored male is forged through what I call mixed martial arts masculinity that has become central to the gender politics of neo-fascism, a politics that includes neo-Nazi groups and Silicon Valley tech bros. Drawing upon the insights of such political theorists as Iris Marion Young and William Connolly about the disciplining role of sport on gendered body comportment and expression, this essay illustrates the impact that sports can have on political identifications, norms, and conflicts.",
+   "authors": [
+    "Kevin Bruyneel"
+   ],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010129",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "6-36",
+   "published": "2027-01-01",
+   "score": 5.7,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Mixed Martial Arts Masculinity: Armored Males and Neo-Fascism at the Intersection of Sport and Politics",
+   "url": "https://doi.org/10.1353/tae.2027.a1010129",
+   "volume": "30",
+   "why": [
+    {
+     "group": "葛兰西与霸权",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "Gramscian",
+     "where": "abstract"
+    },
+    {
+     "group": "葛兰西与霸权",
+     "kind": "keyword",
+     "points": 0.7,
+     "term": "war of position",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": ": The pairing of apocalyptic tropes and Artificial Intelligence in public discourse has reached fever pitch. Prophecies of salvific AI with limitless potential mix with anxious predictions about the risk of extinction if we don't get things right. These narratives comprise a contemporary variant of techno-eschatology that not only foregrounds AI as a technology, but also as a primordial figure that humanity must reckon with. Beneath this techno-eschatology is a mathematical scaffolding in the form of probabilistic reasoning. Longtermism, in particular, with its leveraging of expected value theory, furnishes a moral mandate to prepare for the advent of Artificial General Intelligence in the name of distant future humans astronomical in number. These two elements—the consecration of AI together with its calculative justification—create a comprehensive ideological totalism, drawing stakeholders and bystanders alike into an architecture of closure that sutures shut the future.",
+   "authors": [
+    "Elke Schwarz"
+   ],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010131",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "57-82",
+   "published": "2027-01-01",
+   "score": 5.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "The Ideological Totalism of AI Eschatology",
+   "url": "https://doi.org/10.1353/tae.2027.a1010131",
+   "volume": "30",
+   "why": [
+    {
+     "group": "价值形式与政治经济学批判",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "value theory",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": ": This article reads anti-Critical Race Theory (CRT) and parental-rights legislation as indicative of a hegemonic struggle over the production of national futurity in US education policy. Drawing on Lee Edelman's notion of reproductive futurism, we argue that these legislative efforts interpolate the Parent as sovereign founder and guardian of a threatened symbolic order. Through the racialized defense of \"innocence,\" anti-CRT laws mobilize parental authority to reauthorize a new foundational mythology within an anti-statist, conspiratorial logic. Rather than mere curricular restriction, this movement constitutes a symbolic reassertion of white normativity through the remaking, and foreclosure of the nation's collective natality.",
+   "authors": [
+    "Kathleen Cavanaugh",
+    "Marlon Waddell"
+   ],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010135",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "165-187",
+   "published": "2027-01-01",
+   "score": 5.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "The Right Direction: The Long Durée of Racial Erasure in US Education",
+   "url": "https://doi.org/10.1353/tae.2027.a1010135",
+   "volume": "30",
+   "why": [
+    {
+     "group": "葛兰西与霸权",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "hegemonic",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": ": This essay discusses the visuality of the COVID-19 pandemic. The central argument is that absence and presence have epitomized the media's representation of the virus, as shown on social media, television, and street advertisements. The boundaries between the two concepts are explored through the system of representations of the virus, serving as a guiding principle for the pandemic's changing course, simultaneously by individuals, artists, political discourses, and the media. These images capture the space where the aesthetics and politics of the virus intersected as sanitary measures were being implemented and social distancing and seclusion became mandatory. Discourses of power based on hygiene, bodies, and virus control, as well as a novel form of social life, were established, and all became part of the pandemic's visual dimension.",
+   "authors": [
+    "Anabela da Conceição Pereira"
+   ],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010136",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "188-223",
+   "published": "2027-01-01",
+   "score": 4.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Discourses of Power and the Politics of Representation of the COVID-19 Pandemic",
+   "url": "https://doi.org/10.1353/tae.2027.a1010136",
+   "volume": "30",
+   "why": [
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 1.0,
+     "term": "aesthetics",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "",
+   "authors": [],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010128",
+   "first_seen": "2026-12-11",
+   "has_abstract": false,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "1-5",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Editors' Introduction to the January Issue",
+   "url": "https://doi.org/10.1353/tae.2027.a1010128",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": ": Rage is commonly framed as the enemy of responsibility. This essay argues instead that rage often competes with accountability by becoming a rival jurisdiction: a wound is converted into a private court in which the injured party claims the right to judge and punish, all the while remaining exempt from reciprocity. Reading Achilles's mênis in the Iliad alongside contemporary incel grievance and research on networked outrage, I trace a homology—not an identity—across moral economies in which injury becomes jurisdiction and accountability is redefined as humiliation in practice. The coda sketches how accountability insulation scales—and what interruptions might break it.",
+   "authors": [
+    "Matt Harrison"
+   ],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010130",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "37-56",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Rage as Rival Accountability: Achilles's Mênis and the Immunity Fantasy",
+   "url": "https://doi.org/10.1353/tae.2027.a1010130",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": ": This essay engages with the devastating ramifications of the Hamas massacre of October 7 and Israel's genocide in Gaza, and explores the styles of feeling and acting that correspond to a politically aberrant experience of failure, futility, and powerlessness. I suggest that reckoning with the \"endless endings\" that characterize the current predicament in Palestine-Israel may benefit from the post-apocalyptic sensibility developed by climate activists, while arguing that an affective politics of the too-late should move beyond their emphasis on emotional labor and residual hope. I show that withdrawal from the political field may offer a more resonant point of departure for a post-apocalyptic attitude, and demonstrate how the foregrounding of affective entanglements through active resignation aligns with minor yet enduring forms of anti-colonial solidarity.",
+   "authors": [
+    "Michal Givoni"
+   ],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010132",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "83-111",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Post-Apocalyptic Reckonings: Living the End Times in Palestine-Israel",
+   "url": "https://doi.org/10.1353/tae.2027.a1010132",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": ": This article is animated by a profound worry about a startling limitation of the contemporary feminist political imagination: out refusal to engage with law as anything other than a political embarrassment. By remembering the 1980s and 1990s, when feminist theory and feminist legal theory were intellectually and politically enmeshed, this article contends that feminists simply cannot afford to cede the ground of legal engagement, presuming that law is exclusively a technology of violence rather than a tactic of securing protection, naming and redressing violence, and organizing different kinds of social relations, hopefully ones that are more equitable.",
+   "authors": [
+    "Jennifer C. Nash"
+   ],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010133",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "112-135",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Feminist Embarrassments, Or, Whatever Happened to Feminist Legal Theory?",
+   "url": "https://doi.org/10.1353/tae.2027.a1010133",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": ": This article examines how oppositional movements persist despite marginalization and redundancy. Focusing on the People's Mojahedin Organization of Iran (PMOI), it advances a psychoanalytic account grounded in the institutionalization of partial enjoyment: the organized production of fantasy, ritual, and performance through which affective investment is renewed. Drawing on internal publications, speeches, recorded ceremonies, and commemorative materials (1984–2003), it identifies three repertoires—ideological revolutions, the National Liberation Army's performative militarism, and the NCRI's pseudo-parliamentarianism—that operated less as instruments for achieving political victory than as circuits of partial enjoyment, sustaining cohesion and the fantasy of imminent victory under conditions of repeated defeat and political redundancy. Conceptually, the article reframes political persistence as an effect of enjoyment's infrastructure rather than strategy or legitimacy.",
+   "authors": [
+    "Sina Emami",
+    "Mohammad Samiei"
+   ],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010134",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "136-164",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Fantasy as Infrastructure: Partial Enjoyment and the Persistence of the PMOI",
+   "url": "https://doi.org/10.1353/tae.2027.a1010134",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": "",
+   "authors": [],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010137",
+   "first_seen": "2026-12-11",
+   "has_abstract": false,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "238-239",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Biographies",
+   "url": "https://doi.org/10.1353/tae.2027.a1010137",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": "",
+   "authors": [],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010138",
+   "first_seen": "2026-12-11",
+   "has_abstract": false,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "224-230",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "A Movement Consolidates After Its Moment: Prison Abolition as Political Theory",
+   "url": "https://doi.org/10.1353/tae.2027.a1010138",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": "",
+   "authors": [],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010139",
+   "first_seen": "2026-12-11",
+   "has_abstract": false,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "234-237",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "First Light: Kanaka 'Ōiwi Resistance to Settler Science at Mauna a Wākea by Iokepa Casumbal-Salazar (review)",
+   "url": "https://doi.org/10.1353/tae.2027.a1010139",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": "",
+   "authors": [],
+   "band": "recommended",
+   "doi": "10.1353/tae.2027.a1010140",
+   "first_seen": "2026-12-11",
+   "has_abstract": false,
+   "issue": "1",
+   "journal": "Theory & Event",
+   "page": "231-233",
+   "published": "2027-01-01",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Dying Abroad: The Political Afterlives of Migration in Europe by Osman Balkan's (review)",
+   "url": "https://doi.org/10.1353/tae.2027.a1010140",
+   "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": "This paper traces the genesis, reception and the contemporary relevance of the Destruction of Reason . It argues that the question is not what Lukács ‘means in the face of the present’, but conversely ‘what the present means in the face of Lukács’. The paper shows how Lukács’s philosophy of the ‘ tertium datur ’ enabled him to recuperate the Hegelian legacy while at the same time providing a novel understanding of objectivity and mediation based on his encounter with Marx’s 1844 manuscripts. The paper argues that better than any other Marxist in the twentieth century, Lukács understood that the struggle in philosophy over Marx and Marxism was at the same time the struggle over Hegel and his legacy. I argue that the uncanny similarity of the early reception both in the East and in the West shows that Lukács was not the ‘certified dialectician’ that is the philosopher of Stalinist dogma.",
+   "authors": [
+    "Tijana Okić"
+   ],
+   "band": "must_read",
+   "doi": "10.1163/1569206x-bja10143",
+   "first_seen": "2026-12-11",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-36",
+   "published": "2026-12-10",
+   "score": 11.1,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Lukács’s Destruction of Reason between History, Politics and Philosophy",
+   "url": "https://doi.org/10.1163/1569206x-bja10143",
+   "volume": "",
+   "why": [
+    {
+     "group": "卢卡奇与法兰克福学派",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Lukács",
+     "where": "title"
+    },
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "Hegel",
+     "where": "abstract"
+    },
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 0.7,
+     "term": "Hegelian",
+     "where": "abstract"
+    },
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 0.7,
+     "term": "Marx",
+     "where": "abstract"
+    },
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 0.7,
+     "term": "Marxism",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "Daniel J. Read"
+   ],
+   "band": "recommended",
+   "doi": "10.1086/743771",
+   "first_seen": "2026-12-11",
+   "has_abstract": false,
+   "issue": "",
+   "journal": "Current Anthropology",
+   "page": "000-000",
+   "published": "2026-12-10",
+   "score": 3.0,
+   "stage": "online-first",
+   "tier": "T3",
+   "title": "Emotions and Emergence at the Intersection of Adivasi Identity and Class in the Central Indian Highlands",
+   "url": "https://doi.org/10.1086/743771",
+   "volume": "",
+   "why": [
+    {
+     "group": "watchlist",
+     "kind": "author",
+     "points": 3.0,
+     "term": "Read",
+     "where": "author"
+    }
+   ]
+  },
   {
    "abstract": "This article explores the aesthetics and movements of weather and emergency warning forecasts that converge through imperial science, ongoing colonial control, and anticipatory political futures where the imminent and harmful manifestations of climate extremes are yet unknown. Meteorological forecasts are imbued with aesthetic styles, enshrined in familiar pictographics and accompanied by neutral, calm language even when their visual hues signal danger and harm. Forecasts also draw on visual tropes found in emergency signage to create a universalised weather and emergency aesthetic that captures and subdues forms of threat which are inherently mobile, turbulent, and anticipatory. Tracing the lineage of forecast media through their diagrammatic deployments, we elucidate how these forecasts can mobilise and express potential movement, yet work to anaesthetise and dull as they feed into atmospheres of warning and an apathetic and inattentive public bored by the constancy of alerts.",
    "authors": [
@@ -2510,27 +2900,6 @@
    "tier": "T3",
    "title": "America Atomizing, 1960–2025",
    "url": "https://doi.org/10.1353/sor.2026.a1009017",
-   "volume": "93",
-   "why": []
-  },
-  {
-   "abstract": ": Recent reports of declining childbirth rates in the United States have received much public attention for the potential future impacts of these declines in the social, political, and economic spheres. What about the environment? Will reduced birth rates and population decline solve environmental problems? Through feminist exploration, this article takes up the long-standing environmentalist narrative against population growth and analyzes it in the contexts of AI data centers, climate-driven reproductive anxieties, and ecofascism. I demonstrate that environmental challenges are driven by ongoing social, political, and economic systems and that reproductive reductionism will not provide the solutions we need.",
-   "authors": [
-    "Jade S. Sasser"
-   ],
-   "band": "browse",
-   "doi": "10.1353/sor.2026.a1009019",
-   "first_seen": "2026-12-05",
-   "has_abstract": true,
-   "issue": "4",
-   "journal": "Social Research",
-   "page": "779-796",
-   "published": "2026-12-01",
-   "score": 0.0,
-   "stage": "in-issue",
-   "tier": "T3",
-   "title": "Population Decline, Reproductive Reductionism, and Environmental Crisis",
-   "url": "https://doi.org/10.1353/sor.2026.a1009019",
    "volume": "93",
    "why": []
   },
@@ -17771,5 +18140,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-10"
+ "last_run": "2026-12-11"
 }
