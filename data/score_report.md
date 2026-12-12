@@ -1,10 +1,10 @@
 # 分数分布
 
 ```
-n = 1494   min -1.0   max 15.8
+n = 1495   min -1.0   max 15.8
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
-     -0.2 | ######### 185
+     -0.2 | ######### 186
       0.7 | ######################################## 749
       1.5 | ## 46
       2.4 | ########### 217
@@ -66,3 +66,4 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Rethinking Marxism | 3 | 1.0 | 1.0 |
 | Democratic Theory | 2 | 1.0 | 1.0 |
 | The Journal of Aesthetics and Art Criticism | 2 | 0.0 | 0.0 |
+| The British Journal of Aesthetics | 1 | 0.0 | 0.0 |

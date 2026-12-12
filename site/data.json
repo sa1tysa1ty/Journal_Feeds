@@ -1,11 +1,11 @@
 {
  "counts": {
-  "browse": 113,
+  "browse": 117,
   "must_read": 117,
   "recommended": 369,
-  "total": 599
+  "total": 603
  },
- "generated": "2026-12-11T11:18:52+00:00",
+ "generated": "2026-12-12T11:39:49+00:00",
  "items": [
   {
    "abstract": ": This essay analyzes sport as a terrain of the Gramscian war of position by demonstrating how the mixed martial arts (MMA) ecosystem has become a vital political trench-system of the contemporary far right, most evident in the alliance of Donald Trump and his MAGA movement with the Ultimate Fighting Championship and the wider MMA world. Drawing upon Klaus Theweleit's study of the Freikorps soldiers of post-World War I Germany, I analyze the formative role of the armored male , armored against the invasion of feminine-coded threats to the collective and individual political bodies of the nation and its patriarchal defenders. In the contemporary era, the armored male is forged through what I call mixed martial arts masculinity that has become central to the gender politics of neo-fascism, a politics that includes neo-Nazi groups and Silicon Valley tech bros. Drawing upon the insights of such political theorists as Iris Marion Young and William Connolly about the disciplining role of sport on gendered body comportment and expression, this essay illustrates the impact that sports can have on political identifications, norms, and conflicts.",
@@ -3793,6 +3793,91 @@
      "where": "title"
     }
    ]
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "Lena Salaymeh"
+   ],
+   "band": "browse",
+   "doi": "10.1080/1462317x.2026.2635862",
+   "first_seen": "2026-09-16",
+   "has_abstract": false,
+   "issue": "8",
+   "journal": "Political Theology",
+   "page": "1229-1255",
+   "published": "2026-11-17",
+   "score": 0.0,
+   "stage": "in-issue",
+   "tier": "T3",
+   "title": "The Secular Myth of Hate and Neocolonialism",
+   "url": "https://doi.org/10.1080/1462317x.2026.2635862",
+   "volume": "27",
+   "why": []
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "Atalia Omer",
+    "Nadera Shalhoub-Kevorkian"
+   ],
+   "band": "browse",
+   "doi": "10.1080/1462317x.2026.2677109",
+   "first_seen": "2026-09-16",
+   "has_abstract": false,
+   "issue": "8",
+   "journal": "Political Theology",
+   "page": "1059-1086",
+   "published": "2026-11-17",
+   "score": 0.0,
+   "stage": "in-issue",
+   "tier": "T3",
+   "title": "From the Grave Upward: Southernist Political Theology, the Dead, and Gaza",
+   "url": "https://doi.org/10.1080/1462317x.2026.2677109",
+   "volume": "27",
+   "why": []
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "Nadim Rouhana"
+   ],
+   "band": "browse",
+   "doi": "10.1080/1462317x.2026.2686509",
+   "first_seen": "2026-09-16",
+   "has_abstract": false,
+   "issue": "8",
+   "journal": "Political Theology",
+   "page": "1108-1129",
+   "published": "2026-11-17",
+   "score": 0.0,
+   "stage": "in-issue",
+   "tier": "T3",
+   "title": "“A State Founded by a Book”: Zionism’s Sacralized Politics and the Road to the Gaza Genocide",
+   "url": "https://doi.org/10.1080/1462317x.2026.2686509",
+   "volume": "27",
+   "why": []
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "Ebrahim Moosa"
+   ],
+   "band": "browse",
+   "doi": "10.1080/1462317x.2026.2691443",
+   "first_seen": "2026-09-16",
+   "has_abstract": false,
+   "issue": "8",
+   "journal": "Political Theology",
+   "page": "1130-1166",
+   "published": "2026-11-17",
+   "score": 0.0,
+   "stage": "in-issue",
+   "tier": "T3",
+   "title": "Gaza and Muslim Political Theology: Three Meditations on Justice, Extermination, and the Humanitarian Order",
+   "url": "https://doi.org/10.1080/1462317x.2026.2691443",
+   "volume": "27",
+   "why": []
   },
   {
    "abstract": "",
@@ -10658,6 +10743,27 @@
    "why": []
   },
   {
+   "abstract": "",
+   "authors": [
+    "Venna Abhilash"
+   ],
+   "band": "browse",
+   "doi": "10.1080/1462317x.2026.2669710",
+   "first_seen": "2026-09-16",
+   "has_abstract": false,
+   "issue": "6",
+   "journal": "Political Theology",
+   "page": "823-840",
+   "published": "2026-08-18",
+   "score": 0.0,
+   "stage": "in-issue",
+   "tier": "T3",
+   "title": "“Gospel or Social Action”: Ambedkar’s Yeola Declaration and Formulations of Dalit Theology in Modern Deccan, 1935–1970",
+   "url": "https://doi.org/10.1080/1462317x.2026.2669710",
+   "volume": "27",
+   "why": []
+  },
+  {
    "abstract": "This article argues that the case of an idiosyncratic digital movement in Paris—#saccageparis—has much to contribute to recent debates around social media’s democratic potential. #saccageparis leaders paint themselves as contemporary tribunes of the plebs, a permanent counter-power representing the “small people” of Paris against the municipality. Based on ethnographic fieldwork, I examine in this article such claim. On the one hand, Twitter’s affordances enabled ordinary citizens to gain some of the attributes of a popular tribunate standing up to power while, on the other hand, the movement only gained this foothold because it was not itself popular. #saccageparis’s composition therefore contradicts its tactics, and the movement is best described as “bourgeois populism.” This case shows us how social media’s populist affordances can be exploited by elites and, as a result, offers precious insights for those interested in rescuing social media’s radical-democratic possibilities from elite capture.",
    "authors": [
     "Antoine Sander"
@@ -11327,28 +11433,6 @@
      "where": "abstract"
     }
    ]
-  },
-  {
-   "abstract": "",
-   "authors": [
-    "Atalia Omer",
-    "Nadera Shalhoub-Kevorkian"
-   ],
-   "band": "browse",
-   "doi": "10.1080/1462317x.2026.2677109",
-   "first_seen": "2026-09-16",
-   "has_abstract": false,
-   "issue": "",
-   "journal": "Political Theology",
-   "page": "1-28",
-   "published": "2026-08-04",
-   "score": 0.0,
-   "stage": "online-first",
-   "tier": "T3",
-   "title": "From the Grave Upward: Southernist Political Theology, the Dead, and Gaza",
-   "url": "https://doi.org/10.1080/1462317x.2026.2677109",
-   "volume": "",
-   "why": []
   },
   {
    "abstract": "",
@@ -18140,5 +18224,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-11"
+ "last_run": "2026-12-12"
 }
