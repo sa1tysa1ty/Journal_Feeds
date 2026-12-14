@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-13T09:25:00Z</updated>
+  <updated>2026-12-14T09:50:47Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
@@ -135,6 +135,26 @@
     <author><name>—</name></author>
     <category term="Theory &amp; Event"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Theory &amp;amp; Event&lt;/strong&gt; · Vol. 30 No. 1 231-233 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;—&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Does Political Theory Need Reception Theory?</title>
+    <id>urn:doi:10.1177/00905917261508043</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/00905917261508043"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <author><name>Robert Nichols</name></author>
+    <category term="Political Theory"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Political Theory&lt;/strong&gt; · 预印(online-first) · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Robert Nichols&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Political Theory lacks a reception theory. However, does it need one? Methodological debates within the discipline have generated sophisticated and elaborate theories of how authors and speakers have translated their ideas into complex speech acts, but this focus has not been matched by the same degree of reciprocal attention to readers and listeners. The discipline evinces a curious dearth of explicit, systematic reflection on how theoretical texts and speech acts are received, interpreted, adopted, or rejected by their various (intended and unintended) audiences. The relative paucity of reception theory has become more evident and more important in recent decades as Political Theorists have become increasingly concerned to showcase subaltern or non-elite actors—new communities whose primary contribution to the material and political effects of theory may consist more in the reception a&lt;/p&gt;&lt;p&gt;命中:subaltern&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Right to the City, Right to Den-City</title>
+    <id>urn:doi:10.1177/00905917261513080</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/00905917261513080"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <author><name>Marc Goëtzmann、Nathanaël Colin-Jaeger</name></author>
+    <category term="Political Theory"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Political Theory&lt;/strong&gt; · 预印(online-first) · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Marc Goëtzmann、Nathanaël Colin-Jaeger&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This essay analyzes the role of local democratic processes in exacerbating urban housing crises. It proposes the concept of a “right to the city” as a critical framework for addressing housing shortages and ensuring access to metropolitan areas and the benefits of density. We ground this right into a concern for autonomy, emphasizing that self-authorship requires a procedural right guaranteeing access to the opportunities provided by dense urban environments against exclusionary policies. Our analysis distinguishes this right from a range of interests that all fall under the umbrella of the “right to housing” with a focus on some defenses of a right to “affordable housing.” Through an analysis of California’s housing debates, the essay highlights the conflict between local resistance to densification and the broader need for housing availability. Consequently, taking our “right to the ci&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[必读] Lukács’s Destruction of Reason between History, Politics and Philosophy</title>
@@ -586,25 +606,5 @@
     <author><name>David Myer Temin、Morgan Mowatt、Max Ajl、Phil Henderson</name></author>
     <category term="Contemporary Political Theory"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;David Myer Temin、Morgan Mowatt、Max Ajl、Phil Henderson&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Camus on justice: a metaphysics of revolt: Craig DeLancey, University of Notre Dame Press, 2026, x+250pp., ISBN 9780268210793</title>
-    <id>urn:doi:10.1057/s41296-026-00821-z</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00821-z"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Maša Mrovlje</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Maša Mrovlje&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Science and politics: Ian Boyd, Cambridge: Polity, 2024, £25.00, Hardback, 304 pp, ISBN: 9781509561582</title>
-    <id>urn:doi:10.1057/s41296-026-00823-x</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00823-x"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Byron Hyde</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Byron Hyde&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,10 +2,10 @@
  "counts": {
   "browse": 117,
   "must_read": 117,
-  "recommended": 369,
-  "total": 603
+  "recommended": 371,
+  "total": 605
  },
- "generated": "2026-12-13T09:25:00+00:00",
+ "generated": "2026-12-14T09:50:47+00:00",
  "items": [
   {
    "abstract": ": This essay analyzes sport as a terrain of the Gramscian war of position by demonstrating how the mixed martial arts (MMA) ecosystem has become a vital political trench-system of the contemporary far right, most evident in the alliance of Donald Trump and his MAGA movement with the Ultimate Fighting Championship and the wider MMA world. Drawing upon Klaus Theweleit's study of the Freikorps soldiers of post-World War I Germany, I analyze the formative role of the armored male , armored against the invasion of feminine-coded threats to the collective and individual political bodies of the nation and its patriarchal defenders. In the contemporary era, the armored male is forged through what I call mixed martial arts masculinity that has become central to the gender politics of neo-fascism, a politics that includes neo-Nazi groups and Silicon Valley tech bros. Drawing upon the insights of such political theorists as Iris Marion Young and William Connolly about the disciplining role of sport on gendered body comportment and expression, this essay illustrates the impact that sports can have on political identifications, norms, and conflicts.",
@@ -309,6 +309,57 @@
    "title": "Dying Abroad: The Political Afterlives of Migration in Europe by Osman Balkan's (review)",
    "url": "https://doi.org/10.1353/tae.2027.a1010140",
    "volume": "30",
+   "why": []
+  },
+  {
+   "abstract": "Political Theory lacks a reception theory. However, does it need one? Methodological debates within the discipline have generated sophisticated and elaborate theories of how authors and speakers have translated their ideas into complex speech acts, but this focus has not been matched by the same degree of reciprocal attention to readers and listeners. The discipline evinces a curious dearth of explicit, systematic reflection on how theoretical texts and speech acts are received, interpreted, adopted, or rejected by their various (intended and unintended) audiences. The relative paucity of reception theory has become more evident and more important in recent decades as Political Theorists have become increasingly concerned to showcase subaltern or non-elite actors—new communities whose primary contribution to the material and political effects of theory may consist more in the reception and recirculation of ideas, rather than in textual production. Responding to these concerns, the article turns to cultural theorist Stuart Hall, whose account of encoding/decoding is offered as a key resource in building a Political Theoretical account of reception.",
+   "authors": [
+    "Robert Nichols"
+   ],
+   "band": "recommended",
+   "doi": "10.1177/00905917261508043",
+   "first_seen": "2026-12-14",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Political Theory",
+   "page": "",
+   "published": "2026-12-13",
+   "score": 5.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Does Political Theory Need Reception Theory?",
+   "url": "https://doi.org/10.1177/00905917261508043",
+   "volume": "",
+   "why": [
+    {
+     "group": "葛兰西与霸权",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "subaltern",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "This essay analyzes the role of local democratic processes in exacerbating urban housing crises. It proposes the concept of a “right to the city” as a critical framework for addressing housing shortages and ensuring access to metropolitan areas and the benefits of density. We ground this right into a concern for autonomy, emphasizing that self-authorship requires a procedural right guaranteeing access to the opportunities provided by dense urban environments against exclusionary policies. Our analysis distinguishes this right from a range of interests that all fall under the umbrella of the “right to housing” with a focus on some defenses of a right to “affordable housing.” Through an analysis of California’s housing debates, the essay highlights the conflict between local resistance to densification and the broader need for housing availability. Consequently, taking our “right to the city” into account, local communities’ autonomy and the scope of their members’ property and voting rights should be balanced with the autonomy of non-residents, whose interests are usually disregarded. The essay concludes with recommendations for state-level policies that support urban density and co",
+   "authors": [
+    "Marc Goëtzmann",
+    "Nathanaël Colin-Jaeger"
+   ],
+   "band": "recommended",
+   "doi": "10.1177/00905917261513080",
+   "first_seen": "2026-12-14",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Political Theory",
+   "page": "",
+   "published": "2026-12-13",
+   "score": 3.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Right to the City, Right to Den-City",
+   "url": "https://doi.org/10.1177/00905917261513080",
+   "volume": "",
    "why": []
   },
   {
@@ -18224,5 +18275,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-13"
+ "last_run": "2026-12-14"
 }

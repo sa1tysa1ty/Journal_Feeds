@@ -1,16 +1,16 @@
 # 分数分布
 
 ```
-n = 1495   min -1.0   max 15.8
+n = 1500   min -1.0   max 15.8
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
      -0.2 | ######### 186
-      0.7 | ######################################## 749
+      0.7 | ######################################## 752
       1.5 | ## 46
-      2.4 | ########### 217
+      2.4 | ########### 218
       3.2 | ## 41
       4.1 |  4
-      4.9 | #### 76
+      4.9 | #### 77
       5.7 | # 31
       6.6 | # 35
       7.4 | # 19
@@ -33,8 +33,8 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | 期刊 | 条目 | 中位分 | 最高分 |
 |---|---|---|---|
 | Perspectives on Politics | 247 | 1.0 | 7.0 |
-| Thesis Eleven | 85 | 1.0 | 10.2 |
-| American Political Science Review | 71 | 1.0 | 4.0 |
+| Thesis Eleven | 86 | 1.0 | 10.2 |
+| American Political Science Review | 72 | 1.0 | 4.0 |
 | Political Studies | 64 | 1.0 | 9.7 |
 | Theory & Event | 61 | 3.0 | 8.0 |
 | Ethics | 60 | 1.0 | 5.0 |
@@ -43,15 +43,15 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Journal of the History of Philosophy | 58 | 0.0 | 4.0 |
 | Constellations | 56 | 3.0 | 15.2 |
 | Polity | 53 | 1.0 | 9.0 |
-| The Review of Politics | 51 | 1.0 | 5.0 |
+| The Review of Politics | 52 | 1.0 | 5.0 |
 | Contemporary Political Theory | 51 | 3.0 | 15.0 |
 | Theory, Culture & Society | 51 | 1.0 | 13.3 |
 | Political Theology | 48 | 0.0 | 8.0 |
 | Critical Inquiry | 46 | 0.0 | 0.0 |
 | Historical Materialism | 41 | 8.0 | 15.5 |
 | Social Research | 39 | 0.0 | 5.0 |
+| Political Theory | 37 | 3.0 | 15.5 |
 | New Left Review | 37 | 1.0 | 4.0 |
-| Political Theory | 35 | 3.0 | 15.5 |
 | Continental Philosophy Review | 31 | 1.0 | 7.7 |
 | Angelaki | 30 | 1.0 | 11.0 |
 | Critical Horizons | 27 | 5.0 | 11.0 |
