@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-14T09:50:47Z</updated>
+  <updated>2026-12-15T15:55:57Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
@@ -137,6 +137,26 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Theory &amp;amp; Event&lt;/strong&gt; · Vol. 30 No. 1 231-233 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;—&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>[必读] Civil society, pluralism and socialism: Adolf Bibič's reformulation of Marxist political theory</title>
+    <id>urn:doi:10.1177/07255136261514789</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/07255136261514789"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <author><name>Marko Hočevar</name></author>
+    <category term="Thesis Eleven"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Thesis Eleven&lt;/strong&gt; · 预印(online-first) · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Marko Hočevar&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The article examines the distinctive Marxist political theory of civil society, democracy and pluralism developed by Adolf Bibič in Yugoslavia in the 1980s. Bibič formulated his theory during the so-called rise of civil society in Slovenia in the 1980s, without rejecting Marxist theory or socialist practice. Within the context of socialist self-management practice and drawing on Marx and Gramsci, he developed a unique understanding of the relationship between civil society and the state, emphasising the importance of pluralism for democratic socialism. Bibič conceptualised civil society as the cornerstone of socialist pluralism and proposed the concept of associational pluralism to strengthen the principles of both economic and political democracy. The article highlights that Bibič&amp;#x27;s conception of civil society in socialism and his understanding of associational pluralism in relation to &lt;/p&gt;&lt;p&gt;命中:Marx、Gramsci、socialism&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Empires, nation-states and post-imperial constellations: Introduction</title>
+    <id>urn:doi:10.1177/07255136261512362</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/07255136261512362"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <author><name>Maxim Khomyakov、Andrey Menshikov、Peter Wagner</name></author>
+    <category term="Thesis Eleven"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Thesis Eleven&lt;/strong&gt; · 预印(online-first) · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Maxim Khomyakov、Andrey Menshikov、Peter Wagner&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The article introduces a special section of this issue, which revisits the questions of empires and nations in political philosophy and critical theory in the light of historical and empirical sociological research. Starting with articles establishing global and comparative perspectives for the following discussions, it then proceeds with more concrete historical analysis of some phenomena of the history of Eurasia and particularly the history of Russia from the Romanov Empire to the Soviet Union to the current post-Soviet constellations.&lt;/p&gt;&lt;p&gt;命中:critical theory&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>[推荐] Does Political Theory Need Reception Theory?</title>
     <id>urn:doi:10.1177/00905917261508043</id>
     <link rel="alternate" type="text/html" href="https://doi.org/10.1177/00905917261508043"/>
@@ -267,16 +287,6 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Constellations&lt;/strong&gt; · 预印(online-first) · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Ioannis Kampourakis&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>[推荐] “The Problem of Connecting Theory with Reality in the Study of Political Economy,” by Wang Yanan. Translated with a Commentary, “Unfamiliar, Or Even Unknown”</title>
-    <id>urn:doi:10.1017/s1479244326100717</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s1479244326100717"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <published>2026-12-03T00:00:00Z</published>
-    <author><name>Cynthia Yuan Gao</name></author>
-    <category term="Modern Intellectual History"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Modern Intellectual History&lt;/strong&gt; · 1-12 · 预印(online-first) · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Cynthia Yuan Gao&lt;/em&gt;&lt;/p&gt;&lt;p&gt;In the study of political economy, we often observe the estrangement of economic theory from economic reality. Why is this so?&lt;/p&gt;&lt;p&gt;命中:political economy&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title>[必读] Modern aesthetics and democratic life: the struggle for aesthetic freedom: Jörg Schaub, Bloomsbury Academic, London, 2026, 288pp., ISBN 9781350586727</title>
     <id>urn:doi:10.1057/s41296-026-00850-8</id>
     <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00850-8"/>
@@ -295,6 +305,16 @@
     <author><name>James Fishkin、Lisa Disch、Eric Beerbohm、Alex Zakaras、Samuel Hayat、Cristina Lafont、Nadia Urbinati</name></author>
     <category term="Contemporary Political Theory"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (14.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;James Fishkin、Lisa Disch、Eric Beerbohm、Alex Zakaras、Samuel Hayat、Cristina Lafont、Nadia Urbinati&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Nadia Urbinati、Disch、Urbinati&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[必读] “The human in political economy” by Wang Yanan (128–139) Trans. By Benjamin Kindler Commentary: “Economic man, socialist economics, new human” by Benjamin Kindler (140–145)</title>
+    <id>urn:doi:10.1017/s1479244326100845</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s1479244326100845"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Benjamin Kindler</name></author>
+    <category term="Modern Intellectual History"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Modern Intellectual History&lt;/strong&gt; · Vol. 23 No. 4 1153-1170 · 必读 (9.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Benjamin Kindler&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The human can, as an object of research, be approached from any number of perspectives. 1 In actual fact, varied fields of scholarship and learning have already posed the human as an object of research and study. The human has been categorized according to a range of specific characteristics and traits across the fields of anthropology, biology, different forms of science, as well as philosophy and theology. Yet, across all these varied fields, research concerning and approaches to the figure of the human only relate to a partial aspect of the totality of human life; even while the scientific character of the discipline in question is directly proportional to the fragmentary character of human life described by said discipline. If, in the pursuit of research on the organization of human physiology, we were to amalgamate the different conceptions that the fields of politics, ethics, and e&lt;/p&gt;&lt;p&gt;命中:Benjamin、totality、political economy&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[必读] What nature for what ecopolitics? Rethinking socio-ecological relations with and beyond Cornelius Castoriadis</title>
@@ -335,6 +355,16 @@
     <author><name>Daniel Tutt、Matthew Sharpe</name></author>
     <category term="Historical Materialism"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Historical Materialism&lt;/strong&gt; · 1-44 · 预印(online-first) · 必读 (8.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Daniel Tutt、Matthew Sharpe&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This editorial introduction reconsiders Georg Lukács’ The Destruction of Reason against influential dismissals of the book as a crude Stalinist tract. We reconstruct its long intellectual genesis in Lukács’ seldom addressed and commented upon writings on fascism from the early 1930s. They clarify his concept of irrationalism through its hostility to objective knowledge, aristocratic epistemology, abandonment of dialectics, and indirect apologetics of capitalism. The essay also considers the contemporary relevance of this work, suggesting that it implies a distinct theory of the engaged intellectual and that its concepts aid in the struggle to combat fascist ideology today. The authors contest Enzo Traverso’s interpretation and defend Lukács’ work as a vital resource for understanding contemporary authoritarian nationalism and the new right.&lt;/p&gt;&lt;p&gt;命中:Lukács、ideology&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[必读] Jacques Derrida, Gillian Rose, and the question of home</title>
+    <id>urn:doi:10.1007/s11007-026-09743-4</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1007/s11007-026-09743-4"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Annabel Herzog</name></author>
+    <category term="Continental Philosophy Review"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Continental Philosophy Review&lt;/strong&gt; · Vol. 59 No. 4 759-777 · 必读 (7.7)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Annabel Herzog&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This paper examines Jacques Derrida’s and Gillian Rose’s conceptions of “home” as an ambiguous realm between belonging and estrangement, rootedness and displacement. Both resist simple accounts of home as a stable refuge or secure place of origin, yet they differ in how they respond to its incompleteness. For Derrida, home is shaped by fear of dissolution and loss—loss of belonging, collapse of the safety that makes dwelling possible. This fear gives home a “spectral” quality, visible in the aporetic structure of hospitality and in the terror of linguistic homelessness. Rose, drawing on Hegelian speculative identity, understands home as a process of mediation, formed through the ongoing work of negotiating contradictions in the present. Through readings of texts from the 1980s and 1990s, this paper argues that their different orientations toward fear and mediation yield distinct ethical &lt;/p&gt;&lt;p&gt;命中:Derrida、Hegelian、speculative&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[必读] The dialectic of neoliberalism: postfascism and the antipolitics of trump</title>
@@ -405,6 +435,16 @@
     <author><name>Joshua Graf</name></author>
     <category term="Contemporary Political Theory"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Joshua Graf&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Marx&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] “On the Form of Labor Power’s Ownership in Socialist Society,” by Ai Siqi. Translated with a Commentary, “The Future of Historical Remnants: Ai Siqi on the Private Ownership of Labor Power”</title>
+    <id>urn:doi:10.1017/s1479244326100857</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s1479244326100857"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Harlan David Chambers</name></author>
+    <category term="Modern Intellectual History"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Modern Intellectual History&lt;/strong&gt; · Vol. 23 No. 4 1090-1107 · 推荐 (6.7)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Harlan David Chambers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Studying the classics of Marxism–Leninism, researching the internal contradictions of China’s socialist economic system, and exploring general laws for the transition from socialism to communism, I have increasingly come to understand that labor power, like the means of production, is a thing borne by social relations of production. And then there is also the matter of labor power’s form of ownership, with its private ownership having a historical, provisional, and transitional character. Socialist revolution has settled the matter of ownership over the means of production, but it has maintained the private ownership of labor power. Only by combining the private self-ownership of labor power with the socialist, public ownership of the means of production can we comprise the base of the socialist mode of production. And the contradiction between these two forms of ownership constitutes th&lt;/p&gt;&lt;p&gt;命中:Marxism、Leninism、revolution、communism、socialism&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[推荐] Hayek’s Bastards: The Far Right and the Glitch in Neoliberalism’s Code SlobodianQuinnHayek’s Bastards: The Neoliberal Roots of the Populist RightLondon: Allen Lane, 2025 ISBN 978-0241774984</title>
@@ -507,6 +547,16 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Philosophy &amp;amp; Social Criticism&lt;/strong&gt; · Vol. 52 No. 10 1589-1601 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Vlad Perju&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This article reflects on the relation between the integrative and the justificatory functions of constitutions. My concern is that the pressures of responding to the dangers of social fragmentation and alienation, which inhere in a society characterized by the fact of reasonable pluralism, can end up thickening the imperative of social integration in ways that subsume or otherwise damage the task of justifying the exercise of coercive political power to free and equal persons. Frank Michelman’s work instructs us how to resist such pressure. Non-perfectionist, political liberalism is the philosophical frame of reference for my inquiry, which I pursue by reference to instances of discrimination against noncitizens. I call these concerns cosmopolitan, a label I defend since my usage diverges from the conventions of contemporary liberalism. Cosmopolitan reflection reveals tensions in the con&lt;/p&gt;&lt;p&gt;命中:alienation&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>[推荐] The Dialectical Constitution of Temporality: on Yvonne Picard</title>
+    <id>urn:doi:10.1007/s11007-026-09756-z</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1007/s11007-026-09756-z"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Ernesto Blanes-Martinez</name></author>
+    <category term="Continental Philosophy Review"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Continental Philosophy Review&lt;/strong&gt; · Vol. 59 No. 4 681-705 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Ernesto Blanes-Martinez&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:dialectical&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>[推荐] A Footnote to Nietzsche: Carlo Ginzburg on Michel Foucault, and his 1964 review of
                     &lt;i&gt;Histoire de la folie&lt;/i&gt;</title>
     <id>urn:doi:10.1177/02632764261504718</id>
@@ -528,6 +578,16 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Social Research&lt;/strong&gt; · Vol. 93 No. 4 987-1006 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Weikai Chen&lt;/em&gt;&lt;/p&gt;&lt;p&gt;: This essay reframes population shrinkage in China as a crisis of time. It argues that accelerated population aging becomes socially consequential by compressing surplus time, weakening the capacity to mobilize labor time, while expanding the time required for care and social reproduction. From a political economy perspective, demographic and education dividends are reinterpreted as historically specific modes of utilization of surplus time that depended on an expanding temporal margin. As this margin contracts, these modes lose their material basis, generating conflicts across production, care, and everyday life. China thus illustrates how population shrinkage acquires social force through time compression rather than demographic decline per se.&lt;/p&gt;&lt;p&gt;命中:social reproduction、political economy&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>[推荐] What is called thinking, what calls for thought: translation and transposition</title>
+    <id>urn:doi:10.1007/s11007-026-09748-z</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1007/s11007-026-09748-z"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Joanna Hodge</name></author>
+    <category term="Continental Philosophy Review"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Continental Philosophy Review&lt;/strong&gt; · Vol. 59 No. 4 707-720 · 推荐 (4.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Joanna Hodge&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The invitation to continue a discussion of this intriguing and disruptive book is irresistible, for its potential in exploring a multiplicity of vocalisations as responses to the challenge of the imposing and many layered writings of Martin Heidegger. The great and enduring appeal of those writings is their disruption and displacement of two commonly reaffirmed distinctions: that between emotion and reason, or affect and concept; and that between poetics and aesthetics, with more than a suggestion of connections between the two disruptions and displacements. The former distinctions are reconfigured through the relations sketched in Being and Time between Befindlichkeit , perhaps better translated as dispositionality, and Stimmung , and Verstimmung , attunement and disharmony, which alas remain obscure for Anglophone readers by the decision in the otherwise excellent and indispensable tra&lt;/p&gt;&lt;p&gt;命中:Heidegger、aesthetics&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>[推荐] Difference‐Making Under Metaphysical Indeterminacy</title>
     <id>urn:doi:10.1111/papa.70026</id>
     <link rel="alternate" type="text/html" href="https://doi.org/10.1111/papa.70026"/>
@@ -546,65 +606,5 @@
     <author><name>Nancy Folbre</name></author>
     <category term="Social Research"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Social Research&lt;/strong&gt; · Vol. 93 No. 4 757-778 · 推荐 (4.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Nancy Folbre&lt;/em&gt;&lt;/p&gt;&lt;p&gt;: Conventional economic models of decisions regarding family size raise more questions than they answer. A more holistic approach emerging from the social reproduction paradigm examines complex processes of collective negotiation over institutional arrangements that can lead to very problematic outcomes—even crises. Feminist political economy contributes to this approach by explaining the impact of collective identities and interests that continue to shape public policies.&lt;/p&gt;&lt;p&gt;命中:social reproduction、political economy&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Legitimacy and the practice of judgment</title>
-    <id>urn:doi:10.1057/s41296-026-00813-z</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00813-z"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Janosch Prinz、Manon Westphal、Ilaria Cozzaglio、Thomas Fossen、Daniel Hausknost、Felix Petersen、Veith Selk</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Janosch Prinz、Manon Westphal、Ilaria Cozzaglio、Thomas Fossen、Daniel Hausknost、Felix Petersen、Veith Selk&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Theatre, Spectatorship, Politics</title>
-    <id>urn:doi:10.1057/s41296-026-00814-y</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00814-y"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Ella Street、Boris Litvin、Emily Beausoleil、Joshua Foa Dienstag、Jason Frank</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Ella Street、Boris Litvin、Emily Beausoleil、Joshua Foa Dienstag、Jason Frank&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Empire of AI: Dreams and Nightmares in Sam Altman’s OpenAI: Karen Hao, Penguin Press, New York, 2024, 567 pp., ISBN: 9780593239950</title>
-    <id>urn:doi:10.1057/s41296-026-00815-x</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00815-x"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Shaunna Rodrigues</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Shaunna Rodrigues&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Is religion a problem for intersectional theory? Muslim women, feminism, and varieties of patriarchy</title>
-    <id>urn:doi:10.1057/s41296-026-00817-9</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00817-9"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Karolin I. M. Tuncel、Tobias Müller</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Karolin I. M. Tuncel、Tobias Müller&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Intersectional theory has been criticised for neglecting religion and for being unable to account for religion’s social complexities. This contribution interrogates this critique by disaggregating different relationships of Muslim women to secular and religious varieties of patriarchy. We argue that what demarcates the challenges of intersectional analysis are the political contestations not around religion, but around women’s pro-patriarchal agency. We do so by discussing intersectional theory’s analytical usefulness and limitations in conceptualising the experiences of Muslim women. We focus on two interrelated dimensions: Muslim women in relation to secular patriarchy, and Muslim women in relation to religious patriarchy. We show that when analysed separately, the first dimension, the subjectivities of Muslim women in secular patriarchal spaces, do not pose a challenge to intersection&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Storytelling and political theory</title>
-    <id>urn:doi:10.1057/s41296-026-00819-7</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00819-7"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Adriana Alfaro Altamirano、Carmen Dege、Bonnie Honig、Matthew Longo、David Owen</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Adriana Alfaro Altamirano、Carmen Dege、Bonnie Honig、Matthew Longo、David Owen&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Settler colonialism and political theory</title>
-    <id>urn:doi:10.1057/s41296-026-00820-0</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00820-0"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>David Myer Temin、Morgan Mowatt、Max Ajl、Phil Henderson</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;David Myer Temin、Morgan Mowatt、Max Ajl、Phil Henderson&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -1,18 +1,18 @@
 # 分数分布
 
 ```
-n = 1500   min -1.0   max 15.8
+n = 1505   min -1.0   max 15.8
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
      -0.2 | ######### 186
       0.7 | ######################################## 752
-      1.5 | ## 46
-      2.4 | ########### 218
+      1.5 | ## 48
+      2.4 | ########### 220
       3.2 | ## 41
       4.1 |  4
       4.9 | #### 77
       5.7 | # 31
-      6.6 | # 35
+      6.6 | # 36
       7.4 | # 19
       8.3 |  16
       9.1 |  9
@@ -33,7 +33,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | 期刊 | 条目 | 中位分 | 最高分 |
 |---|---|---|---|
 | Perspectives on Politics | 247 | 1.0 | 7.0 |
-| Thesis Eleven | 86 | 1.0 | 10.2 |
+| Thesis Eleven | 90 | 1.0 | 10.2 |
 | American Political Science Review | 72 | 1.0 | 4.0 |
 | Political Studies | 64 | 1.0 | 9.7 |
 | Theory & Event | 61 | 3.0 | 8.0 |
@@ -44,7 +44,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Constellations | 56 | 3.0 | 15.2 |
 | Polity | 53 | 1.0 | 9.0 |
 | The Review of Politics | 52 | 1.0 | 5.0 |
-| Contemporary Political Theory | 51 | 3.0 | 15.0 |
+| Contemporary Political Theory | 52 | 3.0 | 15.0 |
 | Theory, Culture & Society | 51 | 1.0 | 13.3 |
 | Political Theology | 48 | 0.0 | 8.0 |
 | Critical Inquiry | 46 | 0.0 | 0.0 |
