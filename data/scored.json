@@ -1,5 +1,45 @@
 [
  {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Asad Haider"
+  ],
+  "band": "must_read",
+  "doi": "10.1086/744327",
+  "first_seen": "2026-11-10",
+  "has_abstract": false,
+  "hits": 2,
+  "issn": "0032-3497",
+  "issue": "1",
+  "journal": "Polity",
+  "last_seen": "2026-12-16",
+  "page": "146-179",
+  "published": "2027-01-01",
+  "score": 9.0,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "The Absence of Work: Foucault, Marxism, and History, and Politics",
+  "url": "https://doi.org/10.1086/744327",
+  "volume": "59",
+  "why": [
+   {
+    "group": "黑格尔—马克思",
+    "kind": "keyword",
+    "points": 4.0,
+    "term": "Marxism",
+    "where": "title"
+   },
+   {
+    "group": "后海德格尔与欧陆本体论",
+    "kind": "keyword",
+    "points": 4.0,
+    "term": "Foucault",
+    "where": "title"
+   }
+  ]
+ },
+ {
   "abstract": ": This essay analyzes sport as a terrain of the Gramscian war of position by demonstrating how the mixed martial arts (MMA) ecosystem has become a vital political trench-system of the contemporary far right, most evident in the alliance of Donald Trump and his MAGA movement with the Ultimate Fighting Championship and the wider MMA world. Drawing upon Klaus Theweleit's study of the Freikorps soldiers of post-World War I Germany, I analyze the formative role of the armored male , armored against the invasion of feminine-coded threats to the collective and individual political bodies of the nation and its patriarchal defenders. In the contemporary era, the armored male is forged through what I call mixed martial arts masculinity that has become central to the gender politics of neo-fascism, a politics that includes neo-Nazi groups and Silicon Valley tech bros. Drawing upon the insights of such political theorists as Iris Marion Young and William Connolly about the disciplining role of sport on gendered body comportment and expression, this essay illustrates the impact that sports can have on political identifications, norms, and conflicts.",
   "announced": false,
   "authors": [
@@ -13,7 +53,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "6-36",
   "published": "2027-01-01",
   "score": 5.7,
@@ -53,7 +93,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "57-82",
   "published": "2027-01-01",
   "score": 5.0,
@@ -87,7 +127,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "165-187",
   "published": "2027-01-01",
   "score": 5.0,
@@ -107,6 +147,39 @@
   ]
  },
  {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Robert Sparling"
+  ],
+  "band": "recommended",
+  "doi": "10.1086/744068",
+  "first_seen": "2026-10-30",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "0032-3497",
+  "issue": "1",
+  "journal": "Polity",
+  "last_seen": "2026-12-16",
+  "page": "64-89",
+  "published": "2027-01-01",
+  "score": 5.0,
+  "stage": "in-issue",
+  "tier": "T2",
+  "title": "“As With the Stroke of an Enchanter’s Wand”: Marx on National Debt and the State",
+  "url": "https://doi.org/10.1086/744068",
+  "volume": "59",
+  "why": [
+   {
+    "group": "黑格尔—马克思",
+    "kind": "keyword",
+    "points": 4.0,
+    "term": "Marx",
+    "where": "title"
+   }
+  ]
+ },
+ {
   "abstract": ": This essay discusses the visuality of the COVID-19 pandemic. The central argument is that absence and presence have epitomized the media's representation of the virus, as shown on social media, television, and street advertisements. The boundaries between the two concepts are explored through the system of representations of the virus, serving as a guiding principle for the pandemic's changing course, simultaneously by individuals, artists, political discourses, and the media. These images capture the space where the aesthetics and politics of the virus intersected as sanitary measures were being implemented and social distancing and seclusion became mandatory. Discourses of power based on hygiene, bodies, and virus control, as well as a novel form of social life, were established, and all became part of the pandemic's visual dimension.",
   "announced": false,
   "authors": [
@@ -120,7 +193,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "188-223",
   "published": "2027-01-01",
   "score": 4.0,
@@ -151,7 +224,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-5",
   "published": "2027-01-01",
   "score": 3.0,
@@ -176,7 +249,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "37-56",
   "published": "2027-01-01",
   "score": 3.0,
@@ -201,7 +274,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "83-111",
   "published": "2027-01-01",
   "score": 3.0,
@@ -226,7 +299,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "112-135",
   "published": "2027-01-01",
   "score": 3.0,
@@ -252,7 +325,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "136-164",
   "published": "2027-01-01",
   "score": 3.0,
@@ -275,7 +348,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "238-239",
   "published": "2027-01-01",
   "score": 3.0,
@@ -298,7 +371,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "224-230",
   "published": "2027-01-01",
   "score": 3.0,
@@ -321,7 +394,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "234-237",
   "published": "2027-01-01",
   "score": 3.0,
@@ -344,7 +417,7 @@
   "issn": "1092-311X",
   "issue": "1",
   "journal": "Theory & Event",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "231-233",
   "published": "2027-01-01",
   "score": 3.0,
@@ -354,6 +427,108 @@
   "url": "https://doi.org/10.1353/tae.2027.a1010140",
   "volume": "30",
   "why": []
+ },
+ {
+  "abstract": "The history of the six-part structural plan is a history of continuities and discontinuities, of changes within a plan that has persisted since 1857. In the second part of our article we show, starting with Marx’s manuscripts of 1857/58 up to the creation of all three volumes of Capital , that the dialectical method of antithetical determination remains valid for Marx’s entire work and structures his economic theory. In these analyses we also include excerpts and manuscripts that appear in the IV section of the MEGA 2 . The changes in the structural plans can neither be explained by focussing solely on philological work nor by a discussion of Marx’s method alone. Based on the development of the text in Marx’s manuscripts, we demonstrate how the dialectical perspective of totality is realised in the thematic structure of the subject matter. In doing so, it becomes clear that the final publication under the title Capital does not represent a methodological rejection of the dialectical six-part structure of the critique of political economy.",
+  "announced": false,
+  "authors": [
+   "Ehrenfried Galander",
+   "Axel Rüdiger"
+  ],
+  "band": "must_read",
+  "doi": "10.1163/1569206x-bja10146",
+  "first_seen": "2026-12-16",
+  "has_abstract": true,
+  "hits": 6,
+  "issn": "1465-4466",
+  "issue": "",
+  "journal": "Historical Materialism",
+  "last_seen": "2026-12-16",
+  "page": "1-37",
+  "published": "2026-12-15",
+  "score": 17.0,
+  "stage": "online-first",
+  "tier": "T1",
+  "title": "Structure and Method of the Critique of Political Economy: On the Debate over Marx’s Structural Plan – Part Two",
+  "url": "https://doi.org/10.1163/1569206x-bja10146",
+  "volume": "",
+  "why": [
+   {
+    "group": "价值形式与政治经济学批判",
+    "kind": "keyword",
+    "points": 4.0,
+    "term": "critique of political economy",
+    "where": "title"
+   },
+   {
+    "group": "黑格尔—马克思",
+    "kind": "keyword",
+    "points": 3.7,
+    "term": "Marx",
+    "where": "title"
+   },
+   {
+    "group": "阿尔都塞系",
+    "kind": "keyword",
+    "points": 3.0,
+    "term": "For Marx",
+    "where": "abstract"
+   },
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "political economy",
+    "where": "title"
+   },
+   {
+    "group": "黑格尔—马克思",
+    "kind": "keyword",
+    "points": 0.65,
+    "term": "dialectical",
+    "where": "abstract"
+   },
+   {
+    "group": "黑格尔—马克思",
+    "kind": "keyword",
+    "points": 0.65,
+    "term": "totality",
+    "where": "abstract"
+   }
+  ]
+ },
+ {
+  "abstract": "This article examines Althusser’s reading of Rousseau’s Discourse on the Origin of Inequality , focusing on his recently discovered 1972 lectures. It argues that Rousseau plays a crucial role in Althusser’s attempt to rethink the relationship between history and politics beyond the theoretical assumptions of classical Althusserianism. By comparing Althusser’s successive interpretations of Rousseau, the article shows how from 1972 the latter becomes a key interlocutor in the development of a materialism of contingency and, most importantly, of a conception of politics centred on the notion of the fact to be accomplished . Particular attention is paid to the political function of the origin, which allows Althusser to conceive political action as a radical beginning without historical guarantees. The article concludes that Althusser’s engagement with Rousseau, read alongside his interpretation of Machiavelli, opens up a distinctive perspective on the relationship between historical contingency, political rupture and emancipatory transformation, and suggests the presence in Althusser’s work of a political problematic of the ‘fact to be accomplished’.",
+  "announced": false,
+  "authors": [
+   "Stefano Pippa"
+  ],
+  "band": "must_read",
+  "doi": "10.1163/1569206x-bja10148",
+  "first_seen": "2026-12-16",
+  "has_abstract": true,
+  "hits": 1,
+  "issn": "1465-4466",
+  "issue": "",
+  "journal": "Historical Materialism",
+  "last_seen": "2026-12-16",
+  "page": "1-29",
+  "published": "2026-12-15",
+  "score": 9.0,
+  "stage": "online-first",
+  "tier": "T1",
+  "title": "‘A Leap into the Void, Suspended over an Abyss’: History, Politics and the Fact to be Accomplished in Althusser’s Reading of Rousseau’s ‘Discourse on the Origin of Inequality’",
+  "url": "https://doi.org/10.1163/1569206x-bja10148",
+  "volume": "",
+  "why": [
+   {
+    "group": "阿尔都塞系",
+    "kind": "keyword",
+    "points": 6.0,
+    "term": "Althusser",
+    "where": "title"
+   }
+  ]
  },
  {
   "abstract": "The article examines the distinctive Marxist political theory of civil society, democracy and pluralism developed by Adolf Bibič in Yugoslavia in the 1980s. Bibič formulated his theory during the so-called rise of civil society in Slovenia in the 1980s, without rejecting Marxist theory or socialist practice. Within the context of socialist self-management practice and drawing on Marx and Gramsci, he developed a unique understanding of the relationship between civil society and the state, emphasising the importance of pluralism for democratic socialism. Bibič conceptualised civil society as the cornerstone of socialist pluralism and proposed the concept of associational pluralism to strengthen the principles of both economic and political democracy. The article highlights that Bibič's conception of civil society in socialism and his understanding of associational pluralism in relation to deepening and broadening the elements of economic and political democracy have made an important contribution to Marxist political theory and practice.",
@@ -369,7 +544,7 @@
   "issn": "0725-5136",
   "issue": "",
   "journal": "Thesis Eleven",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-12-15",
   "score": 7.0,
@@ -399,13 +574,6 @@
     "points": 2.0,
     "term": "socialism",
     "where": "title"
-   },
-   {
-    "group": "时新度",
-    "kind": "recency",
-    "points": 0.0,
-    "term": "0 天内",
-    "where": "date"
    }
   ]
  },
@@ -425,7 +593,7 @@
   "issn": "0725-5136",
   "issue": "",
   "journal": "Thesis Eleven",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-12-15",
   "score": 3.0,
@@ -441,13 +609,6 @@
     "points": 2.0,
     "term": "critical theory",
     "where": "abstract"
-   },
-   {
-    "group": "时新度",
-    "kind": "recency",
-    "points": 0.0,
-    "term": "0 天内",
-    "where": "date"
    }
   ]
  },
@@ -465,7 +626,7 @@
   "issn": "0725-5136",
   "issue": "",
   "journal": "Thesis Eleven",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-12-15",
   "score": 2.35,
@@ -488,13 +649,6 @@
     "points": 0.35,
     "term": "popular sovereignty",
     "where": "abstract"
-   },
-   {
-    "group": "时新度",
-    "kind": "recency",
-    "points": 0.0,
-    "term": "0 天内",
-    "where": "date"
    }
   ]
  },
@@ -512,7 +666,7 @@
   "issn": "0090-5917",
   "issue": "",
   "journal": "Political Theory",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-12-13",
   "score": 5.0,
@@ -546,7 +700,7 @@
   "issn": "0090-5917",
   "issue": "",
   "journal": "Political Theory",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-12-13",
   "score": 3.0,
@@ -571,7 +725,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-36",
   "published": "2026-12-10",
   "score": 11.1,
@@ -632,7 +786,7 @@
   "issn": "0011-3204",
   "issue": "",
   "journal": "Current Anthropology",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "000-000",
   "published": "2026-12-10",
   "score": 3.0,
@@ -666,7 +820,7 @@
   "issn": "0263-2764",
   "issue": "",
   "journal": "Theory, Culture & Society",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-12-09",
   "score": 3.0,
@@ -699,7 +853,7 @@
   "issn": "1479-2443",
   "issue": "",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-23",
   "published": "2026-12-09",
   "score": 2.35,
@@ -739,7 +893,7 @@
   "issn": "1440-9917",
   "issue": "",
   "journal": "Critical Horizons",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-12",
   "published": "2026-12-08",
   "score": 9.0,
@@ -779,7 +933,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-20",
   "published": "2026-12-04",
   "score": 9.0,
@@ -820,7 +974,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-45",
   "published": "2026-12-04",
   "score": 7.0,
@@ -853,7 +1007,7 @@
   "issn": "1479-2443",
   "issue": "",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-25",
   "published": "2026-12-04",
   "score": 6.0,
@@ -893,7 +1047,7 @@
   "issn": "1462-317X",
   "issue": "",
   "journal": "Political Theology",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-23",
   "published": "2026-12-04",
   "score": 4.0,
@@ -927,7 +1081,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-26",
   "published": "2026-12-03",
   "score": 6.0,
@@ -968,7 +1122,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-31",
   "published": "2026-12-03",
   "score": 6.0,
@@ -1008,7 +1162,7 @@
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-12-03",
   "score": 3.0,
@@ -1133,7 +1287,7 @@
   "issn": "1479-2443",
   "issue": "4",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1153-1170",
   "published": "2026-12-01",
   "score": 9.0,
@@ -1295,7 +1449,7 @@
   "issn": "1465-4466",
   "issue": "",
   "journal": "Historical Materialism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1-44",
   "published": "2026-12-01",
   "score": 8.0,
@@ -1335,7 +1489,7 @@
   "issn": "1387-2842",
   "issue": "4",
   "journal": "Continental Philosophy Review",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "759-777",
   "published": "2026-12-01",
   "score": 7.7,
@@ -1600,6 +1754,72 @@
   ]
  },
  {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Daniel Luna Jacobs"
+  ],
+  "band": "must_read",
+  "doi": "10.1111/1467-8675.70062",
+  "first_seen": "2026-09-16",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "1351-0487",
+  "issue": "4",
+  "journal": "Constellations",
+  "last_seen": "2026-12-16",
+  "page": "502-516",
+  "published": "2026-12-01",
+  "score": 7.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "A\n                    <i>Ch'ixi</i>\n                    Philosophy of History: Rivera Cusicanqui After Benjamin",
+  "url": "https://doi.org/10.1111/1467-8675.70062",
+  "volume": "33",
+  "why": [
+   {
+    "group": "卢卡奇与法兰克福学派",
+    "kind": "keyword",
+    "points": 4.0,
+    "term": "Benjamin",
+    "where": "title"
+   }
+  ]
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Preston Carter"
+  ],
+  "band": "must_read",
+  "doi": "10.1111/1467-8675.70063",
+  "first_seen": "2026-09-16",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "1351-0487",
+  "issue": "4",
+  "journal": "Constellations",
+  "last_seen": "2026-12-16",
+  "page": "480-490",
+  "published": "2026-12-01",
+  "score": 7.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "<i>Parrēsía</i>\n                    as the Basis for Non‐Sovereign Democratic Solidarity in Foucault",
+  "url": "https://doi.org/10.1111/1467-8675.70063",
+  "volume": "33",
+  "why": [
+   {
+    "group": "后海德格尔与欧陆本体论",
+    "kind": "keyword",
+    "points": 4.0,
+    "term": "Foucault",
+    "where": "title"
+   }
+  ]
+ },
+ {
   "abstract": "Studying the classics of Marxism–Leninism, researching the internal contradictions of China’s socialist economic system, and exploring general laws for the transition from socialism to communism, I have increasingly come to understand that labor power, like the means of production, is a thing borne by social relations of production. And then there is also the matter of labor power’s form of ownership, with its private ownership having a historical, provisional, and transitional character. Socialist revolution has settled the matter of ownership over the means of production, but it has maintained the private ownership of labor power. Only by combining the private self-ownership of labor power with the socialist, public ownership of the means of production can we comprise the base of the socialist mode of production. And the contradiction between these two forms of ownership constitutes the primary contradiction within the socialist mode of production. I find that the socialist principle of distribution according to labor is rooted exclusively in the private self-ownership of labor power. In addition, there is an essential relation between the private self-ownership of labor power and the commodity character of socialism. Finally, I believe that, just as the core question for socialist revolution is the change from private to public ownership of the means of production, the central question in the transition from socialism to communism is the transformation from private to common ownership of labor power. My views may include elements of bias or even fallacy, but I believe that, for our socialist country, relations of production in which privately owned labor power continues to exist will determine many aspects of people’s economic life. For this reason, I hope this article will draw more comrades to consider, study, and discuss this matter.",
   "announced": false,
   "authors": [
@@ -1613,7 +1833,7 @@
   "issn": "1479-2443",
   "issue": "4",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1090-1107",
   "published": "2026-12-01",
   "score": 6.7,
@@ -1674,7 +1894,7 @@
   "issn": "0263-2764",
   "issue": "7-8",
   "journal": "Theory, Culture & Society",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "345-356",
   "published": "2026-12-01",
   "score": 6.5,
@@ -1761,7 +1981,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1541-1556",
   "published": "2026-12-01",
   "score": 6.0,
@@ -1795,7 +2015,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1539-1540",
   "published": "2026-12-01",
   "score": 6.0,
@@ -1829,7 +2049,7 @@
   "issn": "0263-2764",
   "issue": "7-8",
   "journal": "Theory, Culture & Society",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "5-22",
   "published": "2026-12-01",
   "score": 6.0,
@@ -1948,6 +2168,72 @@
   ]
  },
  {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Julie White"
+  ],
+  "band": "recommended",
+  "doi": "10.1111/1467-8675.70074",
+  "first_seen": "2026-09-24",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "1351-0487",
+  "issue": "4",
+  "journal": "Constellations",
+  "last_seen": "2026-12-16",
+  "page": "540-542",
+  "published": "2026-12-01",
+  "score": 5.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "<i>Part‐Time for All: A care Manifesto</i>\n                    by JenniferNedelsky, and TomMalleson, New York: Oxford University Press. 2023. Hardback 384 pages. ISBN: 9780190642754 $37.99.\n                    <i>Homes in Crisis Capitalism: Gender, Work and Revolution</i>\n                    by MarnieHolborow, London: Bloomsbury Academic. 2024. Hardback 224 pages. ISBN: 9781350379961 $84.00.",
+  "url": "https://doi.org/10.1111/1467-8675.70074",
+  "volume": "33",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "revolution",
+    "where": "title"
+   }
+  ]
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Cole C. De Jager"
+  ],
+  "band": "recommended",
+  "doi": "10.1111/1467-8675.70084",
+  "first_seen": "2026-11-13",
+  "has_abstract": false,
+  "hits": 1,
+  "issn": "1351-0487",
+  "issue": "4",
+  "journal": "Constellations",
+  "last_seen": "2026-12-16",
+  "page": "543-545",
+  "published": "2026-12-01",
+  "score": 5.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "A Democratic Theory of Truth: By Linda M. G. Zerilli, Chicago: The University of Chicago Press, 2025, 272 pages, $30.00, paperback, ISBN: 9780226839042",
+  "url": "https://doi.org/10.1111/1467-8675.70084",
+  "volume": "33",
+  "why": [
+   {
+    "group": "政治理论通用",
+    "kind": "keyword",
+    "points": 2.0,
+    "term": "democratic theory",
+    "where": "title"
+   }
+  ]
+ },
+ {
   "abstract": "Citizens of democracies should live democratic lives and develop democratic habits. That is one of Mary Parker Follett’s core insights on democracy. A child of the Gilded Age, Follett experienced the erosion of communal relationships, the intensification of socio-economic inequalities, and the alienation of ordinary people from the complex political system that governed their lives. She saw democracy become remote and foreign to citizens who had little control over what happened to them. Her solution was simple: to reinject a dose of democracy into the everyday life of citizens. This paper retrieves Follett’s embodied and habitual vision of democracy for contemporary political theory. Follett claimed that citizens should participate actively in the democratic life of their society; however, she conceived of democratic participation as going beyond decision-making and deliberative activities. She thought that participation in simple forms of embodied joint actions, like recreation and collective chores, could also benefit democracy. Drawing from Follett, I argue that participation in a wide variety of embodied practices of collective action provides benefits to individuals and society by instilling democratic habits in citizens. Those habits incline those who develop them to enter and maintain relationships as free and equal peers with all sorts of people to reach common ends. When faced with collective problems, therefore, these individuals are more likely to choose democratic collective action and to do so more effectively.",
   "announced": false,
   "authors": [
@@ -1994,7 +2280,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1589-1601",
   "published": "2026-12-01",
   "score": 5.0,
@@ -2027,7 +2313,7 @@
   "issn": "1387-2842",
   "issue": "4",
   "journal": "Continental Philosophy Review",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "681-705",
   "published": "2026-12-01",
   "score": 5.0,
@@ -2061,7 +2347,7 @@
   "issn": "0263-2764",
   "issue": "7-8",
   "journal": "Theory, Culture & Society",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "125-139",
   "published": "2026-12-01",
   "score": 5.0,
@@ -2094,7 +2380,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "987-1006",
   "published": "2026-12-01",
   "score": 5.0,
@@ -2134,7 +2420,7 @@
   "issn": "1387-2842",
   "issue": "4",
   "journal": "Continental Philosophy Review",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "707-720",
   "published": "2026-12-01",
   "score": 4.0,
@@ -2207,7 +2493,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "757-778",
   "published": "2026-12-01",
   "score": 4.0,
@@ -2247,7 +2533,7 @@
   "issn": "1479-2443",
   "issue": "4",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "962-987",
   "published": "2026-12-01",
   "score": 3.5,
@@ -2294,7 +2580,7 @@
   "issn": "1479-2443",
   "issue": "4",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1074-1089",
   "published": "2026-12-01",
   "score": 3.35,
@@ -3272,7 +3558,7 @@
   "issn": "1470-8914",
   "issue": "1",
   "journal": "Contemporary Political Theory",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3281,6 +3567,106 @@
   "title": "Living through capitalism: Resisting devastation through communities of life: James Chamberlain, Edinburgh, Edinburgh University Press, 2025, 216 pp., ISBN: 9781399552745",
   "url": "https://doi.org/10.1057/s41296-026-00863-3",
   "volume": "25",
+  "why": []
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Chiara Valsangiacomo Balmelli",
+   "Christina Isabel Zuber"
+  ],
+  "band": "recommended",
+  "doi": "10.1111/1467-8675.70061",
+  "first_seen": "2026-09-16",
+  "has_abstract": false,
+  "hits": 0,
+  "issn": "1351-0487",
+  "issue": "4",
+  "journal": "Constellations",
+  "last_seen": "2026-12-16",
+  "page": "517-529",
+  "published": "2026-12-01",
+  "score": 3.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "Liquid Assemblies: An Institutional Design for Liquid Democracy",
+  "url": "https://doi.org/10.1111/1467-8675.70061",
+  "volume": "33",
+  "why": []
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Seung‐Hwan Hong"
+  ],
+  "band": "recommended",
+  "doi": "10.1111/1467-8675.70070",
+  "first_seen": "2026-09-16",
+  "has_abstract": false,
+  "hits": 0,
+  "issn": "1351-0487",
+  "issue": "4",
+  "journal": "Constellations",
+  "last_seen": "2026-12-16",
+  "page": "491-501",
+  "published": "2026-12-01",
+  "score": 3.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "The Moral Consequences of the Arendtian Space of Freedom",
+  "url": "https://doi.org/10.1111/1467-8675.70070",
+  "volume": "33",
+  "why": []
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [
+   "Nicolas Cuneen",
+   "Amaël Maskens"
+  ],
+  "band": "recommended",
+  "doi": "10.1111/1467-8675.70098",
+  "first_seen": "2026-11-25",
+  "has_abstract": false,
+  "hits": 0,
+  "issn": "1351-0487",
+  "issue": "4",
+  "journal": "Constellations",
+  "last_seen": "2026-12-16",
+  "page": "435-437",
+  "published": "2026-12-01",
+  "score": 3.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "Introduction to the Special Section: The Political Potential of Resonance",
+  "url": "https://doi.org/10.1111/1467-8675.70098",
+  "volume": "33",
+  "why": []
+ },
+ {
+  "abstract": "",
+  "announced": false,
+  "authors": [],
+  "band": "recommended",
+  "doi": "10.1111/1467-8675.70099",
+  "first_seen": "2026-12-16",
+  "has_abstract": false,
+  "hits": 0,
+  "issn": "1351-0487",
+  "issue": "4",
+  "journal": "Constellations",
+  "last_seen": "2026-12-16",
+  "page": "433-433",
+  "published": "2026-12-01",
+  "score": 3.0,
+  "stage": "in-issue",
+  "tier": "T1",
+  "title": "Issue Information",
+  "url": "https://doi.org/10.1111/1467-8675.70099",
+  "volume": "33",
   "why": []
  },
  {
@@ -3347,7 +3733,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1576-1588",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3372,7 +3758,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1602-1617",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3397,7 +3783,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1557-1575",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3422,7 +3808,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1660-1669",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3447,7 +3833,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1643-1659",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3472,7 +3858,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1631-1642",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3497,7 +3883,7 @@
   "issn": "0191-4537",
   "issue": "10",
   "journal": "Philosophy & Social Criticism",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1618-1630",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3522,7 +3908,7 @@
   "issn": "1387-2842",
   "issue": "4",
   "journal": "Continental Philosophy Review",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "641-658",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3555,7 +3941,7 @@
   "issn": "1479-2443",
   "issue": "4",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1108-1119",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3588,7 +3974,7 @@
   "issn": "1479-2443",
   "issue": "4",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1136-1152",
   "published": "2026-12-01",
   "score": 3.0,
@@ -3786,7 +4172,7 @@
   "issn": "1479-2443",
   "issue": "4",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1067-1073",
   "published": "2026-12-01",
   "score": 2.35,
@@ -3826,7 +4212,7 @@
   "issn": "1387-2842",
   "issue": "4",
   "journal": "Continental Philosophy Review",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "623-639",
   "published": "2026-12-01",
   "score": 2.0,
@@ -3892,7 +4278,7 @@
   "issn": "1479-2443",
   "issue": "4",
   "journal": "Modern Intellectual History",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1120-1135",
   "published": "2026-12-01",
   "score": 2.0,
@@ -4009,7 +4395,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "ix-xiii",
   "published": "2026-12-01",
   "score": 0.0,
@@ -4034,7 +4420,7 @@
   "issn": "1944-768X",
   "issue": "4",
   "journal": "Social Research",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "723-756",
   "published": "2026-12-01",
   "score": 0.0,
@@ -4059,7 +4445,7 @@
   "issn": "0090-5917",
   "issue": "",
   "journal": "Political Theory",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-11-30",
   "score": 5.0,
@@ -4625,32 +5011,6 @@
   "abstract": "",
   "announced": false,
   "authors": [
-   "Nicolas Cuneen",
-   "Amaël Maskens"
-  ],
-  "band": "recommended",
-  "doi": "10.1111/1467-8675.70098",
-  "first_seen": "2026-11-25",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "1351-0487",
-  "issue": "",
-  "journal": "Constellations",
-  "last_seen": "2026-12-08",
-  "page": "",
-  "published": "2026-11-23",
-  "score": 3.0,
-  "stage": "online-first",
-  "tier": "T1",
-  "title": "Introduction to the Special Section: The Political Potential of Resonance",
-  "url": "https://doi.org/10.1111/1467-8675.70098",
-  "volume": "",
-  "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
    "Georg Oswald"
   ],
   "band": "recommended",
@@ -4988,7 +5348,7 @@
   "issn": "1462-317X",
   "issue": "8",
   "journal": "Political Theology",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1229-1255",
   "published": "2026-11-17",
   "score": 0.0,
@@ -5014,7 +5374,7 @@
   "issn": "1462-317X",
   "issue": "8",
   "journal": "Political Theology",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1059-1086",
   "published": "2026-11-17",
   "score": 0.0,
@@ -5064,7 +5424,7 @@
   "issn": "1462-317X",
   "issue": "8",
   "journal": "Political Theology",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "1130-1166",
   "published": "2026-11-17",
   "score": 0.0,
@@ -5427,39 +5787,6 @@
   ]
  },
  {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Cole C. De Jager"
-  ],
-  "band": "recommended",
-  "doi": "10.1111/1467-8675.70084",
-  "first_seen": "2026-11-13",
-  "has_abstract": false,
-  "hits": 1,
-  "issn": "1351-0487",
-  "issue": "",
-  "journal": "Constellations",
-  "last_seen": "2026-11-26",
-  "page": "",
-  "published": "2026-11-11",
-  "score": 5.0,
-  "stage": "online-first",
-  "tier": "T1",
-  "title": "A Democratic Theory of Truth: By Linda M. G. Zerilli, Chicago: The University of Chicago Press, 2025, 272 pages, $30.00, paperback, ISBN: 9780226839042",
-  "url": "https://doi.org/10.1111/1467-8675.70084",
-  "volume": "",
-  "why": [
-   {
-    "group": "政治理论通用",
-    "kind": "keyword",
-    "points": 2.0,
-    "term": "democratic theory",
-    "where": "title"
-   }
-  ]
- },
- {
   "abstract": "This article asks what it would mean for a strike not merely to exercise, demand, or claim rights but to constitute a right through its own existence. Developing the concept of constituent rights in relation to the strike, I describe a mode of existence in which the collective power to act coincides with the right to act. The strike provides an especially useful site for these explorations: The withdrawal of labor complicates any straightforwardly affirmative approach, whereas the constituent relations formed through that withdrawal complicate a straightforwardly negative approach. I approach strikes through the methodological lens of the meanwhile, suspending their outcome as the criterion of their existence in order to attend to how the power to strike is continuously composed and decomposed through affective and transindividual relations. I argue, consequently, that constituent rights themselves may have a transindividual existence. If the right to strike can exist within those relations, however transiently, then the article shifts the question from whether radical politics should remain within or beyond the language of rights to a question of what counts as the existence of rights in the first place.",
   "announced": false,
   "authors": [
@@ -5483,46 +5810,6 @@
   "url": "https://doi.org/10.1111/1467-8675.70094",
   "volume": "",
   "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Asad Haider"
-  ],
-  "band": "must_read",
-  "doi": "10.1086/744327",
-  "first_seen": "2026-11-10",
-  "has_abstract": false,
-  "hits": 2,
-  "issn": "0032-3497",
-  "issue": "",
-  "journal": "Polity",
-  "last_seen": "2026-11-23",
-  "page": "000-000",
-  "published": "2026-11-09",
-  "score": 9.0,
-  "stage": "online-first",
-  "tier": "T2",
-  "title": "The Absence of Work: Foucault, Marxism, and History, and Politics",
-  "url": "https://doi.org/10.1086/744327",
-  "volume": "",
-  "why": [
-   {
-    "group": "黑格尔—马克思",
-    "kind": "keyword",
-    "points": 4.0,
-    "term": "Marxism",
-    "where": "title"
-   },
-   {
-    "group": "后海德格尔与欧陆本体论",
-    "kind": "keyword",
-    "points": 4.0,
-    "term": "Foucault",
-    "where": "title"
-   }
-  ]
  },
  {
   "abstract": "Debates over planning in mid-twentieth-century Britain saw two ideological camps form in the British scientific community: the Social Relations of Science and the Society for Freedom in Science, arguing, respectively, for and against the state planning of science. This article examines the work of the classicist and Marxist historian Benjamin Farrington, contextualizing his histories of Greek and Roman science in these debates in order to understand his mobilization of the history of science to argue for scientific planning, the dual character of his histories as both a search for theoretical insight and a mode of public–political persuasion, and the reception of Farrington’s historical thought as a “humanistic” alternative to the ostensibly scientistic Marxism of allies such as J. D. Bernal. In doing so, this article both reorients attention to the role of histories in these political debates, and theorizes such histories as a deliberate mode of political argument and legitimation.",
@@ -6409,39 +6696,6 @@
     "kind": "keyword",
     "points": 1.3,
     "term": "Habermas",
-    "where": "title"
-   }
-  ]
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Robert Sparling"
-  ],
-  "band": "recommended",
-  "doi": "10.1086/744068",
-  "first_seen": "2026-10-30",
-  "has_abstract": false,
-  "hits": 1,
-  "issn": "0032-3497",
-  "issue": "",
-  "journal": "Polity",
-  "last_seen": "2026-11-12",
-  "page": "000-000",
-  "published": "2026-10-29",
-  "score": 5.0,
-  "stage": "online-first",
-  "tier": "T2",
-  "title": "“As With the Stroke of an Enchanter’s Wand”: Marx on National Debt and the State",
-  "url": "https://doi.org/10.1086/744068",
-  "volume": "",
-  "why": [
-   {
-    "group": "黑格尔—马克思",
-    "kind": "keyword",
-    "points": 4.0,
-    "term": "Marx",
     "where": "title"
    }
   ]
@@ -8604,39 +8858,6 @@
   "url": "https://doi.org/10.1111/1467-8675.70080",
   "volume": "",
   "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Julie White"
-  ],
-  "band": "recommended",
-  "doi": "10.1111/1467-8675.70074",
-  "first_seen": "2026-09-24",
-  "has_abstract": false,
-  "hits": 1,
-  "issn": "1351-0487",
-  "issue": "",
-  "journal": "Constellations",
-  "last_seen": "2026-10-07",
-  "page": "",
-  "published": "2026-09-22",
-  "score": 5.0,
-  "stage": "online-first",
-  "tier": "T1",
-  "title": "<i>Part‐Time for All: A care Manifesto</i>\n                    by JenniferNedelsky, and TomMalleson, New York: Oxford University Press. 2023. Hardback 384 pages. ISBN: 9780190642754 $37.99.\n                    <i>Homes in Crisis Capitalism: Gender, Work and Revolution</i>\n                    by MarnieHolborow, London: Bloomsbury Academic. 2024. Hardback 224 pages. ISBN: 9781350379961 $84.00.",
-  "url": "https://doi.org/10.1111/1467-8675.70074",
-  "volume": "",
-  "why": [
-   {
-    "group": "政治理论通用",
-    "kind": "keyword",
-    "points": 2.0,
-    "term": "revolution",
-    "where": "title"
-   }
-  ]
  },
  {
   "abstract": "Scholars have read Leo Strauss’s Thoughts on Machiavelli (1958) as a theological-political treatise that offers timeless truths about politics. This article argues that it also aimed to convince American conservatives to embrace a muscular foreign policy. Strauss’s correspondence and seminar transcripts reveal that he wanted the United States to support embattled outposts of Western civilization and blamed Kant’s philosophy of history for enabling the rise of Nazism and communism. Thoughts on Machiavelli teaches American elites that politics often involves a choice among evils, strong leaders are necessary to found states, democracies are better than dictatorships at maintaining states, and propaganda can mobilize a multitude to join one’s army. The article shows that Strauss wanted to influence US policy regarding the State of Israel, Cuba, and Vietnam and deserves his reputation as the founder of neoconservatism.",
@@ -12519,7 +12740,7 @@
   "issn": "1351-0487",
   "issue": "",
   "journal": "Constellations",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-08-14",
   "score": 3.0,
@@ -13095,31 +13316,6 @@
   "tier": "T1",
   "title": "The Fatalist–Voluntarist Tension: On the Subjective Foundations of Authoritarian Nationalist Neoliberalism",
   "url": "https://doi.org/10.1111/1467-8675.70068",
-  "volume": "",
-  "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Seung‐Hwan Hong"
-  ],
-  "band": "recommended",
-  "doi": "10.1111/1467-8675.70070",
-  "first_seen": "2026-09-16",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "1351-0487",
-  "issue": "",
-  "journal": "Constellations",
-  "last_seen": "2026-09-16",
-  "page": "",
-  "published": "2026-08-05",
-  "score": 3.0,
-  "stage": "online-first",
-  "tier": "T1",
-  "title": "The Moral Consequences of the Arendtian Space of Freedom",
-  "url": "https://doi.org/10.1111/1467-8675.70070",
   "volume": "",
   "why": []
  },
@@ -14024,39 +14220,6 @@
   "abstract": "",
   "announced": false,
   "authors": [
-   "Preston Carter"
-  ],
-  "band": "must_read",
-  "doi": "10.1111/1467-8675.70063",
-  "first_seen": "2026-09-16",
-  "has_abstract": false,
-  "hits": 1,
-  "issn": "1351-0487",
-  "issue": "",
-  "journal": "Constellations",
-  "last_seen": "2026-12-10",
-  "page": "",
-  "published": "2026-07-24",
-  "score": 7.0,
-  "stage": "online-first",
-  "tier": "T1",
-  "title": "<i>Parrēsía</i>\n                    as the Basis for Non‐Sovereign Democratic Solidarity in Foucault",
-  "url": "https://doi.org/10.1111/1467-8675.70063",
-  "volume": "",
-  "why": [
-   {
-    "group": "后海德格尔与欧陆本体论",
-    "kind": "keyword",
-    "points": 4.0,
-    "term": "Foucault",
-    "where": "title"
-   }
-  ]
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
    "Giorgio Fazio"
   ],
   "band": "recommended",
@@ -14513,7 +14676,7 @@
   "issn": "1474-8851",
   "issue": "",
   "journal": "European Journal of Political Theory",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "page": "",
   "published": "2026-07-21",
   "score": 3.0,
@@ -14720,39 +14883,6 @@
   "url": "https://doi.org/10.1177/14748851261451993",
   "volume": "",
   "why": []
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Daniel Luna Jacobs"
-  ],
-  "band": "must_read",
-  "doi": "10.1111/1467-8675.70062",
-  "first_seen": "2026-09-16",
-  "has_abstract": false,
-  "hits": 1,
-  "issn": "1351-0487",
-  "issue": "",
-  "journal": "Constellations",
-  "last_seen": "2026-09-16",
-  "page": "",
-  "published": "2026-07-13",
-  "score": 7.0,
-  "stage": "online-first",
-  "tier": "T1",
-  "title": "A\n                    <i>Ch'ixi</i>\n                    Philosophy of History: Rivera Cusicanqui After Benjamin",
-  "url": "https://doi.org/10.1111/1467-8675.70062",
-  "volume": "",
-  "why": [
-   {
-    "group": "卢卡奇与法兰克福学派",
-    "kind": "keyword",
-    "points": 4.0,
-    "term": "Benjamin",
-    "where": "title"
-   }
-  ]
  },
  {
   "abstract": "",
@@ -14993,32 +15123,6 @@
     "where": "abstract"
    }
   ]
- },
- {
-  "abstract": "",
-  "announced": false,
-  "authors": [
-   "Chiara Valsangiacomo Balmelli",
-   "Christina Isabel Zuber"
-  ],
-  "band": "recommended",
-  "doi": "10.1111/1467-8675.70061",
-  "first_seen": "2026-09-16",
-  "has_abstract": false,
-  "hits": 0,
-  "issn": "1351-0487",
-  "issue": "",
-  "journal": "Constellations",
-  "last_seen": "2026-11-04",
-  "page": "",
-  "published": "2026-07-03",
-  "score": 3.0,
-  "stage": "online-first",
-  "tier": "T1",
-  "title": "Liquid Assemblies: An Institutional Design for Liquid Democracy",
-  "url": "https://doi.org/10.1111/1467-8675.70061",
-  "volume": "",
-  "why": []
  },
  {
   "abstract": "This article challenges the view that Adorno and Deleuze represent antithetical positions, arguing that both share the goal of harnessing the unconscious as a resource for critique. To reconstruct and relate their accounts, it looks beyond Freud to their readings of Kant. It shows that both thinkers appropriate psychoanalysis to actualize latent potentials within the “Copernican turn,” thereby rethinking critique. Adorno locates this potential in reason, transforming the thing-in-itself into a thinking of nonidentity. To this end, he politicizes Freud’s theory of symptom interpretation by reading suffering as an index of social pathologies. Deleuze, by contrast, focuses on sensibility, reworking Freud’s theory of the death drive to radicalize Kantian aesthetics into a productive thinking that unfolds desire. The article concludes by historicizing these accounts—Adorno in relation to fascism and the culture industry, Deleuze in relation to May ’68—and evaluates the contemporary significance of the unconscious for social criticism.",

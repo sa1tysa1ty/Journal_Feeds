@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-15T15:55:57Z</updated>
+  <updated>2026-12-16T09:43:56Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
+  <entry>
+    <title>[必读] The Absence of Work: Foucault, Marxism, and History, and Politics</title>
+    <id>urn:doi:10.1086/744327</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1086/744327"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <published>2027-01-01T00:00:00Z</published>
+    <author><name>Asad Haider</name></author>
+    <category term="Polity"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Polity&lt;/strong&gt; · Vol. 59 No. 1 146-179 · 必读 (9.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Asad Haider&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Marxism、Foucault&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>[推荐] Mixed Martial Arts Masculinity: Armored Males and Neo-Fascism at the Intersection of Sport and Politics</title>
     <id>urn:doi:10.1353/tae.2027.a1010129</id>
@@ -35,6 +45,16 @@
     <author><name>Kathleen Cavanaugh、Marlon Waddell</name></author>
     <category term="Theory &amp; Event"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Theory &amp;amp; Event&lt;/strong&gt; · Vol. 30 No. 1 165-187 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Kathleen Cavanaugh、Marlon Waddell&lt;/em&gt;&lt;/p&gt;&lt;p&gt;: This article reads anti-Critical Race Theory (CRT) and parental-rights legislation as indicative of a hegemonic struggle over the production of national futurity in US education policy. Drawing on Lee Edelman&amp;#x27;s notion of reproductive futurism, we argue that these legislative efforts interpolate the Parent as sovereign founder and guardian of a threatened symbolic order. Through the racialized defense of &amp;quot;innocence,&amp;quot; anti-CRT laws mobilize parental authority to reauthorize a new foundational mythology within an anti-statist, conspiratorial logic. Rather than mere curricular restriction, this movement constitutes a symbolic reassertion of white normativity through the remaking, and foreclosure of the nation&amp;#x27;s collective natality.&lt;/p&gt;&lt;p&gt;命中:hegemonic&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] “As With the Stroke of an Enchanter’s Wand”: Marx on National Debt and the State</title>
+    <id>urn:doi:10.1086/744068</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1086/744068"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <published>2027-01-01T00:00:00Z</published>
+    <author><name>Robert Sparling</name></author>
+    <category term="Polity"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Polity&lt;/strong&gt; · Vol. 59 No. 1 64-89 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Robert Sparling&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Marx&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[推荐] Discourses of Power and the Politics of Representation of the COVID-19 Pandemic</title>
@@ -135,6 +155,26 @@
     <author><name>—</name></author>
     <category term="Theory &amp; Event"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Theory &amp;amp; Event&lt;/strong&gt; · Vol. 30 No. 1 231-233 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;—&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[必读] Structure and Method of the Critique of Political Economy: On the Debate over Marx’s Structural Plan – Part Two</title>
+    <id>urn:doi:10.1163/1569206x-bja10146</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1163/1569206x-bja10146"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <author><name>Ehrenfried Galander、Axel Rüdiger</name></author>
+    <category term="Historical Materialism"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Historical Materialism&lt;/strong&gt; · 1-37 · 预印(online-first) · 必读 (17.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Ehrenfried Galander、Axel Rüdiger&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The history of the six-part structural plan is a history of continuities and discontinuities, of changes within a plan that has persisted since 1857. In the second part of our article we show, starting with Marx’s manuscripts of 1857/58 up to the creation of all three volumes of Capital , that the dialectical method of antithetical determination remains valid for Marx’s entire work and structures his economic theory. In these analyses we also include excerpts and manuscripts that appear in the IV section of the MEGA 2 . The changes in the structural plans can neither be explained by focussing solely on philological work nor by a discussion of Marx’s method alone. Based on the development of the text in Marx’s manuscripts, we demonstrate how the dialectical perspective of totality is realised in the thematic structure of the subject matter. In doing so, it becomes clear that the final pub&lt;/p&gt;&lt;p&gt;命中:critique of political economy、Marx、For Marx、political economy、dialectical、totality&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[必读] ‘A Leap into the Void, Suspended over an Abyss’: History, Politics and the Fact to be Accomplished in Althusser’s Reading of Rousseau’s ‘Discourse on the Origin of Inequality’</title>
+    <id>urn:doi:10.1163/1569206x-bja10148</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1163/1569206x-bja10148"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <author><name>Stefano Pippa</name></author>
+    <category term="Historical Materialism"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Historical Materialism&lt;/strong&gt; · 1-29 · 预印(online-first) · 必读 (9.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Stefano Pippa&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This article examines Althusser’s reading of Rousseau’s Discourse on the Origin of Inequality , focusing on his recently discovered 1972 lectures. It argues that Rousseau plays a crucial role in Althusser’s attempt to rethink the relationship between history and politics beyond the theoretical assumptions of classical Althusserianism. By comparing Althusser’s successive interpretations of Rousseau, the article shows how from 1972 the latter becomes a key interlocutor in the development of a materialism of contingency and, most importantly, of a conception of politics centred on the notion of the fact to be accomplished . Particular attention is paid to the political function of the origin, which allows Althusser to conceive political action as a radical beginning without historical guarantees. The article concludes that Althusser’s engagement with Rousseau, read alongside his interpretat&lt;/p&gt;&lt;p&gt;命中:Althusser&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[必读] Civil society, pluralism and socialism: Adolf Bibič's reformulation of Marxist political theory</title>
@@ -437,6 +477,29 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Joshua Graf&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Marx&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>[必读] A
+                    &lt;i&gt;Ch'ixi&lt;/i&gt;
+                    Philosophy of History: Rivera Cusicanqui After Benjamin</title>
+    <id>urn:doi:10.1111/1467-8675.70062</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1111/1467-8675.70062"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Daniel Luna Jacobs</name></author>
+    <category term="Constellations"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Constellations&lt;/strong&gt; · Vol. 33 No. 4 502-516 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Daniel Luna Jacobs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Benjamin&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[必读] &lt;i&gt;Parrēsía&lt;/i&gt;
+                    as the Basis for Non‐Sovereign Democratic Solidarity in Foucault</title>
+    <id>urn:doi:10.1111/1467-8675.70063</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1111/1467-8675.70063"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Preston Carter</name></author>
+    <category term="Constellations"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Constellations&lt;/strong&gt; · Vol. 33 No. 4 480-490 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Preston Carter&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Foucault&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>[推荐] “On the Form of Labor Power’s Ownership in Socialist Society,” by Ai Siqi. Translated with a Commentary, “The Future of Historical Remnants: Ai Siqi on the Private Ownership of Labor Power”</title>
     <id>urn:doi:10.1017/s1479244326100857</id>
     <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s1479244326100857"/>
@@ -527,84 +590,26 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Naomi Ellis&lt;/em&gt;&lt;/p&gt;&lt;p&gt;In Toward Perpetual Peace , Kant argues that war’s violence enables humanity to envision perpetual peace as both reason’s moral end and history’s presumptive telos, thereby motivating action to renounce war. This article critiques the universalist assumption underlying this argument and argues instead for a pacifism grounded in what I call ‘situated universality’. I do so through a comparative political theoretical approach. After reconstructing Kant’s account of peace, I turn to post-World War II Japan, where a Kantian defense of its pacifist constitution initially flourished, but was later challenged by a nationalistic counter-discourse. Drawing on literary critic Katō Norihiro’s concept of the ‘dialectic of the defeated’, I argue that Japanese Kantian pacifists erred in hastily identifying with ‘humanity’ without acknowledging their positionality as a defeated people; this, in turn, h&lt;/p&gt;&lt;p&gt;命中:dialectic&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>[推荐] A Habit-Building View of Democracy: Mary Parker Follett and Motor Activities</title>
-    <id>urn:doi:10.1177/00905917261487609</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/00905917261487609"/>
+    <title>[推荐] &lt;i&gt;Part‐Time for All: A care Manifesto&lt;/i&gt;
+                    by JenniferNedelsky, and TomMalleson, New York: Oxford University Press. 2023. Hardback 384 pages. ISBN: 9780190642754 $37.99.
+                    &lt;i&gt;Homes in Crisis Capitalism: Gender, Work and Revolution&lt;/i&gt;
+                    by MarnieHolborow, London: Bloomsbury Academic. 2024. Hardback 224 pages. ISBN: 9781350379961 $84.00.</title>
+    <id>urn:doi:10.1111/1467-8675.70074</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1111/1467-8675.70074"/>
     <updated>2026-12-01T00:00:00Z</updated>
     <published>2026-12-01T00:00:00Z</published>
-    <author><name>Etienne Cardin-Trudeau</name></author>
-    <category term="Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Political Theory&lt;/strong&gt; · Vol. 54 No. 6 872-895 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Etienne Cardin-Trudeau&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Citizens of democracies should live democratic lives and develop democratic habits. That is one of Mary Parker Follett’s core insights on democracy. A child of the Gilded Age, Follett experienced the erosion of communal relationships, the intensification of socio-economic inequalities, and the alienation of ordinary people from the complex political system that governed their lives. She saw democracy become remote and foreign to citizens who had little control over what happened to them. Her solution was simple: to reinject a dose of democracy into the everyday life of citizens. This paper retrieves Follett’s embodied and habitual vision of democracy for contemporary political theory. Follett claimed that citizens should participate actively in the democratic life of their society; however, she conceived of democratic participation as going beyond decision-making and deliberative activit&lt;/p&gt;&lt;p&gt;命中:alienation&lt;/p&gt;</content>
+    <author><name>Julie White</name></author>
+    <category term="Constellations"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Constellations&lt;/strong&gt; · Vol. 33 No. 4 540-542 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Julie White&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:revolution&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>[推荐] Is Political Liberalism Cosmopolitan?</title>
-    <id>urn:doi:10.1177/01914537261507959</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/01914537261507959"/>
+    <title>[推荐] A Democratic Theory of Truth: By Linda M. G. Zerilli, Chicago: The University of Chicago Press, 2025, 272 pages, $30.00, paperback, ISBN: 9780226839042</title>
+    <id>urn:doi:10.1111/1467-8675.70084</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1111/1467-8675.70084"/>
     <updated>2026-12-01T00:00:00Z</updated>
     <published>2026-12-01T00:00:00Z</published>
-    <author><name>Vlad Perju</name></author>
-    <category term="Philosophy &amp; Social Criticism"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Philosophy &amp;amp; Social Criticism&lt;/strong&gt; · Vol. 52 No. 10 1589-1601 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Vlad Perju&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This article reflects on the relation between the integrative and the justificatory functions of constitutions. My concern is that the pressures of responding to the dangers of social fragmentation and alienation, which inhere in a society characterized by the fact of reasonable pluralism, can end up thickening the imperative of social integration in ways that subsume or otherwise damage the task of justifying the exercise of coercive political power to free and equal persons. Frank Michelman’s work instructs us how to resist such pressure. Non-perfectionist, political liberalism is the philosophical frame of reference for my inquiry, which I pursue by reference to instances of discrimination against noncitizens. I call these concerns cosmopolitan, a label I defend since my usage diverges from the conventions of contemporary liberalism. Cosmopolitan reflection reveals tensions in the con&lt;/p&gt;&lt;p&gt;命中:alienation&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] The Dialectical Constitution of Temporality: on Yvonne Picard</title>
-    <id>urn:doi:10.1007/s11007-026-09756-z</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1007/s11007-026-09756-z"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Ernesto Blanes-Martinez</name></author>
-    <category term="Continental Philosophy Review"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Continental Philosophy Review&lt;/strong&gt; · Vol. 59 No. 4 681-705 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Ernesto Blanes-Martinez&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:dialectical&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] A Footnote to Nietzsche: Carlo Ginzburg on Michel Foucault, and his 1964 review of
-                    &lt;i&gt;Histoire de la folie&lt;/i&gt;</title>
-    <id>urn:doi:10.1177/02632764261504718</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/02632764261504718"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Stuart Elden、Federico Testa</name></author>
-    <category term="Theory, Culture &amp; Society"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Theory, Culture &amp;amp; Society&lt;/strong&gt; · Vol. 43 No. 7-8 125-139 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Stuart Elden、Federico Testa&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Marking both the passing of Italian historian Carlo Ginzburg (1939–2026) and the centenary of Michel Foucault’s birth (1926–84), this article presents a translation of a largely unknown 1964 review by Carlo Ginzburg of Michel Foucault’s first major book, History of Madness . It was written when Ginzburg was in his mid-20s, before his first books, and originally published in the Italian journal Studi Medievali . The review articulates the young historian’s main criticisms of Foucault’s project, which will form the basis of his later assessment of Foucault. The translation is introduced by a detailed discussion of Ginzburg’s lifelong engagement with Foucault. It particularly focuses on his critique of History of Madness as about the act of exclusion rather than those excluded.&lt;/p&gt;&lt;p&gt;命中:Foucault&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Population Shrinkage as a Crisis of Time: Surplus Time, Aging, and Social Reproduction in China</title>
-    <id>urn:doi:10.1353/sor.2026.a1009026</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1353/sor.2026.a1009026"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Weikai Chen</name></author>
-    <category term="Social Research"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Social Research&lt;/strong&gt; · Vol. 93 No. 4 987-1006 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Weikai Chen&lt;/em&gt;&lt;/p&gt;&lt;p&gt;: This essay reframes population shrinkage in China as a crisis of time. It argues that accelerated population aging becomes socially consequential by compressing surplus time, weakening the capacity to mobilize labor time, while expanding the time required for care and social reproduction. From a political economy perspective, demographic and education dividends are reinterpreted as historically specific modes of utilization of surplus time that depended on an expanding temporal margin. As this margin contracts, these modes lose their material basis, generating conflicts across production, care, and everyday life. China thus illustrates how population shrinkage acquires social force through time compression rather than demographic decline per se.&lt;/p&gt;&lt;p&gt;命中:social reproduction、political economy&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] What is called thinking, what calls for thought: translation and transposition</title>
-    <id>urn:doi:10.1007/s11007-026-09748-z</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1007/s11007-026-09748-z"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Joanna Hodge</name></author>
-    <category term="Continental Philosophy Review"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Continental Philosophy Review&lt;/strong&gt; · Vol. 59 No. 4 707-720 · 推荐 (4.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Joanna Hodge&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The invitation to continue a discussion of this intriguing and disruptive book is irresistible, for its potential in exploring a multiplicity of vocalisations as responses to the challenge of the imposing and many layered writings of Martin Heidegger. The great and enduring appeal of those writings is their disruption and displacement of two commonly reaffirmed distinctions: that between emotion and reason, or affect and concept; and that between poetics and aesthetics, with more than a suggestion of connections between the two disruptions and displacements. The former distinctions are reconfigured through the relations sketched in Being and Time between Befindlichkeit , perhaps better translated as dispositionality, and Stimmung , and Verstimmung , attunement and disharmony, which alas remain obscure for Anglophone readers by the decision in the otherwise excellent and indispensable tra&lt;/p&gt;&lt;p&gt;命中:Heidegger、aesthetics&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Difference‐Making Under Metaphysical Indeterminacy</title>
-    <id>urn:doi:10.1111/papa.70026</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1111/papa.70026"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Jessica Li</name></author>
-    <category term="Philosophy &amp; Public Affairs"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Philosophy &amp;amp; Public Affairs&lt;/strong&gt; · Vol. 54 No. 4 262-273 · 推荐 (4.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Jessica Li&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Many of the most pressing moral problems we face involve collective harms generated by large numbers of individually insignificant actions. Unlike triggering cases—where a threshold exists such that a single act could be decisive—non‐triggering cases lack any such sharp cutoff. In these cases, no individual act appears to make a difference to whether harm occurs, and it may be metaphysically indeterminate whether a given aggregate is harmful or whether a marginal contribution plays any causal role at all. I argue that standard approaches to moral responsibility, which rely on difference‐making or expected outcomes, struggle to provide action‐guiding reasons in these contexts. Drawing on the security‐dependence account of causation, I argue that agents have pro tanto moral reasons to refrain from actions that make harm more secure, even when those actions neither determine outcomes nor pr&lt;/p&gt;&lt;p&gt;命中:overdetermination&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[推荐] Patriarchal Legacies: The Political Economy of Below-Replacement Fertility</title>
-    <id>urn:doi:10.1353/sor.2026.a1009018</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1353/sor.2026.a1009018"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Nancy Folbre</name></author>
-    <category term="Social Research"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Social Research&lt;/strong&gt; · Vol. 93 No. 4 757-778 · 推荐 (4.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Nancy Folbre&lt;/em&gt;&lt;/p&gt;&lt;p&gt;: Conventional economic models of decisions regarding family size raise more questions than they answer. A more holistic approach emerging from the social reproduction paradigm examines complex processes of collective negotiation over institutional arrangements that can lead to very problematic outcomes—even crises. Feminist political economy contributes to this approach by explaining the impact of collective identities and interests that continue to shape public policies.&lt;/p&gt;&lt;p&gt;命中:social reproduction、political economy&lt;/p&gt;</content>
+    <author><name>Cole C. De Jager</name></author>
+    <category term="Constellations"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Constellations&lt;/strong&gt; · Vol. 33 No. 4 543-545 · 推荐 (5.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Cole C. De Jager&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:democratic theory&lt;/p&gt;</content>
   </entry>
 </feed>

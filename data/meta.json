@@ -1,10 +1,9 @@
 {
  "base_url": "https://sa1tysa1ty.github.io/Journal_Feeds",
- "last_run": "2026-12-15",
+ "last_run": "2026-12-16",
  "last_stats": {
   "failed_journals": [
    "Journal of Political Philosophy",
-   "Polity",
    "History of Political Thought",
    "Ethics",
    "Telos",
@@ -19,9 +18,9 @@
    "Public Culture",
    "Journal of the History of Philosophy"
   ],
-  "new": 5,
-  "promoted": 23,
-  "seen": 196
+  "new": 7,
+  "promoted": 14,
+  "seen": 206
  },
- "total_items": 1505
+ "total_items": 1512
 }
