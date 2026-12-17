@@ -1,11 +1,11 @@
 # 分数分布
 
 ```
-n = 1512   min -1.0   max 17.0
+n = 1513   min -1.0   max 17.0
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
      -0.1 | ######### 186
-      0.8 | ######################################## 756
+      0.8 | ######################################## 757
       1.7 | ## 49
       2.6 | ########### 224
       3.5 | ## 38
@@ -62,7 +62,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | History of Political Thought | 14 | 1.0 | 6.0 |
 | Critical Review of International Social and Political Philosophy | 9 | 1.0 | 1.0 |
 | Current Anthropology | 9 | 0.0 | 3.0 |
-| Representation | 4 | 1.0 | 3.0 |
+| Representation | 5 | 1.0 | 3.0 |
 | Rethinking Marxism | 3 | 1.0 | 1.0 |
 | Democratic Theory | 2 | 1.0 | 1.0 |
 | The Journal of Aesthetics and Art Criticism | 2 | 0.0 | 0.0 |
