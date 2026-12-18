@@ -1,18 +1,19 @@
 # 抓取报告
 
-运行于 2026-12-17 02:04 UTC
-窗口:from-index-date `2026-12-03` / from-pub-date `2026-06-20`
-本次新增 1,转正式期号 0,库中共 1513 条。
+运行于 2026-12-18 01:11 UTC
+窗口:from-index-date `2026-12-04` / from-pub-date `2026-06-21`
+本次新增 13,转正式期号 21,库中共 1526 条。
 
 ## 发表年份分布
 
 | 年份 | 条目 |
 |---|---|
-| 2027 | 24 |
-| 2026 | 1489 |
+| 2027 | 46 |
+| 2026 | 1480 |
 
 ## 本次无数据的刊
 
+- European Journal of Political Theory
 - Journal of Political Philosophy
 - History of Political Thought
 - Ethics
