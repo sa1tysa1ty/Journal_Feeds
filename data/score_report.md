@@ -1,13 +1,13 @@
 # 分数分布
 
 ```
-n = 1526   min -1.0   max 17.0
-percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
+n = 1532   min -1.0   max 17.0
+percentile:  p50=1.0  p75=3.0  p90=5.7  p95=8.0  p99=13.2
      -1.0 | # 26
-     -0.1 | ######### 187
-      0.8 | ######################################## 765
+     -0.1 | ######### 188
+      0.8 | ######################################## 768
       1.7 | ## 49
-      2.6 | ########### 227
+      2.6 | ########### 229
       3.5 | # 38
       4.4 | ### 69
       5.3 | ## 41
@@ -32,14 +32,14 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 
 | 期刊 | 条目 | 中位分 | 最高分 |
 |---|---|---|---|
-| Perspectives on Politics | 249 | 1.0 | 7.0 |
-| Thesis Eleven | 94 | 1.0 | 10.2 |
+| Perspectives on Politics | 250 | 1.0 | 7.0 |
+| Thesis Eleven | 96 | 1.0 | 10.2 |
 | American Political Science Review | 73 | 1.0 | 4.0 |
 | Political Studies | 64 | 1.0 | 9.7 |
+| Philosophy & Social Criticism | 61 | 5.0 | 15.8 |
 | Theory & Event | 61 | 3.0 | 8.0 |
 | Modern Intellectual History | 60 | 1.0 | 9.0 |
 | Ethics | 60 | 1.0 | 5.0 |
-| Philosophy & Social Criticism | 60 | 5.0 | 15.8 |
 | Journal of the History of Philosophy | 58 | 0.0 | 4.0 |
 | Polity | 57 | 1.0 | 9.0 |
 | Constellations | 57 | 3.0 | 15.2 |
@@ -62,8 +62,8 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | History of Political Thought | 14 | 1.0 | 6.0 |
 | Critical Review of International Social and Political Philosophy | 10 | 1.0 | 1.0 |
 | Current Anthropology | 10 | 0.0 | 3.0 |
-| Representation | 5 | 1.0 | 3.0 |
+| Representation | 6 | 1.0 | 3.0 |
 | Rethinking Marxism | 3 | 1.0 | 1.0 |
+| The Journal of Aesthetics and Art Criticism | 3 | 0.0 | 0.0 |
 | Democratic Theory | 2 | 1.0 | 1.0 |
-| The Journal of Aesthetics and Art Criticism | 2 | 0.0 | 0.0 |
 | The British Journal of Aesthetics | 1 | 0.0 | 0.0 |
