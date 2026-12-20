@@ -1,11 +1,11 @@
 {
  "counts": {
   "browse": 119,
-  "must_read": 120,
+  "must_read": 121,
   "recommended": 380,
-  "total": 619
+  "total": 620
  },
- "generated": "2026-12-19T01:01:53+00:00",
+ "generated": "2026-12-20T00:22:07+00:00",
  "items": [
   {
    "abstract": "",
@@ -605,6 +605,42 @@
      "points": 1.0,
      "term": "recognition",
      "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "Political scientists and philosophers have always been deeply interested in Marx’s 1875 Marginal Notes on the Programme of the German Workers’ Party . Marx describes post-capitalist society in significantly more detail here than anywhere else. In particular, he speaks about “the first phase of communist society.” I argue that Marx conceptualized the basic structure of this social phase on the model of the association universelle , the kind of society that Saint-Simonian socialists had endorsed in their main work, Doctrine de Saint-Simon . However, Marx never made this treatment explicit and even dismissed the work of early French socialists as unscientific. For these and other reasons, commentators have simply failed to notice the connection between Marx and the Saint-Simonians. By establishing this connection, I offer an entirely new way of reading the Marginal Notes that both clarifies Marx’s understanding of early communism and sheds light on his theory of history.",
+   "authors": [
+    "Hans-Christoph Schmidt am Busch"
+   ],
+   "band": "must_read",
+   "doi": "10.1177/00905917261505823",
+   "first_seen": "2026-12-20",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Political Theory",
+   "page": "",
+   "published": "2026-12-19",
+   "score": 9.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "The Saint-Simonian Roots of Marx’s Theory of Early Communism",
+   "url": "https://doi.org/10.1177/00905917261505823",
+   "volume": "",
+   "why": [
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Marx",
+     "where": "title"
+    },
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "communism",
+     "where": "title"
     }
    ]
   },
@@ -18712,5 +18748,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-19"
+ "last_run": "2026-12-20"
 }
