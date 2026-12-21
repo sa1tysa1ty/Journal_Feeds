@@ -1,10 +1,10 @@
 # 分数分布
 
 ```
-n = 1534   min -1.0   max 17.0
+n = 1535   min -1.0   max 17.0
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
-     -0.1 | ######### 188
+     -0.1 | ######### 189
       0.8 | ######################################## 769
       1.7 | ## 49
       2.6 | ########### 229
@@ -63,7 +63,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Critical Review of International Social and Political Philosophy | 10 | 1.0 | 1.0 |
 | Current Anthropology | 10 | 0.0 | 3.0 |
 | Representation | 6 | 1.0 | 3.0 |
+| The Journal of Aesthetics and Art Criticism | 4 | 0.0 | 0.0 |
 | Rethinking Marxism | 3 | 1.0 | 1.0 |
-| The Journal of Aesthetics and Art Criticism | 3 | 0.0 | 0.0 |
 | Democratic Theory | 2 | 1.0 | 1.0 |
 | The British Journal of Aesthetics | 1 | 0.0 | 0.0 |
