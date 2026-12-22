@@ -1,16 +1,16 @@
 # 分数分布
 
 ```
-n = 1535   min -1.0   max 17.0
+n = 1539   min -1.0   max 17.0
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
-     -0.1 | ######### 189
-      0.8 | ######################################## 769
+     -0.1 | ######### 190
+      0.8 | ######################################## 771
       1.7 | ## 49
       2.6 | ########### 229
       3.5 | # 38
       4.4 | ### 69
-      5.3 | ## 41
+      5.3 | ## 42
       6.2 | # 37
       7.1 |  6
       8.0 |  19
@@ -34,11 +34,11 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 |---|---|---|---|
 | Perspectives on Politics | 250 | 1.0 | 7.0 |
 | Thesis Eleven | 97 | 1.0 | 10.2 |
-| American Political Science Review | 73 | 1.0 | 4.0 |
+| American Political Science Review | 74 | 1.0 | 5.7 |
 | Political Studies | 64 | 1.0 | 9.7 |
+| Modern Intellectual History | 62 | 1.0 | 9.0 |
 | Philosophy & Social Criticism | 61 | 5.0 | 15.8 |
 | Theory & Event | 61 | 3.0 | 8.0 |
-| Modern Intellectual History | 60 | 1.0 | 9.0 |
 | Ethics | 60 | 1.0 | 5.0 |
 | Journal of the History of Philosophy | 58 | 0.0 | 4.0 |
 | Polity | 57 | 1.0 | 9.0 |
@@ -60,8 +60,8 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Philosophy & Public Affairs | 24 | 1.0 | 4.0 |
 | Research in Phenomenology | 17 | 2.0 | 10.5 |
 | History of Political Thought | 14 | 1.0 | 6.0 |
+| Current Anthropology | 11 | 0.0 | 3.0 |
 | Critical Review of International Social and Political Philosophy | 10 | 1.0 | 1.0 |
-| Current Anthropology | 10 | 0.0 | 3.0 |
 | Representation | 6 | 1.0 | 3.0 |
 | The Journal of Aesthetics and Art Criticism | 4 | 0.0 | 0.0 |
 | Rethinking Marxism | 3 | 1.0 | 1.0 |

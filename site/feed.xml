@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-21T00:54:16Z</updated>
+  <updated>2026-12-22T03:08:41Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
@@ -207,6 +207,16 @@
     <author><name>Michael Patrick Lynch</name></author>
     <category term="The Review of Politics"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;The Review of Politics&lt;/strong&gt; · Vol. 89 No. 1 126-128 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Michael Patrick Lynch&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:democratic theory&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Subsuming Humanity: Race and the Logic of Capital</title>
+    <id>urn:doi:10.1017/s0003055426102329</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s0003055426102329"/>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <published>2026-12-21T00:00:00Z</published>
+    <author><name>MICHAEL GORUP</name></author>
+    <category term="American Political Science Review"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;American Political Science Review&lt;/strong&gt; · 1-16 · 预印(online-first) · 推荐 (5.7)&lt;/p&gt;&lt;p&gt;&lt;em&gt;MICHAEL GORUP&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This article stages a critical intervention in the rapidly growing literature on racial capitalism. Drawing on Marxian theory, I develop a conceptual distinction between the “formal” and “real” subsumption of social difference under capital to specify how practices of racial differentiation relate to processes of capital accumulation in particular contexts. To illustrate, I turn to the case of North American slavery. In that context, the “formal” subsumption of social difference involved constructing race as a political mechanism for reproducing the social relations of plantation production. But race also operated as an economic mechanism for securing and expanding slaveholder’s investments in human property. The intergenerational heritability of racial status via hypodescent facilitated plantation capital’s self-expansion. As such, the rules that determined racial group membership bore &lt;/p&gt;&lt;p&gt;命中:Marxian、capital accumulation、racial capitalism&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[必读] The Saint-Simonian Roots of Marx’s Theory of Early Communism</title>
@@ -603,16 +613,5 @@
     <author><name>Daniel Luna Jacobs</name></author>
     <category term="Constellations"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Constellations&lt;/strong&gt; · Vol. 33 No. 4 502-516 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Daniel Luna Jacobs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Benjamin&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] &lt;i&gt;Parrēsía&lt;/i&gt;
-                    as the Basis for Non‐Sovereign Democratic Solidarity in Foucault</title>
-    <id>urn:doi:10.1111/1467-8675.70063</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1111/1467-8675.70063"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Preston Carter</name></author>
-    <category term="Constellations"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Constellations&lt;/strong&gt; · Vol. 33 No. 4 480-490 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Preston Carter&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Foucault&lt;/p&gt;</content>
   </entry>
 </feed>
