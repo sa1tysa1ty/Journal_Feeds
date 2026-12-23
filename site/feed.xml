@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-22T03:08:41Z</updated>
+  <updated>2026-12-23T02:02:44Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
+  <entry>
+    <title>[必读] The Contraction of the Possible: Algorithmic Infrastructures and the Erosion of Critical Imagination</title>
+    <id>urn:doi:10.1177/01914537261496517</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/01914537261496517"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <published>2027-01-01T00:00:00Z</published>
+    <author><name>Gil Baptista Ferreira</name></author>
+    <category term="Philosophy &amp; Social Criticism"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Philosophy &amp;amp; Social Criticism&lt;/strong&gt; · Vol. 53 No. 1 150-171 · 必读 (9.15)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Gil Baptista Ferreira&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This article argues that the contemporary crisis of the public sphere cannot be adequately understood as a crisis of communication alone. What is at stake is a contraction of the horizon of the possible: a narrowing of the conditions under which alternatives can be imagined. Drawing on the Frankfurt School tradition, it develops a concept of imagination as a critical faculty grounded in Walter Benjamin’s characterisation of it as the “awareness of the de-formations of the future,” and traces its erosion through Marcuse’s analysis of one-dimensional society. The article proposes the model of Infrastructural Conditioning of Imagination (ICI), identifying three interdependent dynamics (filtering, familiarisation and anticipation) through which algorithmic systems pre-structure the field of the thinkable. Each dynamic bears on a distinct dimension of experience: filtering concerns the struct&lt;/p&gt;&lt;p&gt;命中:Frankfurt School、subjectivity、Adorno、Marcuse、Benjamin、Walter Benjamin、public sphere&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>[必读] The Absence of Work: Foucault, Marxism, and History, and Politics</title>
     <id>urn:doi:10.1086/744327</id>
@@ -15,6 +25,16 @@
     <author><name>Asad Haider</name></author>
     <category term="Polity"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Polity&lt;/strong&gt; · Vol. 59 No. 1 146-179 · 必读 (9.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Asad Haider&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Marxism、Foucault&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Rethinking Secularization: The Religion-Secular Binary, Christianity, and the Politics of Exclusion</title>
+    <id>urn:doi:10.1177/01914537261481258</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/01914537261481258"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <published>2027-01-01T00:00:00Z</published>
+    <author><name>A. Sophie Lauwers</name></author>
+    <category term="Philosophy &amp; Social Criticism"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Philosophy &amp;amp; Social Criticism&lt;/strong&gt; · Vol. 53 No. 1 78-105 · 推荐 (5.7)&lt;/p&gt;&lt;p&gt;&lt;em&gt;A. Sophie Lauwers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Recent philosophers of secularization have given religion a more central place in their thinking about secular modernity and liberal democracy. This article argues that such theories have overlooked an important dimension of the contemporary social and political landscape, namely how the framework of separating ‘religious’ and ‘secular’ spheres can paradoxically affirm the hegemonic position of Christianity and marginalize non-Christian minorities. Drawing on the work of Gil Anidjar, the article instead develops a critical narrative of secularization which points to continuations of Christian hegemony in the ‘secular’ realm, despite and through the religion-secular binary. Bringing this to the forefront is crucial for understanding how secularism can be compatible with the rise in Christian nationalist politics in Europe and North America, as well as the marginalization of racial and rel&lt;/p&gt;&lt;p&gt;命中:hegemony、hegemonic&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[推荐] Mixed Martial Arts Masculinity: Armored Males and Neo-Fascism at the Intersection of Sport and Politics</title>
@@ -207,6 +227,26 @@
     <author><name>Michael Patrick Lynch</name></author>
     <category term="The Review of Politics"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;The Review of Politics&lt;/strong&gt; · Vol. 89 No. 1 126-128 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Michael Patrick Lynch&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:democratic theory&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Democratic Recognisability and the Ochlocratic Threshold: Value Conflict and Non-Alienated Self-Rule</title>
+    <id>urn:doi:10.1177/01914537261519046</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/01914537261519046"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <published>2026-12-22T00:00:00Z</published>
+    <author><name>Elvio G. Russi</name></author>
+    <category term="Philosophy &amp; Social Criticism"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Philosophy &amp;amp; Social Criticism&lt;/strong&gt; · 预印(online-first) · 推荐 (6.35)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Elvio G. Russi&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Democratic theory usually treats legitimacy as a matter of procedure, justification, constraint or authorisation. This article argues that those dimensions are indispensable but incomplete. Democratic legitimacy also requires recognisability: citizens must experience public norms as emerging from institutions through which their values can be translated, contested and revised. Against the classical view of ochlocracy as the degeneration of the people into a crowd, the article reconstructs the ochlocratic threshold as a structural condition in which a democratic people loses collective self-recognition. It grounds this threshold in political values understood as identity-bound obligations formed in moral and civic formation environments. The article links recognition theory, alienation and democratic legitimacy, distinguishes capture from suppression, and concludes that democratic reconst&lt;/p&gt;&lt;p&gt;命中:alienation、recognition、democratic theory&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Troubles with trauma</title>
+    <id>urn:doi:10.1177/07255136261514787</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/07255136261514787"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <published>2026-12-22T00:00:00Z</published>
+    <author><name>Zachary Riebeling</name></author>
+    <category term="Thesis Eleven"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Thesis Eleven&lt;/strong&gt; · 预印(online-first) · 推荐 (4.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Zachary Riebeling&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Catherine Liu&amp;#x27;s Traumatized: The New Politics of Public Suffering offers a critique of trauma&amp;#x27;s cultural and political hegemony. Arguing that the theorists, practitioners, and institutions of trauma have long worked to obscure class conflict and class domination, the author brings crucial attention to the political work that trauma does in shaping and limiting the possibilities of politics. Although the critique is timely, it is both too widely and too narrowly applied, offering an analysis of trauma culture that overestimates the role of the liberal professional managerial class and underestimates trauma&amp;#x27;s centrality to contemporary political subjectivity in all its forms.&lt;/p&gt;&lt;p&gt;命中:hegemony、subjectivity&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[推荐] Subsuming Humanity: Race and the Logic of Capital</title>
@@ -571,47 +611,5 @@
     <author><name>Bernardo Ferro</name></author>
     <category term="Contemporary Political Theory"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Bernardo Ferro&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Hegel&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] Fear the future: dystopia and political imagination in the twentieth century: Matthew Benjamin Cole, University of Michigan Press, Ann Arbor, 2025, xi+291pp., ISBN: 978-0-472-05774-0</title>
-    <id>urn:doi:10.1057/s41296-026-00844-6</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00844-6"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Ming Kit Wong</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Ming Kit Wong&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Benjamin&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] Constituent power in early modern political philosophy: from La Boétie to Hobbes: Filippo del Lucchese, Edinburgh University Press, 2026, 224pp., ISBN: 9781399554756</title>
-    <id>urn:doi:10.1057/s41296-026-00846-4</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00846-4"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Sarah Kizuk</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Sarah Kizuk&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:constituent power&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] Marx’s democratic idea: an alternative to the neoliberal slide towards fascism: Morgan Horowitz, Bloomsbury, New York &amp;amp; London, 2026, 273pp, ISBN: 979-8-21626636-5</title>
-    <id>urn:doi:10.1057/s41296-026-00851-7</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00851-7"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Joshua Graf</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Joshua Graf&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Marx&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] A
-                    &lt;i&gt;Ch'ixi&lt;/i&gt;
-                    Philosophy of History: Rivera Cusicanqui After Benjamin</title>
-    <id>urn:doi:10.1111/1467-8675.70062</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1111/1467-8675.70062"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Daniel Luna Jacobs</name></author>
-    <category term="Constellations"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Constellations&lt;/strong&gt; · Vol. 33 No. 4 502-516 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Daniel Luna Jacobs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Benjamin&lt;/p&gt;</content>
   </entry>
 </feed>
