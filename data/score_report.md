@@ -1,16 +1,16 @@
 # 分数分布
 
 ```
-n = 1541   min -1.0   max 17.0
-percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
+n = 1567   min -1.0   max 17.0
+percentile:  p50=1.0  p75=3.0  p90=5.7  p95=8.0  p99=13.2
      -1.0 | # 26
      -0.1 | ######### 190
-      0.8 | ######################################## 771
+      0.8 | ######################################## 795
       1.7 | ## 49
-      2.6 | ########### 229
-      3.5 | ## 39
+      2.6 | ########### 230
+      3.5 | # 39
       4.4 | ### 69
-      5.3 | ## 42
+      5.3 | ## 43
       6.2 | # 38
       7.1 |  6
       8.0 |  19
@@ -34,7 +34,8 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 |---|---|---|---|
 | Perspectives on Politics | 250 | 1.0 | 7.0 |
 | Thesis Eleven | 98 | 1.0 | 10.2 |
-| American Political Science Review | 74 | 1.0 | 5.7 |
+| American Political Science Review | 75 | 1.0 | 5.7 |
+| Critical Inquiry | 71 | 0.0 | 6.0 |
 | Political Studies | 64 | 1.0 | 9.7 |
 | Modern Intellectual History | 62 | 1.0 | 9.0 |
 | Philosophy & Social Criticism | 62 | 5.0 | 15.8 |
@@ -47,7 +48,6 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Contemporary Political Theory | 52 | 3.0 | 15.0 |
 | Theory, Culture & Society | 51 | 1.0 | 13.3 |
 | Political Theology | 48 | 0.0 | 8.0 |
-| Critical Inquiry | 46 | 0.0 | 0.0 |
 | Historical Materialism | 44 | 8.0 | 17.0 |
 | Social Research | 39 | 0.0 | 5.0 |
 | Political Theory | 38 | 3.0 | 15.5 |

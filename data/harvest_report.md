@@ -1,15 +1,15 @@
 # 抓取报告
 
-运行于 2026-12-23 02:02 UTC
-窗口:from-index-date `2026-12-09` / from-pub-date `2026-06-26`
-本次新增 2,转正式期号 2,库中共 1541 条。
+运行于 2026-12-24 02:23 UTC
+窗口:from-index-date `2026-12-10` / from-pub-date `2026-06-27`
+本次新增 26,转正式期号 0,库中共 1567 条。
 
 ## 发表年份分布
 
 | 年份 | 条目 |
 |---|---|
-| 2027 | 48 |
-| 2026 | 1493 |
+| 2027 | 73 |
+| 2026 | 1494 |
 
 ## 本次无数据的刊
 
@@ -26,7 +26,6 @@
 - Philosophy Today
 - New Left Review
 - Democratic Theory
-- Critical Inquiry
 - Public Culture
 - Social Research
 - Journal of the History of Philosophy

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-23T02:02:44Z</updated>
+  <updated>2026-12-24T02:23:17Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
@@ -25,6 +25,16 @@
     <author><name>Asad Haider</name></author>
     <category term="Polity"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Polity&lt;/strong&gt; · Vol. 59 No. 1 146-179 · 必读 (9.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Asad Haider&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Marxism、Foucault&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Global Maoism and Asian American Literature: Kingston’s Mu Lan</title>
+    <id>urn:doi:10.1086/743774</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1086/743774"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <published>2027-01-01T00:00:00Z</published>
+    <author><name>Colleen Lye</name></author>
+    <category term="Critical Inquiry"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Critical Inquiry&lt;/strong&gt; · Vol. 53 No. 2 228-252 · 推荐 (6.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Colleen Lye&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Maoism&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[推荐] Rethinking Secularization: The Religion-Secular Binary, Christianity, and the Politics of Exclusion</title>
@@ -227,6 +237,17 @@
     <author><name>Michael Patrick Lynch</name></author>
     <category term="The Review of Politics"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;The Review of Politics&lt;/strong&gt; · Vol. 89 No. 1 126-128 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Michael Patrick Lynch&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:democratic theory&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] &lt;i&gt;Critical Response I:&lt;/i&gt;
+                    The Longevity Revolution and Our          Political Future</title>
+    <id>urn:doi:10.1086/743656</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1086/743656"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <published>2027-01-01T00:00:00Z</published>
+    <author><name>Samuel Moyn</name></author>
+    <category term="Critical Inquiry"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Critical Inquiry&lt;/strong&gt; · Vol. 53 No. 2 394-399 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Samuel Moyn&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:revolution&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[推荐] Democratic Recognisability and the Ochlocratic Threshold: Value Conflict and Non-Alienated Self-Rule</title>
@@ -591,25 +612,5 @@
     <author><name>Dafydd Huw Rees</name></author>
     <category term="Contemporary Political Theory"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Dafydd Huw Rees&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Habermas&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] Governing to make us free: towards a theory of left governmentality</title>
-    <id>urn:doi:10.1057/s41296-026-00824-w</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00824-w"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Carys Hughes</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Carys Hughes&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:governmentality&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] Hegel on History, Politics and Philosophy: Gary Browning Cham: Palgrave Macmillan 2026, vi + 229 pp</title>
-    <id>urn:doi:10.1057/s41296-026-00836-6</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00836-6"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Bernardo Ferro</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (7.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Bernardo Ferro&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Hegel&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 {
  "base_url": "https://sa1tysa1ty.github.io/Journal_Feeds",
- "last_run": "2026-12-23",
+ "last_run": "2026-12-24",
  "last_stats": {
   "failed_journals": [
    "Journal of Political Philosophy",
@@ -16,14 +16,13 @@
    "Philosophy Today",
    "New Left Review",
    "Democratic Theory",
-   "Critical Inquiry",
    "Public Culture",
    "Social Research",
    "Journal of the History of Philosophy"
   ],
-  "new": 2,
-  "promoted": 2,
-  "seen": 211
+  "new": 26,
+  "promoted": 0,
+  "seen": 219
  },
- "total_items": 1541
+ "total_items": 1567
 }
