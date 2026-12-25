@@ -1,11 +1,11 @@
 {
  "counts": {
   "browse": 119,
-  "must_read": 121,
-  "recommended": 385,
-  "total": 625
+  "must_read": 125,
+  "recommended": 387,
+  "total": 631
  },
- "generated": "2026-12-24T02:23:17+00:00",
+ "generated": "2026-12-25T02:19:09+00:00",
  "items": [
   {
    "abstract": "This article argues that the contemporary crisis of the public sphere cannot be adequately understood as a crisis of communication alone. What is at stake is a contraction of the horizon of the possible: a narrowing of the conditions under which alternatives can be imagined. Drawing on the Frankfurt School tradition, it develops a concept of imagination as a critical faculty grounded in Walter Benjamin’s characterisation of it as the “awareness of the de-formations of the future,” and traces its erosion through Marcuse’s analysis of one-dimensional society. The article proposes the model of Infrastructural Conditioning of Imagination (ICI), identifying three interdependent dynamics (filtering, familiarisation and anticipation) through which algorithmic systems pre-structure the field of the thinkable. Each dynamic bears on a distinct dimension of experience: filtering concerns the structure of access, familiarisation the structure of reception, and anticipation the structure of temporality. The article argues that this conditioning operates as a suppression of non-identity in Adorno’s sense, eroding the conditions of Erfahrung under which the preponderance of the object can functio",
@@ -774,6 +774,201 @@
    ]
   },
   {
+   "abstract": "This article provides a new reconstruction and evaluation of Hegel’s envy objection to Kant’s moral philosophy in §625 of the Phenomenology of Spirit , viz. that Kantian morality is surreptitiously motivated by envy towards the happiness of others. After presenting this objection, I consider a series of possible Kantian replies, along with several related interpretive puzzles that arise from Hegel’s positive alternative to Kant.",
+   "authors": [
+    "Dylan Shaul"
+   ],
+   "band": "must_read",
+   "doi": "10.1177/01914537261518983",
+   "first_seen": "2026-12-25",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Philosophy & Social Criticism",
+   "page": "",
+   "published": "2026-12-24",
+   "score": 7.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Hegel’s Envy Objection to Kant’s Moral Philosophy",
+   "url": "https://doi.org/10.1177/01914537261518983",
+   "volume": "",
+   "why": [
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Hegel",
+     "where": "title"
+    }
+   ]
+  },
+  {
+   "abstract": "Democratic citizens cannot independently verify most of the claims on which political decisions depend. They rely on religious authorities, scientific experts, political leaders, cultural traditions, and epistemic communities. While democracy cannot eliminate this dependence, it can insist that dependence not become deference. I develop that demand as political non-absolutism : a civic disposition of non-deference that refuses to treat any purported authority—religious, secular, traditional, technocratic, populist—as entitled to exemption from critical scrutiny and democratic accountability. A structural analogy to what might be called “political atheism” illuminates the concept: just as atheism refuses to treat divine authority as self-authenticating merely because it is claimed as divine, political non-absolutism refuses to treat political authority as self-authenticating merely because it is claimed as authoritative. To be sure, the normative object here is not religion, theism, or nonbelief. The object is unaccountable authority. I identify four democratic dispositions constitutive of political non-absolutism: critical autonomy, epistemic humility, justificatory demandingness, ",
+   "authors": [
+    "Benjamin Gregg"
+   ],
+   "band": "recommended",
+   "doi": "10.1177/01914537261519119",
+   "first_seen": "2026-12-25",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Philosophy & Social Criticism",
+   "page": "",
+   "published": "2026-12-24",
+   "score": 4.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Political Non-Absolutism and Democratic Citizenship",
+   "url": "https://doi.org/10.1177/01914537261519119",
+   "volume": "",
+   "why": [
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 1.0,
+     "term": "populism",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "Contrary to the interpretation that Capital lacks an international spatial dimension because Marx never completed his project, we argue for conceptual consistency between the original plan and Capital . Marx’s materialist dialectical method involves an original conceptual foundation of global capitalist space, emerging through the progressive differentiation of the world market from an abstract and smooth space of global labour exploitation to a concrete and striated space of capitalist value appropriation. The result is that, because of the structural logic of the law of value, the world economy is a global hierarchical space of competition between individual, sectoral and national capitals and territorial states. Imperialism, conflicts, uneven development and unequal exchange are general features of the capitalist mode of production, already contained in embryo in the commodity value form of the product of social labour.",
+   "authors": [
+    "Andrea Ricci",
+    "Giuseppe Quattromini"
+   ],
+   "band": "must_read",
+   "doi": "10.1163/1569206x-bja10108",
+   "first_seen": "2026-12-25",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-34",
+   "published": "2026-12-23",
+   "score": 14.7,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "The Global Capitalist Space in Marx’s Critique of Political Economy from the Original Plan to Capital",
+   "url": "https://doi.org/10.1163/1569206x-bja10108",
+   "volume": "",
+   "why": [
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Marx",
+     "where": "title"
+    },
+    {
+     "group": "价值形式与政治经济学批判",
+     "kind": "keyword",
+     "points": 3.7,
+     "term": "critique of political economy",
+     "where": "title"
+    },
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "political economy",
+     "where": "title"
+    },
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 0.7,
+     "term": "dialectical",
+     "where": "abstract"
+    },
+    {
+     "group": "价值形式与政治经济学批判",
+     "kind": "keyword",
+     "points": 0.65,
+     "term": "capitalist mode of production",
+     "where": "abstract"
+    },
+    {
+     "group": "价值形式与政治经济学批判",
+     "kind": "keyword",
+     "points": 0.65,
+     "term": "value form",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "Considering both recent contributions on Lenin’s political thought and new insights from the social history of labour in the Late Tsarist Period, the present article highlights the influence his project – one of hegemonic leadership of the proletariat in the struggle against tsarism – had on the agitation activity of Bolshevik circles in the factory environment during the first years of the twentieth century. The methods of struggle forged by the workers in their spontaneous movement were conceived as the platform from which Social-Democratic consciousness was to wrest the various strata of the proletariat and the lower ranks of the enterprise administration from autocratic rule. In this sense, it is intended to illustrate certain determinant features of the experience on which the class consciousness of the industrial workers was formed, as well as of the vision that, on this basis, Lenin projected regarding the triumph of socialism in Russia.",
+   "authors": [
+    "Martín Alejandro Duer"
+   ],
+   "band": "must_read",
+   "doi": "10.1163/1569206x-bja10106",
+   "first_seen": "2026-12-25",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-32",
+   "published": "2026-12-23",
+   "score": 8.7,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Spontaneity, Social-Democratic Consciousness and Hegemony: Lenin, Early Bolshevik Politics and Workers’ Experience in Late Autocratic Russia",
+   "url": "https://doi.org/10.1163/1569206x-bja10106",
+   "volume": "",
+   "why": [
+    {
+     "group": "葛兰西与霸权",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "hegemony",
+     "where": "title"
+    },
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 1.0,
+     "term": "socialism",
+     "where": "abstract"
+    },
+    {
+     "group": "葛兰西与霸权",
+     "kind": "keyword",
+     "points": 0.7,
+     "term": "hegemonic",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "Marx has been closely associated with theorising about capitalism’s inherent tendency toward crisis, yet no coherent theory of crisis can be simply extracted from his writings. This has resulted in a conflicting array of theories of crisis; all presented under the same ‘Marxist label’ and each based on a different aspect of Marx’s thought. Frustrated with the one-dimensionality of such theories, the Japanese Marxist Samezō Kuruma set out in the 1920s to develop a more comprehensive and systematic theory of crisis. This paper presents Kuruma’s fundamental conception of crisis, his method for approaching Capital from the perspective of crisis, and the results of his investigation. It goes on to contrast Kuruma’s theory of crisis with that of Kōzō Uno.",
+   "authors": [
+    "Michael Schauerte"
+   ],
+   "band": "must_read",
+   "doi": "10.1163/1569206x-bja10109",
+   "first_seen": "2026-12-25",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Historical Materialism",
+   "page": "1-33",
+   "published": "2026-12-23",
+   "score": 7.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Samezō Kuruma’s Contribution to Completing Marx’s Theory of Crisis",
+   "url": "https://doi.org/10.1163/1569206x-bja10109",
+   "volume": "",
+   "why": [
+    {
+     "group": "黑格尔—马克思",
+     "kind": "keyword",
+     "points": 4.0,
+     "term": "Marx",
+     "where": "title"
+    }
+   ]
+  },
+  {
    "abstract": "Democratic theory usually treats legitimacy as a matter of procedure, justification, constraint or authorisation. This article argues that those dimensions are indispensable but incomplete. Democratic legitimacy also requires recognisability: citizens must experience public norms as emerging from institutions through which their values can be translated, contested and revised. Against the classical view of ochlocracy as the degeneration of the people into a crowd, the article reconstructs the ochlocratic threshold as a structural condition in which a democratic people loses collective self-recognition. It grounds this threshold in political values understood as identity-bound obligations formed in moral and civic formation environments. The article links recognition theory, alienation and democratic legitimacy, distinguishes capture from suppression, and concludes that democratic reconstruction should aim not at moral unity but at institutions capable of sustaining non-alienated self-rule under durable pluralism.",
    "authors": [
     "Elvio G. Russi"
@@ -851,6 +1046,25 @@
      "where": "abstract"
     }
    ]
+  },
+  {
+   "abstract": "",
+   "authors": [],
+   "band": "recommended",
+   "doi": "10.1163/1569206x-12340021",
+   "first_seen": "2026-12-25",
+   "has_abstract": false,
+   "issue": "2",
+   "journal": "Historical Materialism",
+   "page": "381-384",
+   "published": "2026-12-22",
+   "score": 3.0,
+   "stage": "in-issue",
+   "tier": "T1",
+   "title": "Notes on Contributors",
+   "url": "https://doi.org/10.1163/1569206x-12340021",
+   "volume": "34",
+   "why": []
   },
   {
    "abstract": "This article stages a critical intervention in the rapidly growing literature on racial capitalism. Drawing on Marxian theory, I develop a conceptual distinction between the “formal” and “real” subsumption of social difference under capital to specify how practices of racial differentiation relate to processes of capital accumulation in particular contexts. To illustrate, I turn to the case of North American slavery. In that context, the “formal” subsumption of social difference involved constructing race as a political mechanism for reproducing the social relations of plantation production. But race also operated as an economic mechanism for securing and expanding slaveholder’s investments in human property. The intergenerational heritability of racial status via hypodescent facilitated plantation capital’s self-expansion. As such, the rules that determined racial group membership bore a distinctly capitalist economic logic. This is the “real” subsumption of social difference: a form of racism that is not just for capital but of it.",
@@ -1055,16 +1269,16 @@
    "doi": "10.1163/1569206x-bja10146",
    "first_seen": "2026-12-16",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-37",
+   "page": "312-348",
    "published": "2026-12-15",
    "score": 17.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
    "title": "Structure and Method of the Critique of Political Economy: On the Debate over Marx’s Structural Plan – Part Two",
    "url": "https://doi.org/10.1163/1569206x-bja10146",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "价值形式与政治经济学批判",
@@ -1119,16 +1333,16 @@
    "doi": "10.1163/1569206x-bja10148",
    "first_seen": "2026-12-16",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-29",
+   "page": "283-311",
    "published": "2026-12-15",
    "score": 9.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
    "title": "‘A Leap into the Void, Suspended over an Abyss’: History, Politics and the Fact to be Accomplished in Althusser’s Reading of Rousseau’s ‘Discourse on the Origin of Inequality’",
    "url": "https://doi.org/10.1163/1569206x-bja10148",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "阿尔都塞系",
@@ -1309,16 +1523,16 @@
    "doi": "10.1163/1569206x-bja10143",
    "first_seen": "2026-12-11",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-36",
+   "page": "152-187",
    "published": "2026-12-10",
    "score": 11.1,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
    "title": "Lukács’s Destruction of Reason between History, Politics and Philosophy",
    "url": "https://doi.org/10.1163/1569206x-bja10143",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "卢卡奇与法兰克福学派",
@@ -1366,16 +1580,16 @@
    "doi": "10.1163/1569206x-bja10139",
    "first_seen": "2026-12-18",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-37",
+   "page": "3-39",
    "published": "2026-12-10",
    "score": 3.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
-   "title": "Vectors for Workers: Models of Automation and Autonomy in the Long AI Century: Deutscher Memorial Prize Lecture, XXII Historical Materialism Conference, 7 November 2025, SOAS University of London",
+   "title": "Vectors for Workers: Models of Automation and Autonomy in the Long AI Century: XXII Historical Materialism Conference, 7 November 2025, SOAS University of London",
    "url": "https://doi.org/10.1163/1569206x-bja10139",
-   "volume": "",
+   "volume": "34",
    "why": []
   },
   {
@@ -1518,16 +1732,16 @@
    "doi": "10.1163/1569206x-bja10144",
    "first_seen": "2026-12-07",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-20",
+   "page": "132-151",
    "published": "2026-12-04",
    "score": 9.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
    "title": "From Physiological Psychology to Global Scepticism: In Defence of Lukács’s Nietzsche",
    "url": "https://doi.org/10.1163/1569206x-bja10144",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "卢卡奇与法兰克福学派",
@@ -1555,16 +1769,16 @@
    "doi": "10.1163/1569206x-bja10147",
    "first_seen": "2026-12-07",
    "has_abstract": false,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-45",
+   "page": "238-282",
    "published": "2026-12-04",
    "score": 7.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
    "title": "Georg Lukács – Presentation Delivered at the Hungarian Institute of Paris 8 June 1955",
    "url": "https://doi.org/10.1163/1569206x-bja10147",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "卢卡奇与法兰克福学派",
@@ -1687,16 +1901,16 @@
    "doi": "10.1163/1569206x-bja10138",
    "first_seen": "2026-12-07",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-31",
+   "page": "349-379",
    "published": "2026-12-03",
    "score": 6.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
    "title": "Workers From Elsewhere: Migration and Agrarian Proletarianisation in Palestine/Israel",
    "url": "https://doi.org/10.1163/1569206x-bja10138",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "葛兰西与霸权",
@@ -1973,7 +2187,7 @@
    ]
   },
   {
-   "abstract": "This editorial introduction reconsiders Georg Lukács’ The Destruction of Reason against influential dismissals of the book as a crude Stalinist tract. We reconstruct its long intellectual genesis in Lukács’ seldom addressed and commented upon writings on fascism from the early 1930s. They clarify his concept of irrationalism through its hostility to objective knowledge, aristocratic epistemology, abandonment of dialectics, and indirect apologetics of capitalism. The essay also considers the contemporary relevance of this work, suggesting that it implies a distinct theory of the engaged intellectual and that its concepts aid in the struggle to combat fascist ideology today. The authors contest Enzo Traverso’s interpretation and defend Lukács’ work as a vital resource for understanding contemporary authoritarian nationalism and the new right.",
+   "abstract": "This editorial introduction reconsiders Georg Lukács’s The Destruction of Reason against influential dismissals of the book as a crude Stalinist tract. We reconstruct its long intellectual genesis in Lukács’s seldom addressed and commented upon writings on fascism from the early 1930s. They clarify his concept of irrationalism through its hostility to objective knowledge, aristocratic epistemology, abandonment of dialectics, and indirect apologetics of capitalism. The essay also considers the contemporary relevance of this work, suggesting that it implies a distinct theory of the engaged intellectual and that its concepts aid in the struggle to combat fascist ideology today. The authors contest Enzo Traverso’s interpretation and defend Lukács’s work as a vital resource for understanding contemporary authoritarian nationalism and the new right.",
    "authors": [
     "Daniel Tutt",
     "Matthew Sharpe"
@@ -1982,16 +2196,16 @@
    "doi": "10.1163/1569206x-bja10142",
    "first_seen": "2026-12-02",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-44",
+   "page": "41-84",
    "published": "2026-12-01",
    "score": 8.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
-   "title": "Editorial Introduction: Reconsidering Lukács’ Destruction of Reason Today",
+   "title": "Editorial Introduction: Reconsidering Lukács’s Destruction of Reason Today",
    "url": "https://doi.org/10.1163/1569206x-bja10142",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "卢卡奇与法兰克福学派",
@@ -4800,16 +5014,16 @@
    "doi": "10.1163/1569206x-bja10128",
    "first_seen": "2026-11-28",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-24",
+   "page": "85-108",
    "published": "2026-11-26",
    "score": 13.05,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
-   "title": "Georg the Moderate: Reflections on the Ignominious Reputation of Lukács’ The Destruction of Reason",
+   "title": "Georg the Moderate: Reflections on the Ignominious Reputation of Lukács’s The Destruction of Reason",
    "url": "https://doi.org/10.1163/1569206x-bja10128",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "卢卡奇与法兰克福学派",
@@ -4864,16 +5078,16 @@
    "doi": "10.1163/1569206x-bja10133",
    "first_seen": "2026-11-28",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-23",
+   "page": "109-131",
    "published": "2026-11-26",
    "score": 12.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
    "title": "Reification and the Spectre of Irrationalism: Lukács’s Reception of Simmel",
    "url": "https://doi.org/10.1163/1569206x-bja10133",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "黑格尔—马克思",
@@ -5163,16 +5377,16 @@
    "doi": "10.1163/1569206x-bja10145",
    "first_seen": "2026-11-21",
    "has_abstract": true,
-   "issue": "",
+   "issue": "2",
    "journal": "Historical Materialism",
-   "page": "1-33",
+   "page": "188-220",
    "published": "2026-11-19",
    "score": 12.0,
-   "stage": "online-first",
+   "stage": "in-issue",
    "tier": "T1",
    "title": "The Young Hegel: Lukács Contra Stalinism",
    "url": "https://doi.org/10.1163/1569206x-bja10145",
-   "volume": "",
+   "volume": "34",
    "why": [
     {
      "group": "卢卡奇与法兰克福学派",
@@ -18928,5 +19142,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-24"
+ "last_run": "2026-12-25"
 }

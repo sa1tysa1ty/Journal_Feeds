@@ -1,26 +1,26 @@
 # 分数分布
 
 ```
-n = 1567   min -1.0   max 17.0
-percentile:  p50=1.0  p75=3.0  p90=5.7  p95=8.0  p99=13.2
+n = 1573   min -1.0   max 17.0
+percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.3
      -1.0 | # 26
      -0.1 | ######### 190
       0.8 | ######################################## 795
       1.7 | ## 49
-      2.6 | ########### 230
-      3.5 | # 39
+      2.6 | ########### 231
+      3.5 | ## 40
       4.4 | ### 69
       5.3 | ## 43
-      6.2 | # 38
+      6.2 | ## 40
       7.1 |  6
-      8.0 |  19
+      8.0 | # 20
       8.9 | # 22
       9.8 |  6
      10.7 |  7
      11.6 |  7
      12.5 |  7
      13.4 |  4
-     14.3 |  4
+     14.3 |  5
      15.2 |  5
      16.1 |  1
 ```
@@ -37,8 +37,8 @@ percentile:  p50=1.0  p75=3.0  p90=5.7  p95=8.0  p99=13.2
 | American Political Science Review | 75 | 1.0 | 5.7 |
 | Critical Inquiry | 71 | 0.0 | 6.0 |
 | Political Studies | 64 | 1.0 | 9.7 |
+| Philosophy & Social Criticism | 64 | 5.0 | 15.8 |
 | Modern Intellectual History | 62 | 1.0 | 9.0 |
-| Philosophy & Social Criticism | 62 | 5.0 | 15.8 |
 | Theory & Event | 61 | 3.0 | 8.0 |
 | Ethics | 60 | 1.0 | 5.0 |
 | Journal of the History of Philosophy | 58 | 0.0 | 4.0 |
@@ -48,7 +48,7 @@ percentile:  p50=1.0  p75=3.0  p90=5.7  p95=8.0  p99=13.2
 | Contemporary Political Theory | 52 | 3.0 | 15.0 |
 | Theory, Culture & Society | 51 | 1.0 | 13.3 |
 | Political Theology | 48 | 0.0 | 8.0 |
-| Historical Materialism | 44 | 8.0 | 17.0 |
+| Historical Materialism | 48 | 8.0 | 17.0 |
 | Social Research | 39 | 0.0 | 5.0 |
 | Political Theory | 38 | 3.0 | 15.5 |
 | New Left Review | 37 | 1.0 | 4.0 |
