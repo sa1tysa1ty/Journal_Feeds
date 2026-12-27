@@ -2,10 +2,10 @@
  "counts": {
   "browse": 119,
   "must_read": 125,
-  "recommended": 387,
-  "total": 631
+  "recommended": 388,
+  "total": 632
  },
- "generated": "2026-12-26T02:06:29+00:00",
+ "generated": "2026-12-27T01:16:12+00:00",
  "items": [
   {
    "abstract": "This article argues that the contemporary crisis of the public sphere cannot be adequately understood as a crisis of communication alone. What is at stake is a contraction of the horizon of the possible: a narrowing of the conditions under which alternatives can be imagined. Drawing on the Frankfurt School tradition, it develops a concept of imagination as a critical faculty grounded in Walter Benjamin’s characterisation of it as the “awareness of the de-formations of the future,” and traces its erosion through Marcuse’s analysis of one-dimensional society. The article proposes the model of Infrastructural Conditioning of Imagination (ICI), identifying three interdependent dynamics (filtering, familiarisation and anticipation) through which algorithmic systems pre-structure the field of the thinkable. Each dynamic bears on a distinct dimension of experience: filtering concerns the structure of access, familiarisation the structure of reception, and anticipation the structure of temporality. The article argues that this conditioning operates as a suppression of non-identity in Adorno’s sense, eroding the conditions of Erfahrung under which the preponderance of the object can functio",
@@ -770,6 +770,56 @@
      "points": 1.0,
      "term": "recognition",
      "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "As applied to the field of Islamic studies, the Rawlsian idea of “conjecture” is a type of argument about overlapping consensus between Islam and liberalism, which is made by an outsider, a non-believer who is rather sympathetic to Islam. From a purely Rawlsian perspective, even an Edward Saidian “Orientalist” such as Bernard Lewis, H.A.R. Gibb, and Gustave E. von Grunebaum, can contribute to “conjecture” if he/she remains committed to the condition of “plausibility.” However, my hypothesis is that by reducing literature produced by Orientalists to a matter of power domination of the West over Muslims, post-Orientalist, post-structuralist methodology of Said may unintentionally hinder the participation of Orientalists, dissident Muslims, or ex-Muslims either in engaging in a Rawlsian “conjecture” (if they wish to do so), or more generally may discourage them from any fair critique of Muslim civilization. To test this claim, I focus on the example of the Islamic exceptionalism thesis, a doctrine adopted by Orientalists such as Lewis and some Muslim scholars based on their textual reading of Islam, but seriously rejected by Said. I propose that while Islamic exceptionalism is by no m",
+   "authors": [
+    "Meysam Badamchi"
+   ],
+   "band": "recommended",
+   "doi": "10.1177/01914537261518724",
+   "first_seen": "2026-12-27",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Philosophy & Social Criticism",
+   "page": "",
+   "published": "2026-12-26",
+   "score": 3.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "Post-Orientalism and the Rawlsian Idea of “Conjecture”: A Critical Reflection on Edward Saidian, Bernard Lewisian Debate on Islam and Liberalism",
+   "url": "https://doi.org/10.1177/01914537261518724",
+   "volume": "",
+   "why": []
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "John Gibson"
+   ],
+   "band": "browse",
+   "doi": "10.1093/jaac/kpag053",
+   "first_seen": "2026-12-27",
+   "has_abstract": false,
+   "issue": "",
+   "journal": "The Journal of Aesthetics and Art Criticism",
+   "page": "",
+   "published": "2026-12-26",
+   "score": 2.0,
+   "stage": "online-first",
+   "tier": "T3",
+   "title": "Aesthetics after Modernism, Diarmuid Costello",
+   "url": "https://doi.org/10.1093/jaac/kpag053",
+   "volume": "",
+   "why": [
+    {
+     "group": "政治理论通用",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "aesthetics",
+     "where": "title"
     }
    ]
   },
@@ -4763,27 +4813,6 @@
    "tier": "T3",
    "title": "Editor's Introduction",
    "url": "https://doi.org/10.1353/sor.2026.a1009016",
-   "volume": "93",
-   "why": []
-  },
-  {
-   "abstract": ": Fertility in the United States declined over the last 65 years and has remained below replacement level since 1972. Simultaneous changes in education, social behavior, health, longevity, household structure, economic inequality, and treatment of the environment show that the decline in American fertility is part of a larger pattern of atomization: a declining sense that all Americans have a stake in other Americans' well-being and prosperity. The declines in fertility interact with declines in many other forms of people's engagement with one another. This wider perspective suggests that it will be challenging to raise or lower future fertility in the US.",
-   "authors": [
-    "Joel E. Cohen"
-   ],
-   "band": "browse",
-   "doi": "10.1353/sor.2026.a1009017",
-   "first_seen": "2026-12-05",
-   "has_abstract": true,
-   "issue": "4",
-   "journal": "Social Research",
-   "page": "723-756",
-   "published": "2026-12-01",
-   "score": 0.0,
-   "stage": "in-issue",
-   "tier": "T3",
-   "title": "America Atomizing, 1960–2025",
-   "url": "https://doi.org/10.1353/sor.2026.a1009017",
    "volume": "93",
    "why": []
   },
@@ -11762,27 +11791,6 @@
    "why": []
   },
   {
-   "abstract": "",
-   "authors": [
-    "Venna Abhilash"
-   ],
-   "band": "browse",
-   "doi": "10.1080/1462317x.2026.2669710",
-   "first_seen": "2026-09-16",
-   "has_abstract": false,
-   "issue": "6",
-   "journal": "Political Theology",
-   "page": "823-840",
-   "published": "2026-08-18",
-   "score": 0.0,
-   "stage": "in-issue",
-   "tier": "T3",
-   "title": "“Gospel or Social Action”: Ambedkar’s Yeola Declaration and Formulations of Dalit Theology in Modern Deccan, 1935–1970",
-   "url": "https://doi.org/10.1080/1462317x.2026.2669710",
-   "volume": "27",
-   "why": []
-  },
-  {
    "abstract": "This article argues that the case of an idiosyncratic digital movement in Paris—#saccageparis—has much to contribute to recent debates around social media’s democratic potential. #saccageparis leaders paint themselves as contemporary tribunes of the plebs, a permanent counter-power representing the “small people” of Paris against the municipality. Based on ethnographic fieldwork, I examine in this article such claim. On the one hand, Twitter’s affordances enabled ordinary citizens to gain some of the attributes of a popular tribunate standing up to power while, on the other hand, the movement only gained this foothold because it was not itself popular. #saccageparis’s composition therefore contradicts its tactics, and the movement is best described as “bourgeois populism.” This case shows us how social media’s populist affordances can be exploited by elites and, as a result, offers precious insights for those interested in rescuing social media’s radical-democratic possibilities from elite capture.",
    "authors": [
     "Antoine Sander"
@@ -12840,6 +12848,27 @@
      "where": "title/abstract"
     }
    ]
+  },
+  {
+   "abstract": "",
+   "authors": [
+    "Beth Michelle Semel"
+   ],
+   "band": "browse",
+   "doi": "10.1086/741742",
+   "first_seen": "2026-12-27",
+   "has_abstract": false,
+   "issue": "4",
+   "journal": "Current Anthropology",
+   "page": "624-644",
+   "published": "2026-08-01",
+   "score": 0.0,
+   "stage": "in-issue",
+   "tier": "T3",
+   "title": "The Talking Lure: Raciolinguistic Ideologies of Reception and the Listening Subjects of American Vocal Biomarker AI",
+   "url": "https://doi.org/10.1086/741742",
+   "volume": "67",
+   "why": []
   },
   {
    "abstract": "While abolition and revolution might appear complementary, it is not always easy to see how they can relate with each other as part of a coherent conception of emancipatory struggle, nor how such complementarity might inform political strategy. In response to this problem, the objective of this paper is to contribute to a critical reappraisal of the revolutionary heritage of abolitionist thought by drawing attention to what Joy James called ‘the revolutionary era’ of abolitionist politics of the late 1960s and early 1970s USA, focusing on the organisational politics of George Jackson who I consider to be one of the period’s most original thinkers. The claim I would like the reader to consider is that the type of vanguardism once presented by revolutionary abolitionists like George Jackson can help us to re-evaluate the political and ideological basis upon which a greater socialisation of struggles can be built today in view of the constitution of potential counter-hegemonic blocks capable of contesting the demands that capital makes on the planet and our lives. To put it in broader terms, the paper hopes to contribute to a widening of the conversation on how the question of aboliti",
@@ -19142,5 +19171,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-26"
+ "last_run": "2026-12-27"
 }

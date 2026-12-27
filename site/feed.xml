@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-26T02:06:29Z</updated>
+  <updated>2026-12-27T01:16:12Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
@@ -248,6 +248,16 @@
     <author><name>Samuel Moyn</name></author>
     <category term="Critical Inquiry"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Critical Inquiry&lt;/strong&gt; · Vol. 53 No. 2 394-399 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Samuel Moyn&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:revolution&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Post-Orientalism and the Rawlsian Idea of “Conjecture”: A Critical Reflection on Edward Saidian, Bernard Lewisian Debate on Islam and Liberalism</title>
+    <id>urn:doi:10.1177/01914537261518724</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1177/01914537261518724"/>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <published>2026-12-26T00:00:00Z</published>
+    <author><name>Meysam Badamchi</name></author>
+    <category term="Philosophy &amp; Social Criticism"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Philosophy &amp;amp; Social Criticism&lt;/strong&gt; · 预印(online-first) · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Meysam Badamchi&lt;/em&gt;&lt;/p&gt;&lt;p&gt;As applied to the field of Islamic studies, the Rawlsian idea of “conjecture” is a type of argument about overlapping consensus between Islam and liberalism, which is made by an outsider, a non-believer who is rather sympathetic to Islam. From a purely Rawlsian perspective, even an Edward Saidian “Orientalist” such as Bernard Lewis, H.A.R. Gibb, and Gustave E. von Grunebaum, can contribute to “conjecture” if he/she remains committed to the condition of “plausibility.” However, my hypothesis is that by reducing literature produced by Orientalists to a matter of power domination of the West over Muslims, post-Orientalist, post-structuralist methodology of Said may unintentionally hinder the participation of Orientalists, dissident Muslims, or ex-Muslims either in engaging in a Rawlsian “conjecture” (if they wish to do so), or more generally may discourage them from any fair critique of Mus&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[必读] Hegel’s Envy Objection to Kant’s Moral Philosophy</title>
@@ -602,15 +612,5 @@
     <author><name>Benjamin Kindler</name></author>
     <category term="Modern Intellectual History"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Modern Intellectual History&lt;/strong&gt; · Vol. 23 No. 4 1153-1170 · 必读 (9.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Benjamin Kindler&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The human can, as an object of research, be approached from any number of perspectives. 1 In actual fact, varied fields of scholarship and learning have already posed the human as an object of research and study. The human has been categorized according to a range of specific characteristics and traits across the fields of anthropology, biology, different forms of science, as well as philosophy and theology. Yet, across all these varied fields, research concerning and approaches to the figure of the human only relate to a partial aspect of the totality of human life; even while the scientific character of the discipline in question is directly proportional to the fragmentary character of human life described by said discipline. If, in the pursuit of research on the organization of human physiology, we were to amalgamate the different conceptions that the fields of politics, ethics, and e&lt;/p&gt;&lt;p&gt;命中:Benjamin、totality、political economy&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] What nature for what ecopolitics? Rethinking socio-ecological relations with and beyond Cornelius Castoriadis</title>
-    <id>urn:doi:10.1057/s41296-026-00816-w</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00816-w"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Agnese Di Riccio</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (8.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Agnese Di Riccio&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Castoriadis&lt;/p&gt;</content>
   </entry>
 </feed>

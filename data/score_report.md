@@ -1,13 +1,13 @@
 # 分数分布
 
 ```
-n = 1573   min -1.0   max 17.0
+n = 1576   min -1.0   max 17.0
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.3
      -1.0 | # 26
-     -0.1 | ######### 190
+     -0.1 | ######### 191
       0.8 | ######################################## 795
-      1.7 | ## 49
-      2.6 | ########### 231
+      1.7 | ## 50
+      2.6 | ########### 232
       3.5 | ## 40
       4.4 | ### 69
       5.3 | ## 43
@@ -36,8 +36,8 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.3
 | Thesis Eleven | 98 | 1.0 | 10.2 |
 | American Political Science Review | 75 | 1.0 | 5.7 |
 | Critical Inquiry | 71 | 0.0 | 6.0 |
+| Philosophy & Social Criticism | 65 | 5.0 | 15.8 |
 | Political Studies | 64 | 1.0 | 9.7 |
-| Philosophy & Social Criticism | 64 | 5.0 | 15.8 |
 | Modern Intellectual History | 62 | 1.0 | 9.0 |
 | Theory & Event | 61 | 3.0 | 8.0 |
 | Ethics | 60 | 1.0 | 5.0 |
@@ -60,10 +60,10 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.3
 | Philosophy & Public Affairs | 24 | 1.0 | 4.0 |
 | Research in Phenomenology | 17 | 2.0 | 10.5 |
 | History of Political Thought | 14 | 1.0 | 6.0 |
-| Current Anthropology | 11 | 0.0 | 3.0 |
+| Current Anthropology | 12 | 0.0 | 3.0 |
 | Critical Review of International Social and Political Philosophy | 10 | 1.0 | 1.0 |
 | Representation | 6 | 1.0 | 3.0 |
-| The Journal of Aesthetics and Art Criticism | 4 | 0.0 | 0.0 |
+| The Journal of Aesthetics and Art Criticism | 5 | 0.0 | 2.0 |
 | Rethinking Marxism | 3 | 1.0 | 1.0 |
 | Democratic Theory | 2 | 1.0 | 1.0 |
 | The British Journal of Aesthetics | 1 | 0.0 | 0.0 |
