@@ -1,15 +1,15 @@
 # 抓取报告
 
-运行于 2026-12-28 02:09 UTC
-窗口:from-index-date `2026-12-14` / from-pub-date `2026-07-01`
-本次新增 0,转正式期号 0,库中共 1576 条。
+运行于 2026-12-29 04:12 UTC
+窗口:from-index-date `2026-12-15` / from-pub-date `2026-07-02`
+本次新增 22,转正式期号 0,库中共 1598 条。
 
 ## 发表年份分布
 
 | 年份 | 条目 |
 |---|---|
 | 2027 | 73 |
-| 2026 | 1503 |
+| 2026 | 1525 |
 
 ## 本次无数据的刊
 
@@ -26,8 +26,6 @@
 - Diacritics
 - Research in Phenomenology
 - Philosophy Today
-- New Left Review
-- Democratic Theory
 - Public Culture
 - The British Journal of Aesthetics
 - Social Research

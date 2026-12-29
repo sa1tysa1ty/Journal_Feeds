@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>TOC Radar · 政治理论期刊目录订阅</title>
   <id>https://sa1tysa1ty.github.io/Journal_Feeds/</id>
-  <updated>2026-12-28T02:09:44Z</updated>
+  <updated>2026-12-29T04:13:05Z</updated>
   <link rel="alternate" type="text/html" href="https://sa1tysa1ty.github.io/Journal_Feeds/"/>
   <link rel="self" type="application/atom+xml" href="https://sa1tysa1ty.github.io/Journal_Feeds/feed.xml"/>
   <generator>toc-radar</generator>
@@ -248,6 +248,26 @@
     <author><name>Samuel Moyn</name></author>
     <category term="Critical Inquiry"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Critical Inquiry&lt;/strong&gt; · Vol. 53 No. 2 394-399 · 推荐 (3.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Samuel Moyn&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:revolution&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] Deliberative Democratic Leadership: Theorizing the Role of Leaders in Habermas’s Discursive Political Theory</title>
+    <id>urn:doi:10.1017/s1537592726106781</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s1537592726106781"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <published>2026-12-28T00:00:00Z</published>
+    <author><name>Peter J. Verovšek</name></author>
+    <category term="Perspectives on Politics"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Perspectives on Politics&lt;/strong&gt; · 1-16 · 预印(online-first) · 推荐 (6.35)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Peter J. Verovšek&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Within political theory, Jürgen Habermas is best known for his contributions to the deliberative paradigm of democratic theory. Given its reliance on the permeability of the institutions of formal democratic will-formation on the discursively formed options generated in the public sphere, this understanding seemingly has little need for leaders. While Habermas’s philosophical works are largely silent on this issue, he breaks from much of deliberative democratic theory in addressing leadership at length in his public-facing political writings. Examining his public interventions not only provides insight into the understudied role of leadership in democratic theory but also pushes back against misunderstandings of Habermas’s work as insufficiently realistic or aware of the role of power in politics. My basic thesis is that paying attention to Habermas’s political writings highlights the im&lt;/p&gt;&lt;p&gt;命中:Habermas、democratic theory、public sphere&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[推荐] A Democratic Theory of Truth. By Linda M. G. Zerilli. Chicago and London: The University of Chicago Press, 2025. 259p.</title>
+    <id>urn:doi:10.1017/s1537592726106884</id>
+    <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s1537592726106884"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <published>2026-12-28T00:00:00Z</published>
+    <author><name>Nadia Urbinati</name></author>
+    <category term="Perspectives on Politics"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Perspectives on Politics&lt;/strong&gt; · 1-2 · 预印(online-first) · 推荐 (6.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Nadia Urbinati&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Urbinati、democratic theory&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>[推荐] Post-Orientalism and the Rawlsian Idea of “Conjecture”: A Critical Reflection on Edward Saidian, Bernard Lewisian Debate on Islam and Liberalism</title>
@@ -592,25 +612,5 @@
     <author><name>Benjamin Randolph</name></author>
     <category term="Contemporary Political Theory"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (15.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Benjamin Randolph&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Jörg Schaub、aesthetic freedom、aesthetics&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] Lottery: friend or foe to democracy?: Cristina Lafont and Nadia Urbinati, The Lottocratic Mentality: Defending Democracy against Lottocracy (Oxford: Oxford University Press, 2024)</title>
-    <id>urn:doi:10.1057/s41296-026-00852-6</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1057/s41296-026-00852-6"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>James Fishkin、Lisa Disch、Eric Beerbohm、Alex Zakaras、Samuel Hayat、Cristina Lafont、Nadia Urbinati</name></author>
-    <category term="Contemporary Political Theory"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Contemporary Political Theory&lt;/strong&gt; · Vol. 25 No. 1 · 必读 (14.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;James Fishkin、Lisa Disch、Eric Beerbohm、Alex Zakaras、Samuel Hayat、Cristina Lafont、Nadia Urbinati&lt;/em&gt;&lt;/p&gt;&lt;p&gt;(无摘要)&lt;/p&gt;&lt;p&gt;命中:Nadia Urbinati、Disch、Urbinati&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>[必读] “The human in political economy” by Wang Yanan (128–139) Trans. By Benjamin Kindler Commentary: “Economic man, socialist economics, new human” by Benjamin Kindler (140–145)</title>
-    <id>urn:doi:10.1017/s1479244326100845</id>
-    <link rel="alternate" type="text/html" href="https://doi.org/10.1017/s1479244326100845"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-12-01T00:00:00Z</published>
-    <author><name>Benjamin Kindler</name></author>
-    <category term="Modern Intellectual History"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Modern Intellectual History&lt;/strong&gt; · Vol. 23 No. 4 1153-1170 · 必读 (9.0)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Benjamin Kindler&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The human can, as an object of research, be approached from any number of perspectives. 1 In actual fact, varied fields of scholarship and learning have already posed the human as an object of research and study. The human has been categorized according to a range of specific characteristics and traits across the fields of anthropology, biology, different forms of science, as well as philosophy and theology. Yet, across all these varied fields, research concerning and approaches to the figure of the human only relate to a partial aspect of the totality of human life; even while the scientific character of the discipline in question is directly proportional to the fragmentary character of human life described by said discipline. If, in the pursuit of research on the organization of human physiology, we were to amalgamate the different conceptions that the fields of politics, ethics, and e&lt;/p&gt;&lt;p&gt;命中:Benjamin、totality、political economy&lt;/p&gt;</content>
   </entry>
 </feed>
