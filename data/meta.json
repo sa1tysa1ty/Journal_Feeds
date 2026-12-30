@@ -1,15 +1,18 @@
 {
  "base_url": "https://sa1tysa1ty.github.io/Journal_Feeds",
- "last_run": "2026-12-29",
+ "last_run": "2026-12-30",
  "last_stats": {
   "failed_journals": [
+   "Contemporary Political Theory",
    "Theory & Event",
    "Journal of Political Philosophy",
    "History of Political Thought",
+   "Political Studies",
    "Ethics",
    "Telos",
    "Rethinking Marxism",
    "Angelaki",
+   "Continental Philosophy Review",
    "Critical Horizons",
    "Cultural Critique",
    "boundary 2",
@@ -17,14 +20,12 @@
    "Research in Phenomenology",
    "Philosophy Today",
    "Public Culture",
-   "The British Journal of Aesthetics",
    "Social Research",
-   "Political Theology",
    "Journal of the History of Philosophy"
   ],
-  "new": 22,
+  "new": 5,
   "promoted": 0,
-  "seen": 225
+  "seen": 160
  },
- "total_items": 1598
+ "total_items": 1603
 }
