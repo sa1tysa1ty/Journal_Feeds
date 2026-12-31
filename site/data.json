@@ -2,10 +2,10 @@
  "counts": {
   "browse": 119,
   "must_read": 125,
-  "recommended": 393,
-  "total": 637
+  "recommended": 395,
+  "total": 639
  },
- "generated": "2026-12-30T02:29:45+00:00",
+ "generated": "2026-12-31T02:11:37+00:00",
  "items": [
   {
    "abstract": "This article argues that the contemporary crisis of the public sphere cannot be adequately understood as a crisis of communication alone. What is at stake is a contraction of the horizon of the possible: a narrowing of the conditions under which alternatives can be imagined. Drawing on the Frankfurt School tradition, it develops a concept of imagination as a critical faculty grounded in Walter Benjamin’s characterisation of it as the “awareness of the de-formations of the future,” and traces its erosion through Marcuse’s analysis of one-dimensional society. The article proposes the model of Infrastructural Conditioning of Imagination (ICI), identifying three interdependent dynamics (filtering, familiarisation and anticipation) through which algorithmic systems pre-structure the field of the thinkable. Each dynamic bears on a distinct dimension of experience: filtering concerns the structure of access, familiarisation the structure of reception, and anticipation the structure of temporality. The article argues that this conditioning operates as a suppression of non-identity in Adorno’s sense, eroding the conditions of Erfahrung under which the preponderance of the object can functio",
@@ -769,6 +769,64 @@
      "kind": "keyword",
      "points": 1.0,
      "term": "recognition",
+     "where": "abstract"
+    }
+   ]
+  },
+  {
+   "abstract": "This article examines how the concepts of habit and collective intentionality can rearticulate our understanding on the social dynamics of algorithmic systems. Building up a path grounded in philosophy, sociology, and cognitive anthropology, it traces the development of the concept of habit that informs Airoldi’s notion of machine habitus , and contrasts it with theories of collective intentionality in order to discern our application as algorithmic intentionality . By establishing a productive contrast between these frameworks, the article argues that algorithms function not merely as technical devices but as mediators of embodied dispositions and shared goals within human–machine assemblages. Furthermore, the article links machine habitus to micro-level coder–system interactions and algorithmic intentionality to macro-level coordination, proposing thus a differentiated approach for analyzing algorithmic processes. In doing so, it advances a post-dualist account of AI systems as infrastructures of social sense-making, where embodied practices and collective intentionalities co-constitute expanded forms of human agency.",
+   "authors": [
+    "Javier Toscano"
+   ],
+   "band": "recommended",
+   "doi": "10.1177/02632764261515893",
+   "first_seen": "2026-12-31",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Theory, Culture & Society",
+   "page": "",
+   "published": "2026-12-30",
+   "score": 4.0,
+   "stage": "online-first",
+   "tier": "T2",
+   "title": "Contrasting Frameworks for Algorithmic Analysis: Machine Habitus and Algorithmic Intentionality",
+   "url": "https://doi.org/10.1177/02632764261515893",
+   "volume": "",
+   "why": [
+    {
+     "group": "watchlist",
+     "kind": "author",
+     "points": 3.0,
+     "term": "Toscano",
+     "where": "author"
+    }
+   ]
+  },
+  {
+   "abstract": "Social media is today a ubiquitous medium through which to participate in contemporary political life. Yet the potency of social media to effect lasting democratic, egalitarian political change has proven to be severely limited, especially when such activism is not anchored to substantial organizational forms or grassroots movements. This paper argues that key concepts derived from Jean-Paul Sartre’s social ontology and political thought can help to reframe this problem about the limits of social media politics and the specific ways in which digital media produces users as detached and serialized individuals. I develop a theoretical account and redescription of the concept “serial media” for this end. I conclude that political engagement on serial media, analogous to other forms of serialized political activism, has severe limitations that impede the prospects for meaningful long-term political organization today. The historical context and use of serial media for egalitarian modalities of political organization should be rethought in this light.",
+   "authors": [
+    "Thomas J. Mann"
+   ],
+   "band": "recommended",
+   "doi": "10.1177/01914537261519162",
+   "first_seen": "2026-12-31",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Philosophy & Social Criticism",
+   "page": "",
+   "published": "2026-12-29",
+   "score": 5.5,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "What’s So Social About Social Media?",
+   "url": "https://doi.org/10.1177/01914537261519162",
+   "volume": "",
+   "why": [
+    {
+     "group": "法国马克思主义与激进左翼",
+     "kind": "keyword",
+     "points": 2.5,
+     "term": "Sartre",
      "where": "abstract"
     }
    ]
@@ -19332,5 +19390,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-30"
+ "last_run": "2026-12-31"
 }

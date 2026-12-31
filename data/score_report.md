@@ -1,16 +1,16 @@
 # 分数分布
 
 ```
-n = 1603   min -1.0   max 17.0
+n = 1607   min -1.0   max 17.0
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
-     -0.1 | ######### 193
+     -0.1 | ######### 195
       0.8 | ######################################## 814
       1.7 | ## 51
       2.6 | ########### 234
-      3.5 | ## 41
+      3.5 | ## 42
       4.4 | ### 69
-      5.3 | ## 44
+      5.3 | ## 45
       6.2 | ## 41
       7.1 |  6
       8.0 |  20
@@ -36,7 +36,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Thesis Eleven | 98 | 1.0 | 10.2 |
 | American Political Science Review | 75 | 1.0 | 5.7 |
 | Critical Inquiry | 71 | 0.0 | 6.0 |
-| Philosophy & Social Criticism | 67 | 4.0 | 15.8 |
+| Philosophy & Social Criticism | 68 | 5.0 | 15.8 |
 | Political Studies | 64 | 1.0 | 9.7 |
 | Modern Intellectual History | 62 | 1.0 | 9.0 |
 | Theory & Event | 61 | 3.0 | 8.0 |
@@ -46,8 +46,8 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Constellations | 57 | 3.0 | 15.2 |
 | The Review of Politics | 53 | 1.0 | 5.0 |
 | Contemporary Political Theory | 52 | 3.0 | 15.0 |
-| Theory, Culture & Society | 51 | 1.0 | 13.3 |
-| Political Theology | 50 | 0.0 | 8.0 |
+| Theory, Culture & Society | 52 | 1.0 | 13.3 |
+| Political Theology | 51 | 0.0 | 8.0 |
 | Historical Materialism | 48 | 8.0 | 17.0 |
 | New Left Review | 46 | 1.0 | 4.0 |
 | Social Research | 39 | 0.0 | 5.0 |
@@ -66,4 +66,4 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | The Journal of Aesthetics and Art Criticism | 5 | 0.0 | 2.0 |
 | Democratic Theory | 3 | 1.0 | 1.0 |
 | Rethinking Marxism | 3 | 1.0 | 1.0 |
-| The British Journal of Aesthetics | 2 | 0.0 | 0.0 |
+| The British Journal of Aesthetics | 3 | 0.0 | 0.0 |
