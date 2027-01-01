@@ -1,15 +1,15 @@
 # 抓取报告
 
-运行于 2026-12-31 02:11 UTC
-窗口:from-index-date `2026-12-17` / from-pub-date `2026-07-04`
-本次新增 4,转正式期号 0,库中共 1607 条。
+运行于 2027-01-01 02:22 UTC
+窗口:from-index-date `2026-12-18` / from-pub-date `2026-07-05`
+本次新增 1,转正式期号 0,库中共 1608 条。
 
 ## 发表年份分布
 
 | 年份 | 条目 |
 |---|---|
 | 2027 | 73 |
-| 2026 | 1534 |
+| 2026 | 1535 |
 
 ## 本次无数据的刊
 
@@ -18,6 +18,7 @@
 - Theory & Event
 - Journal of Political Philosophy
 - Polity
+- The Review of Politics
 - History of Political Thought
 - Political Studies
 - Ethics
@@ -31,6 +32,7 @@
 - Diacritics
 - Research in Phenomenology
 - Philosophy Today
+- Critical Review of International Social and Political Philosophy
 - Public Culture
 - Social Research
 - Journal of the History of Philosophy

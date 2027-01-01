@@ -2,10 +2,10 @@
  "counts": {
   "browse": 119,
   "must_read": 125,
-  "recommended": 395,
-  "total": 639
+  "recommended": 396,
+  "total": 640
  },
- "generated": "2026-12-31T02:11:37+00:00",
+ "generated": "2027-01-01T02:22:46+00:00",
  "items": [
   {
    "abstract": "This article argues that the contemporary crisis of the public sphere cannot be adequately understood as a crisis of communication alone. What is at stake is a contraction of the horizon of the possible: a narrowing of the conditions under which alternatives can be imagined. Drawing on the Frankfurt School tradition, it develops a concept of imagination as a critical faculty grounded in Walter Benjamin’s characterisation of it as the “awareness of the de-formations of the future,” and traces its erosion through Marcuse’s analysis of one-dimensional society. The article proposes the model of Infrastructural Conditioning of Imagination (ICI), identifying three interdependent dynamics (filtering, familiarisation and anticipation) through which algorithmic systems pre-structure the field of the thinkable. Each dynamic bears on a distinct dimension of experience: filtering concerns the structure of access, familiarisation the structure of reception, and anticipation the structure of temporality. The article argues that this conditioning operates as a suppression of non-identity in Adorno’s sense, eroding the conditions of Erfahrung under which the preponderance of the object can functio",
@@ -75,6 +75,13 @@
      "points": 0.35,
      "term": "public sphere",
      "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -111,6 +118,13 @@
      "points": 4.0,
      "term": "Foucault",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -140,6 +154,13 @@
      "points": 5.0,
      "term": "Maoism",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -176,6 +197,13 @@
      "points": 0.7,
      "term": "hegemonic",
      "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -212,6 +240,13 @@
      "points": 0.7,
      "term": "war of position",
      "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -241,6 +276,13 @@
      "points": 2.0,
      "term": "value theory",
      "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -271,6 +313,13 @@
      "points": 2.0,
      "term": "hegemonic",
      "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -300,6 +349,13 @@
      "points": 4.0,
      "term": "Benjamin",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -329,6 +385,13 @@
      "points": 4.0,
      "term": "Benjamin",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -358,6 +421,13 @@
      "points": 4.0,
      "term": "Benjamin",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -387,6 +457,13 @@
      "points": 4.0,
      "term": "Marx",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -416,6 +493,13 @@
      "points": 1.0,
      "term": "aesthetics",
      "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -436,7 +520,15 @@
    "title": "Editors' Introduction to the January Issue",
    "url": "https://doi.org/10.1353/tae.2027.a1010128",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": ": Rage is commonly framed as the enemy of responsibility. This essay argues instead that rage often competes with accountability by becoming a rival jurisdiction: a wound is converted into a private court in which the injured party claims the right to judge and punish, all the while remaining exempt from reciprocity. Reading Achilles's mênis in the Iliad alongside contemporary incel grievance and research on networked outrage, I trace a homology—not an identity—across moral economies in which injury becomes jurisdiction and accountability is redefined as humiliation in practice. The coda sketches how accountability insulation scales—and what interruptions might break it.",
@@ -457,7 +549,15 @@
    "title": "Rage as Rival Accountability: Achilles's Mênis and the Immunity Fantasy",
    "url": "https://doi.org/10.1353/tae.2027.a1010130",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": ": This essay engages with the devastating ramifications of the Hamas massacre of October 7 and Israel's genocide in Gaza, and explores the styles of feeling and acting that correspond to a politically aberrant experience of failure, futility, and powerlessness. I suggest that reckoning with the \"endless endings\" that characterize the current predicament in Palestine-Israel may benefit from the post-apocalyptic sensibility developed by climate activists, while arguing that an affective politics of the too-late should move beyond their emphasis on emotional labor and residual hope. I show that withdrawal from the political field may offer a more resonant point of departure for a post-apocalyptic attitude, and demonstrate how the foregrounding of affective entanglements through active resignation aligns with minor yet enduring forms of anti-colonial solidarity.",
@@ -478,7 +578,15 @@
    "title": "Post-Apocalyptic Reckonings: Living the End Times in Palestine-Israel",
    "url": "https://doi.org/10.1353/tae.2027.a1010132",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": ": This article is animated by a profound worry about a startling limitation of the contemporary feminist political imagination: out refusal to engage with law as anything other than a political embarrassment. By remembering the 1980s and 1990s, when feminist theory and feminist legal theory were intellectually and politically enmeshed, this article contends that feminists simply cannot afford to cede the ground of legal engagement, presuming that law is exclusively a technology of violence rather than a tactic of securing protection, naming and redressing violence, and organizing different kinds of social relations, hopefully ones that are more equitable.",
@@ -499,7 +607,15 @@
    "title": "Feminist Embarrassments, Or, Whatever Happened to Feminist Legal Theory?",
    "url": "https://doi.org/10.1353/tae.2027.a1010133",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": ": This article examines how oppositional movements persist despite marginalization and redundancy. Focusing on the People's Mojahedin Organization of Iran (PMOI), it advances a psychoanalytic account grounded in the institutionalization of partial enjoyment: the organized production of fantasy, ritual, and performance through which affective investment is renewed. Drawing on internal publications, speeches, recorded ceremonies, and commemorative materials (1984–2003), it identifies three repertoires—ideological revolutions, the National Liberation Army's performative militarism, and the NCRI's pseudo-parliamentarianism—that operated less as instruments for achieving political victory than as circuits of partial enjoyment, sustaining cohesion and the fantasy of imminent victory under conditions of repeated defeat and political redundancy. Conceptually, the article reframes political persistence as an effect of enjoyment's infrastructure rather than strategy or legitimacy.",
@@ -521,7 +637,15 @@
    "title": "Fantasy as Infrastructure: Partial Enjoyment and the Persistence of the PMOI",
    "url": "https://doi.org/10.1353/tae.2027.a1010134",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": "",
@@ -540,7 +664,15 @@
    "title": "Biographies",
    "url": "https://doi.org/10.1353/tae.2027.a1010137",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": "",
@@ -559,7 +691,15 @@
    "title": "A Movement Consolidates After Its Moment: Prison Abolition as Political Theory",
    "url": "https://doi.org/10.1353/tae.2027.a1010138",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": "",
@@ -578,7 +718,15 @@
    "title": "First Light: Kanaka 'Ōiwi Resistance to Settler Science at Mauna a Wākea by Iokepa Casumbal-Salazar (review)",
    "url": "https://doi.org/10.1353/tae.2027.a1010139",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": "",
@@ -597,7 +745,15 @@
    "title": "Dying Abroad: The Political Afterlives of Migration in Europe by Osman Balkan's (review)",
    "url": "https://doi.org/10.1353/tae.2027.a1010140",
    "volume": "30",
-   "why": []
+   "why": [
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
   },
   {
    "abstract": "Thomas Paine is widely known for galvanizing public opinion in favor of the cause of American independence; his trenchant critique of Edmund Burke and spirited affirmation of the “rights of man”; and his contribution to the development of republicanism during constitutional debates in France. Yet there has been less scholarly attention to what is arguably Paine’s greatest revolution: namely, his vision of the United States as a “civic nation” whose membership is determined by consent to shared republican principles. A closer examination of Paine’s life and political writings reveals the strengths as well as the weaknesses of this civic ideal.",
@@ -625,6 +781,13 @@
      "points": 2.0,
      "term": "revolution",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -654,6 +817,13 @@
      "points": 2.0,
      "term": "democratic theory",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -683,6 +853,13 @@
      "points": 2.0,
      "term": "revolution",
      "where": "title"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -712,6 +889,13 @@
      "points": 1.0,
      "term": "communism",
      "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -741,6 +925,13 @@
      "points": 1.0,
      "term": "popular sovereignty",
      "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
     }
    ]
   },
@@ -769,6 +960,42 @@
      "kind": "keyword",
      "points": 1.0,
      "term": "recognition",
+     "where": "abstract"
+    },
+    {
+     "group": "时新度",
+     "kind": "recency",
+     "points": 0.0,
+     "term": "0 天内",
+     "where": "date"
+    }
+   ]
+  },
+  {
+   "abstract": "This article argues that counterintelligence theory is dominated by mechanistic explanations centred on activities and tools to the neglect of purpose. Through an analysis of the extant literature, the paper demonstrates how counterintelligence continues to expand through increasingly elaborate taxonomies without clarifying the phenomenon’s underlying telos. Drawing upon Aristotle’s four causes and Martin Heidegger’s reinterpretation of aitia as responsibility or indebtedness, the article argues that counterintelligence theory has reduced causality to efficient and material explanations while marginalising final cause. This mechanistic drive has produced conceptual creep, sanitising the political and social nature of counterintelligence while obscuring its historical relationship to loyalty, cultural deviance and domestic populations. In response, the article argues for a teleological reorientation of counterintelligence that begins from the sociopolitical ends the practice serves, opening the concept to wider debates on the meaning of security.",
+   "authors": [
+    "Jules J. S. Gaspard"
+   ],
+   "band": "recommended",
+   "doi": "10.1177/01914537261519312",
+   "first_seen": "2027-01-01",
+   "has_abstract": true,
+   "issue": "",
+   "journal": "Philosophy & Social Criticism",
+   "page": "",
+   "published": "2026-12-31",
+   "score": 5.0,
+   "stage": "online-first",
+   "tier": "T1",
+   "title": "The Problem of Purpose: Counterintelligence Beyond Decision Advantage",
+   "url": "https://doi.org/10.1177/01914537261519312",
+   "volume": "",
+   "why": [
+    {
+     "group": "后海德格尔与欧陆本体论",
+     "kind": "keyword",
+     "points": 2.0,
+     "term": "Heidegger",
      "where": "abstract"
     }
    ]
@@ -19390,5 +19617,5 @@
    "tier": "T3"
   }
  ],
- "last_run": "2026-12-31"
+ "last_run": "2027-01-01"
 }

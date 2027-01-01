@@ -1,7 +1,7 @@
 # 分数分布
 
 ```
-n = 1607   min -1.0   max 17.0
+n = 1608   min -1.0   max 17.0
 percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
      -1.0 | # 26
      -0.1 | ######### 195
@@ -9,7 +9,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
       1.7 | ## 51
       2.6 | ########### 234
       3.5 | ## 42
-      4.4 | ### 69
+      4.4 | ### 70
       5.3 | ## 45
       6.2 | ## 41
       7.1 |  6
@@ -36,7 +36,7 @@ percentile:  p50=1.0  p75=3.0  p90=6.0  p95=8.0  p99=13.2
 | Thesis Eleven | 98 | 1.0 | 10.2 |
 | American Political Science Review | 75 | 1.0 | 5.7 |
 | Critical Inquiry | 71 | 0.0 | 6.0 |
-| Philosophy & Social Criticism | 68 | 5.0 | 15.8 |
+| Philosophy & Social Criticism | 69 | 5.0 | 15.8 |
 | Political Studies | 64 | 1.0 | 9.7 |
 | Modern Intellectual History | 62 | 1.0 | 9.0 |
 | Theory & Event | 61 | 3.0 | 8.0 |
