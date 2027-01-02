@@ -1,8 +1,8 @@
 # 抓取报告
 
-运行于 2027-01-01 02:22 UTC
-窗口:from-index-date `2026-12-18` / from-pub-date `2026-07-05`
-本次新增 1,转正式期号 0,库中共 1608 条。
+运行于 2027-01-02 02:22 UTC
+窗口:from-index-date `2026-12-19` / from-pub-date `2026-07-06`
+本次新增 0,转正式期号 0,库中共 1608 条。
 
 ## 发表年份分布
 
@@ -22,6 +22,7 @@
 - History of Political Thought
 - Political Studies
 - Ethics
+- Philosophy & Public Affairs
 - Telos
 - Rethinking Marxism
 - Angelaki
@@ -32,6 +33,7 @@
 - Diacritics
 - Research in Phenomenology
 - Philosophy Today
+- Representation
 - Critical Review of International Social and Political Philosophy
 - Public Culture
 - Social Research
